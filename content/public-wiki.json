@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -642,7 +642,8 @@
           "title": "Hatching and discovery",
           "paragraphs": [
             "Use the egg's Hatch action when it is ready. A successful hatch adds a creature and shows its Birth Certificate with the individual pet's details.",
-            "If there is no suitable Garden space, the game may offer a choice or keep the new creature in Stored pets. Read the confirmation before selecting which pet to keep in the Garden."
+            "If there is no suitable Garden space, the game may offer a choice or keep the new creature in Stored pets. Read the confirmation before selecting which pet to keep in the Garden.",
+            "On your first hatch of a species, choose Pose together on its Birth Certificate for a Garden portrait with the hatchling. Take photo opens Roblox's save prompt. Use Hide controls for a device screenshot, or Back to return to the same certificate. You can take the photo before choosing a placement if your Garden is full."
           ]
         }
       ]
@@ -680,6 +681,13 @@
           "paragraphs": [
             "Look for wild flowers near the Sunnyside Backyard entrance and training dummy. Pick up a flower and plant it in your own garden.",
             "If a spot is empty after someone picks its flower, give it time to regrow."
+          ]
+        },
+        {
+          "title": "Biome Collection rewards",
+          "paragraphs": [
+            "Open Discover and find the reward tile after a biome's creatures. Discover all seven Sunnyside Backyard species and claim the Home Egg Letter Box to unlock mail and weekly likes at your Home.",
+            "Discover all seven Golden Dunes species to claim the Turbo Boost 4000. If you earned it in Sunnyside Backyard, you keep it and can still claim your letter box."
           ]
         }
       ]
