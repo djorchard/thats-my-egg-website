@@ -24,7 +24,6 @@ function header(base, current) {
       ${nav('Home',`${base}index.html`,'home')}
       ${nav('News',`${base}updates/index.html`,'news')}
       ${nav('Wiki',`${base}wiki/index.html`,'wiki')}
-      ${nav('About the game',`${base}index.html#about`,'about')}
       ${nav('Report a bug',`${base}report-bug/index.html`,'report')}
       ${nav('Early playtest',`${base}playtest/index.html`,'playtest')}
       ${nav('Rankings',`${base}leaderboards/index.html`,'leaderboards')}
@@ -52,7 +51,7 @@ export function page(title, description, path, body, base='./', image='world.jpg
 export function postCard(post, base='./') {
   return `<article class="news-post"><a class="post-image" href="${base}updates/${post.slug}/index.html" tabindex="-1" aria-hidden="true"><img src="${base}assets/${e(post.image)}" alt="" width="1664" height="936" loading="lazy"></a><div class="post-copy"><div class="post-meta"><span>${e(post.category)}</span><time datetime="${post.date}">${formatDate(post.date)}</time></div><h2><a href="${base}updates/${post.slug}/index.html">${e(post.title)}</a></h2><p>${e(post.summary)}</p><a class="text-link" href="${base}updates/${post.slug}/index.html">Read post <span aria-hidden="true">→</span></a></div></article>`;
 }
-export function home(posts, gallery) {
+export function home(posts) {
   return `<section class="hero" aria-label="That's my Egg!">
     <img class="hero-scene" src="assets/world.jpg" width="1664" height="936" alt="Labraduck chasing a player carrying an egg, with other creatures in the world" fetchpriority="high">
     <div class="hero-inner"><h1><img src="assets/logo-hero.png" width="1020" height="496" alt="That's my Egg!"></h1></div>
@@ -61,7 +60,7 @@ export function home(posts, gallery) {
   <aside class="development-bar"><div><strong>EARLY ACCESS</strong><p><time datetime="2027-01-01T09:00:00+10:00">Friday 1 January 2027 at 9 am AEST (Brisbane)</time></p><a href="${earlyAccessEvent}" target="_blank" rel="noopener">Get a Roblox reminder <span aria-hidden="true">↗</span></a></div></aside>
   <div class="content-width main-content"><section class="news-section" id="news"><div class="section-title"><h2>Latest news</h2><a href="updates/index.html">All posts <span aria-hidden="true">→</span></a></div><div class="news-layout"><div class="news-list">${posts.slice(0,3).map(p=>postCard(p)).join('')}</div><aside class="game-status"><h3>Development updates</h3><p>Updates every four days about new creatures and work on the game.</p><dl><div><dt>Status</dt><dd>In development</dd></div><div><dt>Platform</dt><dd>Roblox</dd></div></dl><a class="text-link" href="feed.xml">Subscribe via RSS <span aria-hidden="true">→</span></a></aside></div></section>
   <section class="about-section" id="about"><div class="about-copy"><h2>About the game</h2><p>That's my Egg! is a creature-collecting game on Roblox. Head out from Home, take an egg, and get back before its guardian catches you.</p><p>Bring eggs home to hatch, build your collection, and explore further into the world. We're developing the creatures, regions, and game systems together.</p><p class="muted">Features, designs, and balance will change during development.</p></div><div class="guardian-feature"><div class="guardian-image"><img src="assets/labraduck.png" width="512" height="512" alt="Labraduck, a golden feathered guardian with hanging ears and an orange bill" loading="lazy"></div><div><p class="label">BACKYARD GUARDIAN</p><h3>Labraduck</h3><p>The first guardian you'll meet. Those eggs aren't going anywhere without a chase.</p><p class="combination">Animal combination: Labrador + Duck</p><span class="media-type">Creature concept art</span></div></div></section>
-  <section class="gallery-section" id="screenshots"><div class="section-title"><h2>From development</h2><p>Studio captures. Work in progress.</p></div><div class="media-grid">${gallery.map(item=>`<figure><a href="assets/${e(item.file)}" target="_blank" rel="noopener" aria-label="View full image: ${e(item.title)}"><img src="assets/${e(item.file)}" alt="${e(item.alt)}" width="${item.width}" height="${item.height}" loading="lazy"></a><figcaption><strong>${e(item.title)}</strong><span>${e(item.caption)}</span></figcaption></figure>`).join('')}</div></section></div>`;
+  </div>`;
 }
 export function archive(posts) {
   return `<div class="content-width archive"><div class="page-heading"><p class="label">THAT'S MY EGG!</p><h1>Development news</h1><p>Progress updates, new creatures, and changes to the game.</p></div><div class="news-layout"><section aria-label="Development posts">${posts.map(p=>postCard(p,'../')).join('')}</section><aside class="game-status"><h2>Follow development</h2><p>The game is under development. These posts cover work in progress, rather than a finished release.</p><a class="text-link" href="../feed.xml">Subscribe via RSS <span aria-hidden="true">→</span></a></aside></div></div>`;

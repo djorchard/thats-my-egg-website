@@ -27,6 +27,10 @@
 .wiki-nav a:first-child { margin-left: -11px; }
 .wiki-nav a.is-active { background: #303544; color: var(--gold); }
 .wiki-nav a:hover { color: var(--text); }
+.wiki-icon-label { display: inline-flex; align-items: center; gap: 8px; }
+.wiki-icon { width: 1.5em; height: 1.5em; object-fit: contain; flex: none; }
+.wiki-nav .wiki-icon { width: 19px; height: 19px; }
+.wiki-heading .wiki-icon { width: 1.15em; height: 1.15em; }
 
 .wiki-search { display: flex; align-items: stretch; flex-wrap: wrap; gap: 8px; }
 .wiki-toolbar .wiki-search { flex: 0 1 370px; flex-wrap: nowrap; }
@@ -126,6 +130,15 @@
 .wiki-topic-list li { padding: 13px 16px; border: 1px solid var(--line); background: var(--wiki-surface); border-radius: 5px; }
 .wiki-topic-list a { font-size: 1.03rem; font-weight: 700; }
 .wiki-topic-list p { font-size: .9rem; color: var(--muted); margin-top: 3px; }
+.wiki-region-list li { overflow: hidden; padding: 0 0 12px; }
+.wiki-region-list a { display: block; }
+.wiki-region-list p, .wiki-region-list .wiki-icon-label { margin: 8px 12px 0; }
+.wiki-region-thumbnail { width: 100%; aspect-ratio: 2 / 1; object-fit: cover; }
+.wiki-figure { margin: 14px 0 20px; }
+.wiki-figure img { width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+.wiki-figure figcaption { margin-top: 6px; color: var(--muted); font-size: .85rem; }
+.wiki-photo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+.wiki-photo-grid .wiki-figure { margin: 0; }
 
 .wiki-creature-grid {
   list-style: none;
@@ -139,7 +152,7 @@
 .wiki-creature-grid a {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: 1fr auto auto;
+  grid-template-rows: 1fr auto;
   padding: 9px;
   border: 1px solid var(--line);
   border-radius: 6px;
@@ -151,6 +164,26 @@
 .wiki-creature-art img { width: 100%; height: 100%; object-fit: contain; }
 .wiki-creature-grid strong { display: block; margin: 8px 3px 0; line-height: 1.3; overflow-wrap: anywhere; }
 .wiki-creature-region { display: block; margin: 4px 3px 0; color: var(--muted); font-size: .84rem; }
+.wiki-biome-panel, .wiki-portrait-scene {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: var(--wiki-surface);
+}
+.wiki-biome-panel { padding: 12px; border: 1px solid var(--line); border-radius: 8px; }
+.wiki-biome-backdrop { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; object-fit: cover; opacity: .82; }
+.wiki-biome-panel h2 { margin: 0; padding: 8px 12px; background: rgb(12 19 26 / .88); border-radius: 5px; }
+.wiki-biome-panel .wiki-creature-grid a {
+  background: rgb(12 19 26 / .14);
+  border-color: rgb(175 201 218 / .45);
+  padding: 0;
+  overflow: hidden;
+}
+.wiki-biome-panel .wiki-creature-grid a:hover, .wiki-biome-panel .wiki-creature-grid a:focus-visible { border-color: var(--gold); }
+.wiki-biome-panel .wiki-creature-art { margin: 8px; }
+.wiki-biome-panel .wiki-creature-label { background: rgb(12 19 26 / .9); padding: 8px 9px; }
+.wiki-biome-panel .wiki-creature-label strong { margin: 0; }
+.wiki-biome-panel .wiki-creature-region { margin: 4px 0 0; }
 
 .wiki-profile {
   display: grid;
@@ -168,7 +201,7 @@
   border-radius: 6px;
   overflow: hidden;
 }
-.wiki-infobox figure img { width: 100%; height: auto; }
+.wiki-profile-creature { width: 100%; aspect-ratio: 1; height: auto; object-fit: contain; }
 .wiki-infobox figcaption { padding: 8px 14px; color: var(--muted); font-size: .85rem; }
 .wiki-facts { margin: 0; width: 100%; max-width: 540px; border-top: 1px solid var(--line); }
 .wiki-facts > div { display: grid; grid-template-columns: 2fr 3fr; gap: 10px; padding: 11px 12px; border-bottom: 1px solid var(--line); }
@@ -200,6 +233,8 @@
   .wiki-contents { position: static; margin-bottom: 22px; }
   .wiki-directory .wiki-contents ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; }
   .wiki-directory .wiki-contents li { margin: 0; }
+  .wiki-biome-panel { padding: 8px; }
+  .wiki-biome-panel .wiki-creature-grid { gap: 8px; }
   .wiki-creature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .wiki-profile { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; gap: 18px; }
   .wiki-infobox { grid-area: auto; width: min(100%, 310px); }
@@ -208,7 +243,8 @@
 @media (max-width: 520px) {
   .wiki-welcome { grid-template-columns: minmax(0, 1fr); }
   .wiki-nav { column-gap: 4px; }
-  .wiki-nav a { padding-inline: 8px; }
+  .wiki-nav a { gap: 4px; padding-inline: 6px; }
+  .wiki-nav .wiki-icon { width: 16px; height: 16px; }
   .wiki-nav a:first-child { margin-left: -8px; }
   .wiki-search[data-wiki-search] input { flex-basis: 100%; }
 }
