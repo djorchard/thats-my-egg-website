@@ -1,4 +1,4 @@
-import {boards} from './leaderboard-boards.js?v=10';
+import {boards, rankingScope} from './leaderboard-boards.js?v=alpha35';
 
 (() => {
   const endpoint = 'https://thats-my-egg-leaderboards.djorchard-eggs.workers.dev/leaderboards';
@@ -49,16 +49,18 @@ import {boards} from './leaderboard-boards.js?v=10';
 
   async function load() {
     try {
-      const response = await fetch(endpoint, {signal: AbortSignal.timeout(12000)});
+      const response = await fetch(endpoint, {cache: 'no-cache', signal: AbortSignal.timeout(12000)});
       if (!response.ok) throw Error('Could not load rankings');
       const snapshot = await response.json();
+      if (snapshot.scope !== rankingScope || snapshot.updatedAt === null) {
+        for (const board of boards) render(board, []);
+        lastUpdate = null;
+        status.textContent = 'Rankings are waiting for the first update after the alpha reset.';
+        return;
+      }
       const entries = boards.map(board => [board,
         board.required || Object.hasOwn(snapshot, board.id) ? snapshot[board.id] : []]);
       if (!entries.every(([, list]) => validate(list))) throw Error('Invalid rankings');
-      if (snapshot.updatedAt === null) {
-        if (!lastUpdate) status.textContent = 'Rankings are waiting for their first update.';
-        return;
-      }
       const timestamp = Date.parse(snapshot.updatedAt);
       if (!Number.isFinite(timestamp)) throw Error('Invalid update time');
       if (lastUpdate !== null && timestamp < lastUpdate) return;

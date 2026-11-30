@@ -31,8 +31,10 @@ The live Worker needs the `DB` binding in `leaderboards-worker/wrangler.jsonc`
 and `ROBLOX_LEADERBOARDS_KEY` as a Worker secret. Use an Open Cloud key for
 universe `10772752721` with `universe.ordered-data-store.scope.entry:read` only.
 Provide the secret through Cloudflare, outside source and build output. The
-Worker reads the ordered stores in `public/leaderboard-boards.js` in `global`
-scope. The Roblox game must publish scores to those stores before they appear.
+Worker reads the website stores listed in `public/leaderboard-boards.js` in
+`alpha35`. This scope includes only profiles that completed the alpha reset.
+For a future reset, update the website scope in the game and Worker together.
+The Worker serves snapshots tagged with its current scope.
 
 ```powershell
 npx wrangler d1 execute thats-my-egg-leaderboards --remote --config leaderboards-worker/wrangler.jsonc --file leaderboards-worker/schema.sql

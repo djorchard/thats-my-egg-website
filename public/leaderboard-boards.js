@@ -1,3 +1,5 @@
+export const rankingScope = 'alpha35';
+
 export const boards = [
   {id: 'cash', store: 'EggCashBalance_v1', name: 'Cash', heading: 'Most Cash',
     description: 'Current saved Cash balance.', column: 'Cash', currency: true, required: true},

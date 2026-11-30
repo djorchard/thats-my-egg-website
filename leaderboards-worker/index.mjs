@@ -1,9 +1,9 @@
-import {boards} from '../public/leaderboard-boards.js';
-
-const scope = 'global';
+import {boards, rankingScope} from '../public/leaderboard-boards.js';
 const limit = 100;
 const origins = new Set(['https://thatsmyegg.com', 'https://www.thatsmyegg.com']);
-const emptyBoards = Object.fromEntries(boards.map(({id}) => [id, []]));
+const emptySnapshot = JSON.stringify({
+  scope: rankingScope, updatedAt: null, ...Object.fromEntries(boards.map(({id}) => [id, []])),
+});
 const validUser = name => typeof name === 'string' && /^[A-Za-z0-9_]{1,20}$/.test(name);
 
 async function requestJson(fetcher, url, options, service) {
@@ -12,9 +12,9 @@ async function requestJson(fetcher, url, options, service) {
   return response.json();
 }
 
-async function listTop(env, {store, required}, fetcher) {
+async function listTop(env, {store}, fetcher) {
   const url = new URL('https://apis.roblox.com/cloud/v2/universes/' + env.ROBLOX_UNIVERSE_ID +
-    '/ordered-data-stores/' + store + '/scopes/' + scope + '/entries');
+    '/ordered-data-stores/' + store + '/scopes/' + rankingScope + '/entries');
   url.searchParams.set('maxPageSize', String(limit));
   url.searchParams.set('orderBy', 'value desc');
   const entries = [];
@@ -25,7 +25,7 @@ async function listTop(env, {store, required}, fetcher) {
       headers: {'x-api-key': env.ROBLOX_LEADERBOARDS_KEY},
       signal: AbortSignal.timeout(12000),
     });
-    if (response.status === 404 && !required && entries.length === 0 && tokens.size === 0) return [];
+    if (response.status === 404 && entries.length === 0 && tokens.size === 0) return [];
     if (!response.ok) throw Error(store + ' returned HTTP ' + response.status);
     const data = await response.json();
     const page = data.orderedDataStoreEntries ?? [];
@@ -90,6 +90,7 @@ export async function refreshLeaderboards(env, scheduledTime, fetcher = fetch) {
   }));
   const names = await publicNames(lists.flat(), fetcher);
   const payload = JSON.stringify({
+    scope: rankingScope,
     updatedAt: new Date(scheduledTime).toISOString(),
     ...Object.fromEntries(boards.map(({id}, index) => [id, publicScores(lists[index], names)])),
   });
@@ -116,7 +117,9 @@ export default {
     if (request.method !== 'GET') return new Response('{"error":"Method unavailable"}', {status: 405, headers});
     try {
       const snapshot = await env.DB.prepare('SELECT payload FROM leaderboard_snapshot WHERE id = 1').first();
-      if (!snapshot) return new Response(JSON.stringify({updatedAt: null, ...emptyBoards}), {headers});
+      if (!snapshot || JSON.parse(snapshot.payload).scope !== rankingScope) {
+        return new Response(emptySnapshot, {headers});
+      }
       headers.set('Cache-Control', 'public, max-age=60');
       return new Response(snapshot.payload, {headers});
     } catch {
