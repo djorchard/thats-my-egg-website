@@ -15,7 +15,7 @@ function board({id, heading, description, column}) {
 }
 
 export function leaderboards() {
-  return `<link rel="stylesheet" href="../leaderboards.css">
+  return `<link rel="stylesheet" href="../leaderboards.css?v=8">
   <div class="content-width leaderboards-page">
     <div class="leaderboards-intro">
       <h1>Global Top 100</h1>
@@ -30,5 +30,5 @@ export function leaderboards() {
     <noscript><p>Enable JavaScript to view the latest rankings.</p></noscript>
     ${boards.map(board).join('')}
   </div>
-  <script type="module" src="../leaderboards.js"></script>`;
+  <script type="module" src="../leaderboards.js?v=8"></script>`;
 }
