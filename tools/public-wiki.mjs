@@ -36,16 +36,17 @@ function validate(data) {
 
   const creatures = new Set();
   for (const creature of data.creatures) {
-    allowFields(creature, ['slug', 'name', 'description', 'animalCombination', 'region', 'image'], 'creature');
+    allowFields(creature, ['slug', 'name', 'description', 'animalCombination', 'region', 'image', 'archived'], 'creature');
     if (!slug(creature.slug) || creatures.has(creature.slug) ||
         ![creature.name, creature.description, creature.animalCombination].every(text) ||
+        ('archived' in creature && creature.archived !== true) ||
         !regions.has(creature.region) || !/^[a-z0-9-]+\.png$/.test(creature.image)) {
       throw Error(`Invalid public creature ${creature.slug}`);
     }
     creatures.add(creature.slug);
   }
   for (const region of data.regions) {
-    if (region.guardian && !data.creatures.some(c => c.name === region.guardian && c.region === region.id)) {
+    if (region.guardian && !data.creatures.some(c => !c.archived && c.name === region.guardian && c.region === region.id)) {
       throw Error(`Invalid public guardian in ${region.id}`);
     }
   }
@@ -95,7 +96,7 @@ function shell(data, base, path, title, body, {section = path, crumb = [], outli
   return `<link rel="stylesheet" href="${base}wiki.css">
     <div class="wiki-shell">
       <div class="wiki-toolbar">${nav(base, section, path)}${search ? searchForm(base) : ''}</div>
-      <article class="wiki-main${outline.length ? ' has-outline' : ''}">
+      <article class="wiki-main${outline.length ? ' has-outline' : ''}${path === 'creatures/' ? ' wiki-directory' : ''}">
         ${path ? `<nav class="wiki-breadcrumbs" aria-label="Breadcrumb"><ol>${trail}</ol></nav>` : ''}
         <header class="wiki-heading"><h1>${e(title)}</h1>${intro ? `<p class="wiki-lead">${e(intro)}</p>` : ''}</header>
         ${outline.length ? contents(outline) : ''}
@@ -123,9 +124,9 @@ function searchContents(data, regions, base) {
       title: g.title, path: guidePath(g), type: 'Guide', description: g.summary,
       terms: g.sections.flatMap(s => [s.title, ...s.paragraphs, ...(s.steps ?? [])]).join(' ')
     })),
-    ...data.creatures.map(c => ({
+    ...data.creatures.filter(c => !c.archived).map(c => ({
       title: c.name, path: creaturePath(c), type: 'Creature',
-      description: `${regions.get(c.region).name} · ${c.animalCombination}`, terms: c.description
+      description: `${regions.get(c.region).name} · ${c.animalCombination}`, terms: `${c.description} ${c.slug.replaceAll('-', ' ')}`
     })),
     ...data.regions.map(r => ({
       title: r.name, path: regionPath(r), type: 'Region', description: r.description,
@@ -146,6 +147,9 @@ export async function wikiPages(page) {
   const data = JSON.parse(await readFile(new URL('../content/public-wiki.json', import.meta.url), 'utf8'));
   validate(data);
   const regions = new Map(data.regions.map(region => [region.id, region]));
+  const activeCreatures = data.creatures.filter(creature => !creature.archived);
+  // The public roster follows the order of the in-game Discover collection.
+  const collectionGroups = Map.groupBy(activeCreatures, creature => creature.region);
   const entries = [];
   const add = (path, base, title, description, body, options) => {
     const url = `wiki/${path}`;
@@ -156,7 +160,7 @@ export async function wikiPages(page) {
   };
 
   let base = '../';
-  const featured = data.creatures.filter(c => ['labraduck', 'hamsturtle', 'donkeyote', 'kiwink'].includes(c.slug));
+  const featured = activeCreatures.filter(c => ['labraduck', 'hamsturtle', 'donkeyote', 'treewi'].includes(c.slug));
   const home = `<div class="wiki-welcome">
     <div><h2>Your first egg run</h2><p>Venture out from Home, take an egg, escape its guardian, and hatch a creature for your collection.</p>
     ${link(base, 'guides/getting-started/', 'Follow the first-egg guide')}</div>
@@ -164,7 +168,7 @@ export async function wikiPages(page) {
   </div>
   <p class="wiki-notice">${e(data.notice)}</p>
   <section class="wiki-section"><h2>Player guides</h2>${guideCards(data, base)}</section>
-  <section class="wiki-section"><div class="wiki-section-heading"><h2>Creature directory</h2>${link(base, 'creatures/', `Browse ${data.creatures.length} profiles`)}</div>
+  <section class="wiki-section"><div class="wiki-section-heading"><h2>Creature directory</h2>${link(base, 'creatures/', `Browse ${activeCreatures.length} profiles`)}</div>
     <ul class="wiki-creature-grid">${featured.map(c => creatureCard(c, regions, base)).join('')}</ul></section>
   <section class="wiki-section"><div class="wiki-section-heading"><h2>Regions</h2>${link(base, 'regions/', 'Browse all regions')}</div>
     <p>The trail through Sunnyside Backyard leads to Jungle Wilds, then branches into water, mountain, and sky routes.</p></section>`;
@@ -175,9 +179,15 @@ export async function wikiPages(page) {
   base = '../../';
   add('search/', base, 'Search the wiki', 'Find creatures, regions, and player guides.', searchContents(data, regions, base), {search: false});
   add('guides/', base, 'Player guides', 'Learn how to get your first egg, escape guardians, and care for pets.', guideCards(data, base));
-  add('creatures/', base, 'Creatures', 'Browse the illustrated creature directory.', `<ul class="wiki-creature-grid">${
-    data.creatures.map(c => creatureCard(c, regions, base)).join('')
-  }</ul>`, {intro: `${data.creatures.length} illustrated profiles. Browse by name or use wiki search to find a species by its animal combination.`});
+  const sections = [...collectionGroups].map(([id, creatures]) => ({region: regions.get(id), creatures, anchor: id.replaceAll('_', '-')}));
+  add('creatures/', base, 'Creatures', 'Browse creature profiles by biome and collection.',
+    sections.map(({region, creatures, anchor}) => `<section class="wiki-section" id="${anchor}">
+      <h2>${link(base, regionPath(region), region.name)}</h2>
+      <ul class="wiki-creature-grid">${creatures.map(c => creatureCard(c, regions, base)).join('')}</ul>
+    </section>`).join(''), {
+      intro: `Browse ${activeCreatures.length} illustrated profiles by biome, including Meteor and Special.`,
+      outline: sections.map(({region, anchor}) => [anchor, region.name])
+    });
 
   const routes = [...new Set(data.regions.map(r => r.route))];
   add('regions/', base, 'Regions', "Explore Home and the biomes of That's my Egg!",
@@ -185,14 +195,15 @@ export async function wikiPages(page) {
       <ul class="wiki-topic-list">${data.regions.filter(r => r.route === route).map(r =>
         `<li>${link(base, regionPath(r), r.name)}<p>${e(r.description)}</p></li>`
       ).join('')}</ul></section>`).join(''),
-    {intro: `Home and ${data.regions.length - 1} biomes, grouped by travel route.`, outline: routes.map((r, i) => [`route-${i}`, r])});
+    {intro: 'Home, the biomes grouped by travel route, and the Meteor and Special collections.', outline: routes.map((r, i) => [`route-${i}`, r])});
 
   base = '../../../';
   for (const creature of data.creatures) {
     const region = regions.get(creature.region);
     const guardian = region.guardian === creature.name ? [['Role', 'Regional guardian']] : [];
     const body = `<div class="wiki-profile">
-      <p class="wiki-lead">${e(creature.description)}</p>
+      <div><p class="wiki-lead">${e(creature.description)}</p>
+      ${creature.archived ? '<p class="wiki-notice">This creature is archived and is outside the current Discover roster.</p>' : ''}</div>
       <aside class="wiki-infobox" aria-label="${e(creature.name)} facts">
         <figure><img src="${base}wiki-assets/${creature.image}" width="512" height="512" alt="${e(creature.name)}">
         <figcaption>Creature artwork</figcaption></figure>
@@ -200,7 +211,7 @@ export async function wikiPages(page) {
       </aside>
       <section class="wiki-section"><h2>Related pages</h2>${related([
         link(base, regionPath(region), region.name),
-        link(base, 'guides/eggs-and-hatching/', 'Eggs and hatching'),
+        region.id === 'meteor' ? link(base, 'guides/meteor-eggs/', 'Meteor eggs') : link(base, 'guides/eggs-and-hatching/', 'Eggs and hatching'),
         link(base, 'guides/pets-and-gardens/', 'Pets and gardens')
       ])}</section>
     </div>`;
@@ -214,7 +225,9 @@ export async function wikiPages(page) {
     const body = guide.sections.map((section, i) => `<section class="wiki-section" id="${sections[i][0]}">
       <h2>${e(section.title)}</h2>${section.paragraphs.map(p => `<p>${e(p)}</p>`).join('')}
       ${section.steps ? `<ol class="wiki-steps">${section.steps.map(s => `<li>${e(s)}</li>`).join('')}</ol>` : ''}
-    </section>`).join('') + `<section class="wiki-section"><h2>Related guides</h2>${related(data.guides.filter(g =>
+    </section>`).join('') + (guide.slug === 'meteor-eggs' ? `<section class="wiki-section"><h2>Meteor creature profiles</h2>
+      ${related((collectionGroups.get('meteor') ?? []).map(creature => link(base, creaturePath(creature), creature.name)))}</section>` : '') +
+      `<section class="wiki-section"><h2>Related guides</h2>${related(data.guides.filter(g =>
       g.slug !== guide.slug
     ).map(g => link(base, guidePath(g), g.title)))}</section>`;
     add(guidePath(guide), base, guide.title, guide.summary, body, {
@@ -223,7 +236,7 @@ export async function wikiPages(page) {
   }
 
   for (const region of data.regions) {
-    const creatures = data.creatures.filter(c => c.region === region.id);
+    const creatures = collectionGroups.get(region.id) ?? [];
     const roster = region.previewRoster?.map(name => {
       const profile = creatures.find(c => c.name === name);
       return `<li>${profile ? link(base, creaturePath(profile), name) : e(name)}</li>`;
@@ -239,7 +252,7 @@ export async function wikiPages(page) {
       }</ul></section>` : ''}
       <section class="wiki-section"><h2>Related pages</h2>${related([
         link(base, 'regions/', 'All regions'), link(base, 'creatures/', 'Creature directory'),
-        link(base, 'guides/guardians-and-escapes/', 'Guardians and escapes')
+        region.id === 'meteor' ? link(base, 'guides/meteor-eggs/', 'Meteor eggs') : link(base, 'guides/guardians-and-escapes/', 'Guardians and escapes')
       ])}</section>`;
     add(regionPath(region), base, region.name, region.description, body, {
       section: 'regions/', crumb: [link(base, 'regions/', 'Regions')], intro: region.description

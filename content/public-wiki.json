@@ -3,70 +3,6 @@
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
-      "slug": "albatrossaurus",
-      "name": "Albatrossaurus Rex",
-      "description": "Slate-blue feathers and a cream crest frame Albatrossaurus Rex's amber eyes and hooked golden bill. It strides between fern beds, then spreads its broad wings to glide along the island cliffs.",
-      "animalCombination": "Tyrannosaurus rex + Albatross",
-      "region": "lost_world",
-      "image": "albatrossaurus.png"
-    },
-    {
-      "slug": "alpanda",
-      "name": "Alpanda",
-      "description": "Cloud-soft cream fleece, rounded dark ears and gentle eye markings give Alpanda a calm, thoughtful look. Its long neck rises above a dark shoulder band, while sturdy black legs and a little fluffy tail complete its soft silhouette.",
-      "animalCombination": "Alpaca + Panda",
-      "region": "farmland",
-      "image": "alpanda.png"
-    },
-    {
-      "slug": "armadillope",
-      "name": "Armadillope",
-      "description": "A nimble grazer wrapped in rounded bands of protective armour. Armadillope bounds across dry grass on slender legs, then folds itself into a compact shelter beneath a shady rock.",
-      "animalCombination": "Armadillo + Antelope",
-      "region": "desert",
-      "image": "armadillope.png"
-    },
-    {
-      "slug": "badgermunk",
-      "name": "Badgermunk",
-      "description": "A bright-eyed woodland burrower with a cream stripe, soft round ears and a broad banded tail. Badgermunk stashes seeds in tidy piles, then does a delighted little bounce when it finds one it forgot.",
-      "animalCombination": "American Badger + Eastern Chipmunk",
-      "region": "forest",
-      "image": "badgermunk.png"
-    },
-    {
-      "slug": "banaconda",
-      "name": "Banaconda",
-      "description": "A long, curved burrower with golden skin, tiny brown freckles and a smooth cream belly. Banaconda settles into warm loops beneath broad leaves and takes great care choosing its favourite patch of shade.",
-      "animalCombination": "Banana + Anaconda",
-      "region": "jungle",
-      "image": "banaconda.png"
-    },
-    {
-      "slug": "batacuda",
-      "name": "Batacuda",
-      "description": "A sleek blue swimmer with broad velvety wings and soft pointed ears. Batacuda follows ripples at dusk, sweeping low enough for its tail to brush the surface.",
-      "animalCombination": "Bat + Barracuda",
-      "region": "deep_ocean",
-      "image": "batacuda.png"
-    },
-    {
-      "slug": "bearbecue",
-      "name": "Bearbecue",
-      "description": "A broad-backed creature with a mantle of glowing feathers and a warm fan tail. Bearbecue pads along the rocky slopes, then folds its paws and lifts into the mountain air.",
-      "animalCombination": "Brown Bear + Phoenix",
-      "region": "volcano",
-      "image": "bearbecue.png"
-    },
-    {
-      "slug": "botterfly",
-      "name": "Botterfly",
-      "description": "Orange and turquoise patterns flow across Botterfly's soft coat, broad wings and long swimming tail. Its whiskered face stays alert as it paddles through quiet water or opens its wings above the reeds.",
-      "animalCombination": "Butterfly + Otter",
-      "region": "lake",
-      "image": "botterfly.png"
-    },
-    {
       "slug": "bunblebee",
       "name": "Bunblebee",
       "description": "A tiny, round pollinator with soft striped fluff, long listening ears and buzzing wings. Bunblebee drifts between flowers, gathering sweetness before curling up in a sheltered blossom.",
@@ -75,204 +11,12 @@
       "image": "bunblebee.png"
     },
     {
-      "slug": "chinchillark",
-      "name": "Chinchillark",
-      "description": "A bright-eyed cliff dweller with rosy ears, soft gray fur and pale blue flight feathers. Chinchillark flutters between high ledges and lands with a quick shuffle of its golden talons.",
-      "animalCombination": "Long-tailed Chinchilla + Eurasian Skylark",
-      "region": "sky_mountains",
-      "image": "chinchillark.png"
-    },
-    {
-      "slug": "clownurchin",
-      "name": "Clownurchin",
-      "description": "A bright orange swimmer with bold white bands, violet-tipped spines and broad fan-shaped fins. Clownurchin drifts between reef ledges, steering with tiny fin flicks before darting into a favourite sheltered nook.",
-      "animalCombination": "Clownfish + Sea Urchin",
-      "region": "coral_reef",
-      "image": "clownurchin.png"
-    },
-    {
-      "slug": "cluckitty",
-      "name": "Cluckitty",
-      "description": "A plump featherball with pointed ears, bright eyes and a tiny beak. Cluckitty purrs in warm nesting places, then springs up to chase any leaf that tumbles past.",
-      "animalCombination": "Chicken + Kitten",
-      "region": "farmland",
-      "image": "cluckitty.png"
-    },
-    {
       "slug": "cockapoodle",
       "name": "Cockapoodle",
       "description": "A lively curly-coated companion with soft hanging ears, a sunny crest and feathered wings. Cockapoodle bounds along on four gentle paws, lifting its feathered tail whenever something catches its attention.",
       "animalCombination": "Cockatoo + Poodle",
       "region": "backyard",
       "image": "cockapoodle.png"
-    },
-    {
-      "slug": "crabuki",
-      "name": "Crabuki",
-      "description": "A round, masked shore-dweller with a sturdy shell, eight quick legs and two broad pincers. Crabuki shuffles sideways when excited, leaving dotted tracks across the wet sand.",
-      "animalCombination": "Crab + Tanuki",
-      "region": "coral_reef",
-      "image": "crabuki.png"
-    },
-    {
-      "slug": "crocodoodle-doo",
-      "name": "Crocodoodle Doo",
-      "description": "A low, green prowler with a broad snout, tiny rounded teeth and a bright red crest. Crocodoodle Doo carries a proud fan of tail feathers and greets the morning with a call that ends in a bubbly little snap.",
-      "animalCombination": "Crocodile + Rooster",
-      "region": "lake",
-      "image": "crocodoodle-doo.png"
-    },
-    {
-      "slug": "dandylion",
-      "name": "Dandylion",
-      "description": "A golden wanderer with soft padded paws and a bright mane of yellow petals. Dandylion's warm coat ends in one fluffy white seed head at the tip of its tail, which bobs gently with every step.",
-      "animalCombination": "Lion + Dandelion",
-      "region": "jungle",
-      "image": "dandylion.png"
-    },
-    {
-      "slug": "donkeyote",
-      "name": "Donkeyote",
-      "description": "With tall ears, a golden mane and a bushy tail, Donkeyote trots along Clover Farm's fence lines and pauses to listen for the rustle of seed pods.",
-      "animalCombination": "Donkey + Coyote",
-      "region": "farmland",
-      "image": "donkeyote.png"
-    },
-    {
-      "slug": "dragorilla",
-      "name": "Dragorilla",
-      "description": "A broad-shouldered giant with powerful hands, emerald scales and folded membrane wings. Dragorilla can look imposing until it carefully cups a tiny flower between its enormous palms.",
-      "animalCombination": "Dragon + Gorilla",
-      "region": "volcano",
-      "image": "dragorilla.png"
-    },
-    {
-      "slug": "fennthorn",
-      "name": "Fennthorn",
-      "description": "Fennthorn pauses on rocky ground with its oversized ears raised and its blue-tipped tail held low.",
-      "animalCombination": "Fennec Fox + Thorny Devil",
-      "region": "volcano",
-      "image": "fennthorn.png"
-    },
-    {
-      "slug": "flamingoat",
-      "name": "Flamingoat",
-      "description": "Pink feathers cover Flamingoat's slender body, rising along a graceful neck to a bright face with tiny curved horns. It steps through shallow water on dainty dark hooves, carefully testing each stone before moving on.",
-      "animalCombination": "Flamingo + Goat",
-      "region": "farmland",
-      "image": "flamingoat.png"
-    },
-    {
-      "slug": "froggle",
-      "name": "Froggle",
-      "description": "An emerald glider with a little hooked beak, feathered wings and powerful folded hind legs. Froggle watches the water from high branches before springing into the air and gliding down among floating leaves.",
-      "animalCombination": "Frog + Eagle",
-      "region": "sky_foothills",
-      "image": "froggle.png"
-    },
-    {
-      "slug": "geckostrich",
-      "name": "Geckostrich",
-      "description": "Geckostrich crosses the dunes on long legs. Its small wings flare when it picks up speed.",
-      "animalCombination": "Leopard Gecko + Ostrich",
-      "region": "desert",
-      "image": "geckostrich.png"
-    },
-    {
-      "slug": "giraffish",
-      "name": "Giraffish",
-      "description": "A golden swimmer with a long spotted neck, small rounded head crests and flowing amber fins. Giraffish threads its neck through the reeds, steering its scaled body with a gentle sweep of its forked tail.",
-      "animalCombination": "Giraffe + Fish",
-      "region": "coral_reef",
-      "image": "giraffish.png"
-    },
-    {
-      "slug": "glidigan",
-      "name": "Glidigan",
-      "description": "Glidigan bounds across snowy ledges and stretches its feathered membranes to glide from cliff to cliff.",
-      "animalCombination": "Sugar Glider + White-tailed Ptarmigan",
-      "region": "sky_mountains",
-      "image": "glidigan.png"
-    },
-    {
-      "slug": "goosemoose",
-      "name": "Goosemoose",
-      "description": "A long-necked lake bird with broad wings and a pair of branching antlers. Goosemoose paddles between reed beds and lifts off across open water.",
-      "animalCombination": "Canada Goose + Moose",
-      "region": "lake",
-      "image": "goosemoose.png"
-    },
-    {
-      "slug": "hamsturtle",
-      "name": "Hamsturtle",
-      "description": "A round little forager with full cheeks, tiny paws and a sturdy shell. Hamsturtle carries its favourite hiding place everywhere, stopping often to tuck away another mouthful of food.",
-      "animalCombination": "Hamster + Turtle",
-      "region": "lake",
-      "image": "hamsturtle.png"
-    },
-    {
-      "slug": "harpyeena",
-      "name": "Harpyeena",
-      "description": "Rounded ears and broad feathered wings give Harpyeena its familiar outline. It pads along cliff paths and takes flight where the rock falls away.",
-      "animalCombination": "Harpy Eagle + Spotted Hyena",
-      "region": "sky_foothills",
-      "image": "harpyeena.png"
-    },
-    {
-      "slug": "hootopotamus",
-      "name": "Hootopotamus",
-      "description": "A round, downy water-dweller with bright amber eyes, a broad muzzle and soft feathered wings. Hootopotamus dozes beside cool pools by day, waking at dusk to listen for familiar calls.",
-      "animalCombination": "Owl + Hippopotamus",
-      "region": "lake",
-      "image": "hootopotamus.png"
-    },
-    {
-      "slug": "humminglow",
-      "name": "Humminglow",
-      "description": "Humminglow hovers among jungle flowers. At dusk its golden lantern shines between the leaves.",
-      "animalCombination": "Ruby-throated Hummingbird + Big Dipper Firefly",
-      "region": "jungle",
-      "image": "humminglow.png"
-    },
-    {
-      "slug": "iguanarwhal",
-      "name": "Iguanarwhal",
-      "description": "Iguanarwhal glides through the abyss with a long tusk, four fins and a broad tail fluke.",
-      "animalCombination": "Grand Cayman Blue Iguana + Narwhal",
-      "region": "deep_ocean",
-      "image": "iguanarwhal.png"
-    },
-    {
-      "slug": "jellyphant",
-      "name": "Jellyphant",
-      "description": "A translucent lavender drifter with a softly glowing dome, trailing frills and a long curling trunk. Jellyphant moves with a gentle sway, reaching out curiously as it passes through the water.",
-      "animalCombination": "Jellyfish + Elephant",
-      "region": "deep_ocean",
-      "image": "jellyphant.png"
-    },
-    {
-      "slug": "jerboar",
-      "name": "Jerboar",
-      "description": "Jerboar lifts its tall ears above the sand while its compact hooves pick a quick path between the rocks.",
-      "animalCombination": "Euphrates Jerboa + Eurasian Wild Boar",
-      "region": "desert",
-      "image": "jerboar.png"
-    },
-    {
-      "slug": "kiwink",
-      "name": "Kiwink",
-      "description": "Kiwink picks through leaf litter with its long bill. Its round body and scaled tail slip between roots and low branches.",
-      "animalCombination": "Kiwi + Skink",
-      "region": "forest",
-      "image": "kiwink.png"
-    },
-    {
-      "slug": "koalameleon",
-      "name": "Koalameleon",
-      "description": "A soft-eared climber with a broad dark nose, gentle eyes and a tightly curled tail. Koalameleon's coat shifts through shades of green as its mood changes, helping it settle quietly among the leaves.",
-      "animalCombination": "Koala + Chameleon",
-      "region": "forest",
-      "image": "koalameleon.png"
     },
     {
       "slug": "labraduck",
@@ -291,12 +35,124 @@
       "image": "ladymole.png"
     },
     {
-      "slug": "lobsteray",
-      "name": "Lobsteray",
-      "description": "Lobsteray flaps its broad fins just above the sand and feels between reef rocks with its antennae.",
-      "animalCombination": "American Lobster + Cownose Ray",
-      "region": "coral_reef",
-      "image": "lobsteray.png"
+      "slug": "squeakapede",
+      "name": "Squeakapede",
+      "description": "Squeakapede rustles through the garden on a rippling row of pink paws, sniffing for seeds beneath fallen leaves. Its soft grey rings bunch gently whenever it stops to wiggle its antennae.",
+      "animalCombination": "Millipede + Mouse",
+      "region": "backyard",
+      "image": "squeakapede.png"
+    },
+    {
+      "slug": "wriggsalotl",
+      "name": "Wriggsalotl",
+      "description": "A cheerful little burrower with a long, flexible body and fluttering frilled gills. Wriggsalotl slips through damp soil and wriggles with delight whenever it finds a fresh puddle.",
+      "animalCombination": "Worm + Axolotl",
+      "region": "backyard",
+      "image": "wriggsalotl.png"
+    },
+    {
+      "slug": "humminglow",
+      "name": "Humminglow",
+      "description": "Humminglow hovers among garden flowers. At dusk its golden lantern shines between the leaves.",
+      "animalCombination": "Ruby-throated Hummingbird + Big Dipper Firefly",
+      "region": "backyard",
+      "image": "humminglow.png"
+    },
+    {
+      "slug": "alpanda",
+      "name": "Alpanda",
+      "description": "Cloud-soft cream fleece, rounded dark ears and gentle eye markings give Alpanda a calm, thoughtful look. Its long neck rises above a dark shoulder band, while sturdy black legs and a little fluffy tail complete its soft silhouette.",
+      "animalCombination": "Alpaca + Panda",
+      "region": "farmland",
+      "image": "alpanda.png"
+    },
+    {
+      "slug": "cluckitty",
+      "name": "Cluckitty",
+      "description": "A plump featherball with pointed ears, bright eyes and a tiny beak. Cluckitty purrs in warm nesting places, then springs up to chase any leaf that tumbles past.",
+      "animalCombination": "Chicken + Kitten",
+      "region": "farmland",
+      "image": "cluckitty.png"
+    },
+    {
+      "slug": "donkeyote",
+      "name": "Donkeyote",
+      "description": "With tall ears, a golden mane and a bushy tail, Donkeyote trots along Clover Farm's fence lines and pauses to listen for the rustle of seed pods.",
+      "animalCombination": "Donkey + Coyote",
+      "region": "farmland",
+      "image": "donkeyote.png"
+    },
+    {
+      "slug": "mooroo",
+      "name": "Kangamoo",
+      "description": "A spotted hopper with tall ears, small ivory horns and a broad pink muzzle. Kangamoo holds its short hoofed forelimbs above a roomy pouch, using powerful hind legs and a thick tufted tail to bound between grassy clearings.",
+      "animalCombination": "Cow + Kangaroo",
+      "region": "farmland",
+      "image": "mooroo.png"
+    },
+    {
+      "slug": "puglet",
+      "name": "Puglet",
+      "description": "A plump little companion with expressive brown eyes, a wrinkled dark muzzle and a soft pink snout. Puglet shuffles on tiny hooves and curls its tail tightly before settling into the warmest patch of straw.",
+      "animalCombination": "Pig + Pug",
+      "region": "farmland",
+      "image": "puglet.png"
+    },
+    {
+      "slug": "flamingoat",
+      "name": "Flamingoat",
+      "description": "Pink feathers cover Flamingoat's slender body, rising along a graceful neck to a bright face with tiny curved horns. It steps through shallow water on dainty dark hooves, carefully testing each stone before moving on.",
+      "animalCombination": "Flamingo + Goat",
+      "region": "farmland",
+      "image": "flamingoat.png"
+    },
+    {
+      "slug": "woolrus",
+      "name": "Woolrus",
+      "description": "Thick cream curls surround Woolrus's round body, broad muzzle and two small ivory tusks. Its soft whiskers twitch above sturdy split hooves as it searches for tender shoots.",
+      "animalCombination": "Sheep + Walrus",
+      "region": "farmland",
+      "image": "woolrus.png"
+    },
+    {
+      "slug": "goosemoose",
+      "name": "Goosemoose",
+      "description": "A long-necked lake bird with broad wings and a pair of branching antlers. Goosemoose paddles between reed beds and lifts off across open water.",
+      "animalCombination": "Canada Goose + Moose",
+      "region": "lake",
+      "image": "goosemoose.png"
+    },
+    {
+      "slug": "hamsturtle",
+      "name": "Hamsturtle",
+      "description": "A round little forager with full cheeks, tiny paws and a sturdy shell. Hamsturtle carries its favourite hiding place everywhere, stopping often to tuck away another mouthful of food.",
+      "animalCombination": "Hamster + Turtle",
+      "region": "lake",
+      "image": "hamsturtle.png"
+    },
+    {
+      "slug": "platypuffin",
+      "name": "Platypuffin",
+      "description": "Warm brown feathers, cream cheek patches and a broad orange bill give Platypuffin a cheerful face. It waddles along quiet shores, paddles through the reeds and takes short, busy flights over the lake. Its wide flat tail leaves little ripples wherever it goes.",
+      "animalCombination": "Platypus + Atlantic Puffin",
+      "region": "lake",
+      "image": "platypuffin.png"
+    },
+    {
+      "slug": "crocodoodle-doo",
+      "name": "Crocodoodle Doo",
+      "description": "A low, green prowler with a broad snout, tiny rounded teeth and a bright red crest. Crocodoodle Doo carries a proud fan of tail feathers and greets the morning with a call that ends in a bubbly little snap.",
+      "animalCombination": "Crocodile + Rooster",
+      "region": "lake",
+      "image": "crocodoodle-doo.png"
+    },
+    {
+      "slug": "hootopotamus",
+      "name": "Hootopotamus",
+      "description": "A round, downy water-dweller with bright amber eyes, a broad muzzle and soft feathered wings. Hootopotamus dozes beside cool pools by day, waking at dusk to listen for familiar calls.",
+      "animalCombination": "Owl + Hippopotamus",
+      "region": "lake",
+      "image": "hootopotamus.png"
     },
     {
       "slug": "manapill",
@@ -307,20 +163,76 @@
       "image": "manapill.png"
     },
     {
-      "slug": "meerkabou",
-      "name": "Meerkabou",
-      "description": "A watchful little sentinel with velvety antlers and a thick, fluffy collar. Meerkabou rises onto its sturdy back feet to announce every visitor, sometimes sounding the alarm for a falling leaf.",
-      "animalCombination": "Meerkat + Caribou",
-      "region": "desert",
-      "image": "meerkabou.png"
+      "slug": "purranha",
+      "name": "Purranha",
+      "description": "Silver-blue scales and dark flowing stripes cover Purranha's rounded body. Bright blue eyes, pink ear fins and a tiny triangular-toothed grin give it a playful look, while fine whiskers frame a shallow cream muzzle that blends smoothly into its gilled sides.",
+      "animalCombination": "Cat + Piranha",
+      "region": "lake",
+      "image": "purranha.png"
     },
     {
-      "slug": "mooroo",
-      "name": "Mooroo",
-      "description": "A spotted hopper with tall ears, small ivory horns and a broad pink muzzle. Mooroo holds its short hoofed forelimbs above a roomy pouch, using powerful hind legs and a thick tufted tail to bound between grassy clearings.",
-      "animalCombination": "Cow + Kangaroo",
-      "region": "farmland",
-      "image": "mooroo.png"
+      "slug": "botterfly",
+      "name": "Botterfly",
+      "description": "Orange and turquoise patterns flow across Botterfly's soft coat, broad wings and long swimming tail. Its whiskered face stays alert as it paddles through quiet water or opens its wings above the reeds.",
+      "animalCombination": "Butterfly + Otter",
+      "region": "forest",
+      "image": "botterfly.png"
+    },
+    {
+      "slug": "treewi",
+      "name": "Treewi",
+      "description": "Treewi shuffles through the leaf litter on rootlike feet. Two ferns bob above its bark plates as it pokes under fallen leaves for snacks.",
+      "animalCombination": "Kiwi + Ent",
+      "region": "forest",
+      "image": "treewi.png"
+    },
+    {
+      "slug": "badgermunk",
+      "name": "Badgermunk",
+      "description": "A bright-eyed woodland burrower with a cream stripe, soft round ears and a broad banded tail. Badgermunk stashes seeds in tidy piles, then does a delighted little bounce when it finds one it forgot.",
+      "animalCombination": "American Badger + Eastern Chipmunk",
+      "region": "forest",
+      "image": "badgermunk.png"
+    },
+    {
+      "slug": "koalameleon",
+      "name": "Koalameleon",
+      "description": "A soft-eared climber with a broad dark nose, gentle eyes and a tightly curled tail. Koalameleon's coat shifts through shades of green as its mood changes, helping it settle quietly among the leaves.",
+      "animalCombination": "Koala + Chameleon",
+      "region": "forest",
+      "image": "koalameleon.png"
+    },
+    {
+      "slug": "porcupython",
+      "name": "Porcupython",
+      "description": "Soft-tipped quills cover Porcupython's long, flexible back, leaving its belly smooth. It watches the world with a patient gaze before winding into a cosy coil with its delicate underside tucked safely away.",
+      "animalCombination": "Porcupine + Python",
+      "region": "forest",
+      "image": "porcupython.png"
+    },
+    {
+      "slug": "quokkaflash",
+      "name": "Quokkacopter",
+      "description": "Quokkacopter bounds through the reeds and takes off on four rainbow-veined wings.",
+      "animalCombination": "Quokka + Common Green Darner Dragonfly",
+      "region": "forest",
+      "image": "quokkaflash.png"
+    },
+    {
+      "slug": "skunkle-ant",
+      "name": "Skunkle Ant",
+      "description": "Skunkle Ant scurries through leaf litter on six sturdy legs, tapping the ground with its pale-tipped antennae. Its cream bands and fluffy plume disappear beneath the roots when it stops to stash a snack.",
+      "animalCombination": "Striped Skunk + Black Garden Ant",
+      "region": "forest",
+      "image": "skunkle-ant.png"
+    },
+    {
+      "slug": "banaconda",
+      "name": "Bananaconda",
+      "description": "A long, curved burrower with golden skin, tiny brown freckles and a smooth cream belly. Banaconda settles into warm loops beneath broad leaves and takes great care choosing its favourite patch of shade.",
+      "animalCombination": "Banana + Anaconda",
+      "region": "jungle",
+      "image": "banaconda.png"
     },
     {
       "slug": "pangolinx",
@@ -332,91 +244,19 @@
     },
     {
       "slug": "peacobara",
-      "name": "Peacobara",
-      "description": "Shimmering teal, emerald and blue feathers cover Peacobara's rounded body and gentle face. It moves with quiet composure, its splendid tail fan patterned with golden eyespots.",
+      "name": "Peacockybara",
+      "description": "Shimmering teal, emerald and blue feathers cover Peacockybara's rounded body and gentle face. It moves with quiet composure, its splendid tail fan patterned with golden eyespots.",
       "animalCombination": "Peacock + Capybara",
       "region": "jungle",
       "image": "peacobara.png"
     },
     {
-      "slug": "pelicanary",
-      "name": "Pelicanary",
-      "description": "A bright yellow flier with a long curved bill, a roomy throat pouch and tiny webbed feet. Pelicanary carries smooth pebbles to its nest, pausing between trips to sing from a favourite perch.",
-      "animalCombination": "Pelican + Canary",
-      "region": "coral_reef",
-      "image": "pelicanary.png"
-    },
-    {
-      "slug": "platypuffin",
-      "name": "Platypuffin",
-      "description": "Warm brown feathers, cream cheek patches and a broad orange bill give Platypuffin a cheerful face. It waddles along quiet shores, paddles through the reeds and takes short, busy flights over the lake. Its wide flat tail leaves little ripples wherever it goes.",
-      "animalCombination": "Platypus + Atlantic Puffin",
-      "region": "lake",
-      "image": "platypuffin.png"
-    },
-    {
-      "slug": "porcupython",
-      "name": "Porcupython",
-      "description": "Soft-tipped quills cover Porcupython's long, flexible back, leaving its belly smooth. It watches the world with a patient gaze before winding into a cosy coil with its delicate underside tucked safely away.",
-      "animalCombination": "Porcupine + Python",
-      "region": "forest",
-      "image": "porcupython.png"
-    },
-    {
-      "slug": "puffalo",
-      "name": "Puffalo",
-      "description": "A sturdy, round grazer with small curved horns, tiny fins and soft, blunt spines. When startled, Puffalo inflates its belly into a great wobbling ball, looking more surprised than anyone around it.",
-      "animalCombination": "Pufferfish + Buffalo",
-      "region": "coral_reef",
-      "image": "puffalo.png"
-    },
-    {
-      "slug": "puglet",
-      "name": "Puglet",
-      "description": "A plump little companion with expressive brown eyes, a wrinkled dark muzzle and a soft pink snout. Puglet shuffles on tiny hooves and curls its tail tightly before settling into the warmest patch of straw.",
-      "animalCombination": "Pig + Pug",
-      "region": "farmland",
-      "image": "puglet.png"
-    },
-    {
-      "slug": "purranha",
-      "name": "Purranha",
-      "description": "Silver-blue scales and dark flowing stripes cover Purranha's rounded body. Bright blue eyes, pink ear fins and a tiny triangular-toothed grin give it a playful look, while fine whiskers frame a shallow cream muzzle that blends smoothly into its gilled sides.",
-      "animalCombination": "Cat + Piranha",
-      "region": "lake",
-      "image": "purranha.png"
-    },
-    {
-      "slug": "quokkaflash",
-      "name": "Quokkaflash",
-      "description": "Quokkaflash bounds through the reeds and takes off on four rainbow-veined wings.",
-      "animalCombination": "Quokka + Common Green Darner Dragonfly",
-      "region": "lake",
-      "image": "quokkaflash.png"
-    },
-    {
-      "slug": "scorpicorn",
-      "name": "Scorpicorn",
-      "description": "Pearly armour, a flowing lavender mane and a golden spiral horn give Scorpicorn a luminous silhouette. Six small legs carry it forward, with rounded pincers at the front and a curling gold-tipped tail above its back.",
-      "animalCombination": "Scorpion + Unicorn",
-      "region": "inferno",
-      "image": "scorpicorn.png"
-    },
-    {
-      "slug": "shrimpanzee",
-      "name": "Shrimpanzee",
-      "description": "Shrimpanzee props itself on broad knuckles on dry ground and sweeps its arms and tail fan to swim.",
-      "animalCombination": "Pink Shrimp + Chimpanzee",
-      "region": "deep_ocean",
-      "image": "shrimpanzee.png"
-    },
-    {
-      "slug": "slothtopus",
-      "name": "Slothtopus",
-      "description": "A gentle deepwater dweller with warm brown fur, a cream face and eight curling arms lined with rounded suckers. Slothtopus drifts through quiet currents, slowly gathering its arms before easing into another unhurried swim.",
-      "animalCombination": "Sloth + Octopus",
-      "region": "deep_ocean",
-      "image": "slothtopus.png"
+      "slug": "tapirrot",
+      "name": "Tapirrot",
+      "description": "Tapirrot trots between jungle roots, sniffing out ripe fruit with its soft snout. Its bright crest bobs as it explores, and its red, yellow and blue wings open to carry it across streams.",
+      "animalCombination": "Tapir + Scarlet Macaw",
+      "region": "jungle",
+      "image": "tapirrot.png"
     },
     {
       "slug": "tarantulama",
@@ -427,12 +267,44 @@
       "image": "tarantulama.png"
     },
     {
-      "slug": "tricerahops",
-      "name": "Tricerahops",
-      "description": "A sturdy mint-green island dweller with teal spots, three orange horns and a broad cream-edged frill. Tricerahops browses fern beds at an easy walk, then springs into low bounds when something catches its eye.",
-      "animalCombination": "Triceratops + Cane Toad",
-      "region": "lost_world",
-      "image": "tricerahops.png"
+      "slug": "dandylion",
+      "name": "Dandylion",
+      "description": "A golden wanderer with soft padded paws and a bright mane of yellow petals. Dandylion's warm coat ends in one fluffy white seed head at the tip of its tail, which bobs gently with every step.",
+      "animalCombination": "Lion + Dandelion",
+      "region": "jungle",
+      "image": "dandylion.png"
+    },
+    {
+      "slug": "tigebra",
+      "name": "Tigebra",
+      "description": "Tigebra pads through the undergrowth on soft paws. Its striped ears perk up before it pounces.",
+      "animalCombination": "Tiger + Zebra",
+      "region": "jungle",
+      "image": "tigebra.png"
+    },
+    {
+      "slug": "armadillope",
+      "name": "Armadillope",
+      "description": "A nimble grazer wrapped in rounded bands of protective armour. Armadillope bounds across dry grass on slender legs, then folds itself into a compact shelter beneath a shady rock.",
+      "animalCombination": "Armadillo + Antelope",
+      "region": "desert",
+      "image": "armadillope.png"
+    },
+    {
+      "slug": "geckostrich",
+      "name": "Geckostrich",
+      "description": "Geckostrich crosses the dunes on long legs. Its small wings flare when it picks up speed.",
+      "animalCombination": "Leopard Gecko + Ostrich",
+      "region": "desert",
+      "image": "geckostrich.png"
+    },
+    {
+      "slug": "swobra",
+      "name": "Swobra",
+      "description": "Swobra trails its long tail behind it like a ribbon. Its gold-marked hood rises above the water as its webbed feet paddle beneath the surface.",
+      "animalCombination": "Swan + Cobra",
+      "region": "desert",
+      "image": "swobra.png"
     },
     {
       "slug": "vulturkey",
@@ -443,20 +315,390 @@
       "image": "vulturkey.png"
     },
     {
-      "slug": "woolrus",
-      "name": "Woolrus",
-      "description": "Thick cream curls surround Woolrus's round body, broad muzzle and two small ivory tusks. Its soft whiskers twitch above sturdy split hooves as it searches for tender shoots.",
-      "animalCombination": "Sheep + Walrus",
-      "region": "farmland",
-      "image": "woolrus.png"
+      "slug": "camoucan",
+      "name": "Camoucan",
+      "description": "Camoucan sways along on long padded legs, its feather cape settling over its hump. A bright toucan bill peeks over the dunes.",
+      "animalCombination": "Camel + Toucan",
+      "region": "desert",
+      "image": "camoucan.png"
     },
     {
-      "slug": "wriggsalotl",
-      "name": "Wriggsalotl",
-      "description": "A cheerful little burrower with a long, flexible body and fluttering frilled gills. Wriggsalotl slips through damp soil and wriggles with delight whenever it finds a fresh puddle.",
-      "animalCombination": "Worm + Axolotl",
-      "region": "backyard",
-      "image": "wriggsalotl.png"
+      "slug": "jerboar",
+      "name": "Jerboar",
+      "description": "Jerboar lifts its tall ears above the sand while its compact hooves pick a quick path between the rocks.",
+      "animalCombination": "Euphrates Jerboa + Eurasian Wild Boar",
+      "region": "desert",
+      "image": "jerboar.png"
+    },
+    {
+      "slug": "meerkabou",
+      "name": "Meerkabou",
+      "description": "A watchful little sentinel with velvety antlers and a thick, fluffy collar. Meerkabou rises onto its sturdy back feet to announce every visitor, sometimes sounding the alarm for a falling leaf.",
+      "animalCombination": "Meerkat + Caribou",
+      "region": "desert",
+      "image": "meerkabou.png"
+    },
+    {
+      "slug": "harpyeena",
+      "name": "Harpyeena",
+      "description": "Rounded ears and broad feathered wings give Harpyeena its familiar outline. It pads along cliff paths and takes flight where the rock falls away.",
+      "animalCombination": "Harpy Eagle + Spotted Hyena",
+      "region": "volcano",
+      "image": "harpyeena.png"
+    },
+    {
+      "slug": "sizzilizard",
+      "name": "Sizzilizard",
+      "description": "Sizzilizard scampers across warm lava stone, flicking its long tail for balance. It pecks for seeds and beetles in the cracks between the rocks.",
+      "animalCombination": "Galapagos lava lizard + Volcano junco",
+      "region": "volcano",
+      "image": "sizzilizard.png"
+    },
+    {
+      "slug": "bearbecue",
+      "name": "Bearbecue",
+      "description": "A broad-backed creature with a mantle of glowing feathers and a warm fan tail. Bearbecue pads along the rocky slopes, then folds its paws and lifts into the mountain air.",
+      "animalCombination": "Brown Bear + Phoenix",
+      "region": "volcano",
+      "image": "bearbecue.png"
+    },
+    {
+      "slug": "cracklecrest",
+      "name": "Cracklecrest",
+      "description": "Cracklecrest lifts its copper crest when it hears a sound. Its sensitive whiskers help it find its way between rocks, and its spotted tail steadies it on narrow ledges.",
+      "animalCombination": "Spotted-tailed quoll + Hoopoe",
+      "region": "volcano",
+      "image": "cracklecrest.png"
+    },
+    {
+      "slug": "dragorilla",
+      "name": "Dragorilla",
+      "description": "A broad-shouldered giant with powerful hands, emerald scales and folded membrane wings. Dragorilla can look imposing until it carefully cups a tiny flower between its enormous palms.",
+      "animalCombination": "Dragon + Gorilla",
+      "region": "volcano",
+      "image": "dragorilla.png"
+    },
+    {
+      "slug": "rhinomodo",
+      "name": "Rhinomodo",
+      "description": "Rhinomodo plants its broad feet before charging, sweeping its long scaly tail behind its horn.",
+      "animalCombination": "Rhinoceros + Komodo dragon",
+      "region": "volcano",
+      "image": "rhinomodo.png"
+    },
+    {
+      "slug": "tuamander",
+      "name": "Tuamander",
+      "description": "Tuamander spends the day under damp roots and mossy stones. It scurries out after rain to hunt insects, its ivory spines peeking above the leaf litter.",
+      "animalCombination": "Fire Salamander + Tuatara",
+      "region": "volcano",
+      "image": "tuamander.png"
+    },
+    {
+      "slug": "aardbark",
+      "name": "Aardbark",
+      "description": "Aardbark sniffs out trails in warm ash and digs between the rocks with its broad front paws.",
+      "animalCombination": "African wild dog + Aardvark",
+      "region": "inferno",
+      "image": "aardbark.png"
+    },
+    {
+      "slug": "lemu",
+      "name": "Lemu",
+      "description": "Lemu picks its way across warm stone, keeping its striped tail curled above its back. It lowers its head when it runs.",
+      "animalCombination": "Ring-tailed lemur + Emu",
+      "region": "inferno",
+      "image": "lemu.png"
+    },
+    {
+      "slug": "scorpicorn",
+      "name": "Scorpicorn",
+      "description": "Pearly armour, a flowing lavender mane and a golden spiral horn give Scorpicorn a luminous silhouette. Six small legs carry it forward, with rounded pincers at the front and a curling gold-tipped tail above its back.",
+      "animalCombination": "Scorpion + Unicorn",
+      "region": "inferno",
+      "image": "scorpicorn.png"
+    },
+    {
+      "slug": "snanglerfish",
+      "name": "Snanglerfish",
+      "description": "Snanglerfish creeps along warm stone, sweeping its amber lure over the cracks. It tucks its feelers close when a shadow passes.",
+      "animalCombination": "Anglerfish + Land snail",
+      "region": "inferno",
+      "image": "snanglerfish.png"
+    },
+    {
+      "slug": "twigfrill",
+      "name": "Twigfrill",
+      "description": "Twigfrill creeps between warm rocks, then spreads its frill when it hears footsteps.",
+      "animalCombination": "Frilled lizard + Thorny stick insect",
+      "region": "inferno",
+      "image": "twigfrill.png"
+    },
+    {
+      "slug": "thorny-mantis",
+      "name": "Thorny Mantis",
+      "description": "Thorny Mantis picks its way across the hot rock with its hooked claws held high, then pauses to watch the glowing cracks beneath its feet.",
+      "animalCombination": "Thorny Devil + Praying Mantis",
+      "region": "inferno",
+      "image": "thorny-mantis.png"
+    },
+    {
+      "slug": "wolverevil",
+      "name": "Wolverevil",
+      "description": "Wolverevil pads through the ash with its nose low and bursts forward when it catches a scent.",
+      "animalCombination": "Wolverine + Tasmanian devil",
+      "region": "inferno",
+      "image": "wolverevil.png"
+    },
+    {
+      "slug": "froggle",
+      "name": "Froggle",
+      "description": "An emerald glider with a little hooked beak, feathered wings and powerful folded hind legs. Froggle watches the water from high branches before springing into the air and gliding down among floating leaves.",
+      "animalCombination": "Frog + Eagle",
+      "region": "sky_foothills",
+      "image": "froggle.png"
+    },
+    {
+      "slug": "pumacuna",
+      "name": "Pumacuña",
+      "description": "Pumacuña pads along snowy ledges on soft paws. Its thick cream fleece keeps its chest warm, and its long tail helps it balance on narrow rocks.",
+      "animalCombination": "Cougar + Vicuña",
+      "region": "sky_mountains",
+      "image": "pumacuna.png"
+    },
+    {
+      "slug": "ferretwyrm",
+      "name": "Ferretwyrm",
+      "description": "Ferretwyrm slips between snowy ledges on four sturdy paws, its frost-blue back plates brushing the drifts. A long supple body and broad tail help it steer playful belly slides across Cloudtop Cliffs.",
+      "animalCombination": "Ferret + Dragon",
+      "region": "sky_mountains",
+      "image": "ferretwyrm.png"
+    },
+    {
+      "slug": "glidigan",
+      "name": "Sugarwing",
+      "description": "Sugarwing bounds across snowy ledges and stretches its feathered membranes to glide from cliff to cliff.",
+      "animalCombination": "Sugar Glider + White-tailed Ptarmigan",
+      "region": "sky_mountains",
+      "image": "glidigan.png"
+    },
+    {
+      "slug": "chinchillark",
+      "name": "Chinchillark",
+      "description": "A bright-eyed cliff dweller with rosy ears, soft gray fur and pale blue flight feathers. Chinchillark flutters between high ledges and lands with a quick shuffle of its golden talons.",
+      "animalCombination": "Long-tailed Chinchilla + Eurasian Skylark",
+      "region": "sky_mountains",
+      "image": "chinchillark.png"
+    },
+    {
+      "slug": "lumifin",
+      "name": "Lumifin",
+      "description": "Lumifin hovers on four soft fins. The warm light inside its body brightens as it drifts upwards.",
+      "animalCombination": "Sea angel + Lanternfish",
+      "region": "outer_space",
+      "image": "lumifin.png"
+    },
+    {
+      "slug": "skitterhusk",
+      "name": "Skitterhusk",
+      "description": "Skitterhusk creeps between rocks on broad fin-paws. The small fins along its back ripple when it squeezes through a gap.",
+      "animalCombination": "Mudskipper + Bichir",
+      "region": "outer_space",
+      "image": "skitterhusk.png"
+    },
+    {
+      "slug": "sneezepuff",
+      "name": "Sneezepuff",
+      "description": "Sneezepuff purrs with its paws tucked under its coat. A sneeze fluffs up its tail and exposes bright flecks beneath the fur.",
+      "animalCombination": "Pika + Sea mouse",
+      "region": "outer_space",
+      "image": "sneezepuff.png"
+    },
+    {
+      "slug": "lobsteray",
+      "name": "Lobsteray",
+      "description": "Lobsteray flaps its broad fins just above the sand and feels between reef rocks with its antennae.",
+      "animalCombination": "American Lobster + Cownose Ray",
+      "region": "coral_reef",
+      "image": "lobsteray.png"
+    },
+    {
+      "slug": "clownurchin",
+      "name": "Clownurchin",
+      "description": "A bright orange swimmer with bold white bands, violet-tipped spines and broad fan-shaped fins. Clownurchin drifts between reef ledges, steering with tiny fin flicks before darting into a favourite sheltered nook.",
+      "animalCombination": "Clownfish + Sea Urchin",
+      "region": "coral_reef",
+      "image": "clownurchin.png"
+    },
+    {
+      "slug": "crabuki",
+      "name": "Crabanuki",
+      "description": "A round, masked shore-dweller with a sturdy shell, eight quick legs and two broad pincers. Crabanuki shuffles sideways when excited, leaving dotted tracks across the wet sand.",
+      "animalCombination": "Crab + Tanuki",
+      "region": "coral_reef",
+      "image": "crabuki.png"
+    },
+    {
+      "slug": "giraffish",
+      "name": "Giraffish",
+      "description": "A golden swimmer with a long spotted neck, small rounded head crests and flowing amber fins. Giraffish threads its neck through the reeds, steering its scaled body with a gentle sweep of its forked tail.",
+      "animalCombination": "Giraffe + Fish",
+      "region": "coral_reef",
+      "image": "giraffish.png"
+    },
+    {
+      "slug": "pelicanary",
+      "name": "Pelicanary",
+      "description": "A bright yellow flier with a long curved bill, a roomy throat pouch and tiny webbed feet. Pelicanary carries smooth pebbles to its nest, pausing between trips to sing from a favourite perch.",
+      "animalCombination": "Pelican + Canary",
+      "region": "coral_reef",
+      "image": "pelicanary.png"
+    },
+    {
+      "slug": "puffalo",
+      "name": "Puffalo",
+      "description": "A sturdy, round grazer with small curved horns, tiny fins and soft, blunt spines. When startled, Puffalo inflates its belly into a great wobbling ball, looking more surprised than anyone around it.",
+      "animalCombination": "Pufferfish + Buffalo",
+      "region": "coral_reef",
+      "image": "puffalo.png"
+    },
+    {
+      "slug": "iguanarwhal",
+      "name": "Iguanarwhal",
+      "description": "Iguanarwhal glides through the abyss with a long tusk, four fins and a broad tail fluke.",
+      "animalCombination": "Grand Cayman Blue Iguana + Narwhal",
+      "region": "deep_ocean",
+      "image": "iguanarwhal.png"
+    },
+    {
+      "slug": "shrimpanzee",
+      "name": "Shrimpanzee",
+      "description": "Shrimpanzee props itself on broad knuckles on dry ground and sweeps its arms and tail fan to swim.",
+      "animalCombination": "Pink Shrimp + Chimpanzee",
+      "region": "deep_ocean",
+      "image": "shrimpanzee.png"
+    },
+    {
+      "slug": "batacuda",
+      "name": "Batacuda",
+      "description": "A sleek blue swimmer with broad velvety wings and soft pointed ears. Batacuda follows ripples at dusk, sweeping low enough for its tail to brush the surface.",
+      "animalCombination": "Bat + Barracuda",
+      "region": "deep_ocean",
+      "image": "batacuda.png"
+    },
+    {
+      "slug": "jellyphant",
+      "name": "Jellyphant",
+      "description": "A translucent lavender drifter with a softly glowing dome, trailing frills and a long curling trunk. Jellyphant moves with a gentle sway, reaching out curiously as it passes through the water.",
+      "animalCombination": "Jellyfish + Elephant",
+      "region": "deep_ocean",
+      "image": "jellyphant.png"
+    },
+    {
+      "slug": "slothtopus",
+      "name": "Slothtopus",
+      "description": "A gentle deepwater dweller with warm brown fur, a cream face and eight curling arms lined with rounded suckers. Slothtopus drifts through quiet currents, slowly gathering its arms before easing into another unhurried swim.",
+      "animalCombination": "Sloth + Octopus",
+      "region": "deep_ocean",
+      "image": "slothtopus.png"
+    },
+    {
+      "slug": "tricerahops",
+      "name": "Tricerahops",
+      "description": "A sturdy mint-green island dweller with teal spots, three orange horns and a broad cream-edged frill. Tricerahops browses fern beds at an easy walk, then springs into low bounds when something catches its eye.",
+      "animalCombination": "Triceratops + Cane Toad",
+      "region": "lost_world",
+      "image": "tricerahops.png"
+    },
+    {
+      "slug": "albatrossaurus",
+      "name": "Albatrossaurus Rex",
+      "description": "Slate-blue feathers and a cream crest frame Albatrossaurus Rex's amber eyes and hooked golden bill. It strides between fern beds, then spreads its broad wings to glide along the island cliffs.",
+      "animalCombination": "Tyrannosaurus rex + Albatross",
+      "region": "lost_world",
+      "image": "albatrossaurus.png"
+    },
+    {
+      "slug": "cindergoo",
+      "name": "Cindergoo",
+      "description": "Cindergoo ripples forwards on a broad amber foot. Three black meteor chips shift on its back as it stretches to inspect a pebble.",
+      "animalCombination": "Velvet worm + Sea cucumber",
+      "region": "meteor",
+      "image": "cindergoo.png"
+    },
+    {
+      "slug": "grim-creeper",
+      "name": "Grim Creeper",
+      "description": "Glowing teal lines run across this purple pet. It hides in space rocks and feels a tremor through its square feet.",
+      "animalCombination": "Unknown",
+      "region": "meteor",
+      "image": "grim-creeper.png"
+    },
+    {
+      "slug": "hushstilt",
+      "name": "Hushstilt",
+      "description": "Hushstilt raises its long legs to step over stones. Three amber lights along its head blink when it pauses to listen.",
+      "animalCombination": "Unknown",
+      "region": "meteor",
+      "image": "hushstilt.png"
+    },
+    {
+      "slug": "noddlepod",
+      "name": "Noddlepod",
+      "description": "Noddlepod curls its fins close when it settles inside a rock. Its broad toes steady it when it waddles across the garden.",
+      "animalCombination": "Unknown",
+      "region": "meteor",
+      "image": "noddlepod.png"
+    },
+    {
+      "slug": "orbwink",
+      "name": "Orbwink",
+      "description": "Orbwink tips its head as its dark lenses catch the light. It scurries between stones on two small feet.",
+      "animalCombination": "Unknown",
+      "region": "meteor",
+      "image": "orbwink.png"
+    },
+    {
+      "slug": "riftshell",
+      "name": "Riftshell",
+      "description": "Riftshell braces its shell on four legs while its pincers turn over pebbles. Three blue lights glow beneath its crescent vanes.",
+      "animalCombination": "Unknown",
+      "region": "meteor",
+      "image": "riftshell.png"
+    },
+    {
+      "slug": "starfrill",
+      "name": "Starfrill",
+      "description": "Starfrill curls its six limbs around itself to sleep. When it wakes, it uncurls one limb at a time.",
+      "animalCombination": "Sea star + Sea anemone",
+      "region": "meteor",
+      "image": "starfrill.png"
+    },
+    {
+      "slug": "rambutan",
+      "name": "Rambutan",
+      "description": "Rambutan scrambles over roots to reach ripe fruit. Its red fleece ripples as it lands.",
+      "animalCombination": "Ram + Rambutan fruit",
+      "region": "special",
+      "image": "rambutan.png"
+    },
+    {
+      "slug": "fennthorn",
+      "name": "Fennthorn",
+      "description": "Fennthorn pauses on rocky ground with its oversized ears raised and its blue-tipped tail held low.",
+      "animalCombination": "Fennec Fox + Thorny Devil",
+      "region": "volcano",
+      "image": "fennthorn.png",
+      "archived": true
+    },
+    {
+      "slug": "kiwink",
+      "name": "Kiwink",
+      "description": "Kiwink picks through leaf litter with its long bill. Its round body and scaled tail slip between roots and low branches.",
+      "animalCombination": "Kiwi + Skink",
+      "region": "forest",
+      "image": "kiwink.png",
+      "archived": true
     }
   ],
   "regions": [
@@ -477,9 +719,9 @@
     {
       "id": "farmland",
       "name": "Clover Farm",
-      "description": "Open fields and fence lines make up Clover Farm. Mooroo watches over the eggs, while creatures such as Donkeyote, Alpanda, Puglet, and Woolrus belong to this region.",
+      "description": "Open fields and fence lines make up Clover Farm. Kangamoo watches over the eggs, while creatures such as Donkeyote, Alpanda, Puglet, and Woolrus belong to this region.",
       "route": "Main route",
-      "guardian": "Mooroo"
+      "guardian": "Kangamoo"
     },
     {
       "id": "lake",
@@ -491,7 +733,7 @@
     {
       "id": "forest",
       "name": "Acorn Woods",
-      "description": "A wooded region beyond the lake, filled with trees, leaf litter, and roots. Porcupython guards its eggs, while Kiwink and Badgermunk search the forest floor.",
+      "description": "A wooded region beyond the lake, filled with trees, leaf litter, and roots. Porcupython guards its eggs, while Treewi and Badgermunk search the forest floor.",
       "route": "Main route",
       "guardian": "Porcupython"
     },
@@ -505,9 +747,9 @@
     {
       "id": "coral_reef",
       "name": "Rainbow Coral Reef",
-      "description": "The first region on the water route, with underwater ground and reef creatures such as Clownurchin, Giraffish, and Lobsteray. Crabuki guards the eggs here.",
+      "description": "The first region on the water route, with underwater ground and reef creatures such as Clownurchin, Giraffish, and Lobsteray. Crabanuki guards the eggs here.",
       "route": "Water route",
-      "guardian": "Crabuki"
+      "guardian": "Crabanuki"
     },
     {
       "id": "deep_ocean",
@@ -546,9 +788,9 @@
       "previewRoster": [
         "Thorny Mantis",
         "Scorpicorn",
-        "Shellure",
+        "Snanglerfish",
         "Lemu",
-        "Aardog",
+        "Aardbark",
         "Twigfrill",
         "Wolverevil"
       ]
@@ -556,14 +798,14 @@
     {
       "id": "sky_foothills",
       "name": "Cloudstone Caverns",
-      "description": "The first region on the sky route, reached from Jungle Wilds. Froggle guards its eggs, while Harpyeena moves between cliff paths and open air.",
+      "description": "The first region on the sky route, reached from Jungle Wilds. Froggle guards its eggs.",
       "route": "Sky route",
       "guardian": "Froggle"
     },
     {
       "id": "sky_mountains",
       "name": "Cloudtop Cliffs",
-      "description": "A high region beyond Cloudstone Caverns, with snowy ledges and open cliff faces. Chinchillark and Glidigan are part of its developing creature roster.",
+      "description": "A high region beyond Cloudstone Caverns, with snowy ledges and open cliff faces. Chinchillark and Sugarwing are part of its developing creature roster.",
       "route": "Sky route",
       "guardian": null
     },
@@ -578,6 +820,20 @@
         "Sneezepuff",
         "Skitterhusk"
       ]
+    },
+    {
+      "id": "meteor",
+      "name": "Meteor",
+      "description": "During an eclipse, Meteore can fall in one of the first five biomes. Break it open, take an alien egg home, and hatch it to discover a Meteor creature.",
+      "route": "Event collections",
+      "guardian": null
+    },
+    {
+      "id": "special",
+      "name": "Special",
+      "description": "Rambutan appears in the Special section of Discover. Its egg is reserved for a special event.",
+      "route": "Event collections",
+      "guardian": null
     }
   ],
   "guides": [
