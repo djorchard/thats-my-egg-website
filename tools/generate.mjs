@@ -29,7 +29,7 @@ await writeFile(resolve(out,'index.html'),page("That's my Egg! | Roblox game in 
 await mkdir(resolve(out,'updates'),{recursive:true});
 await writeFile(resolve(out,'updates/index.html'),page("Development news | That's my Egg!","Development updates, new creatures, and work in progress on That's my Egg!.",'updates/',archive(posts),'../'));
 await mkdir(resolve(out,'playtest'),{recursive:true});
-await writeFile(resolve(out,'playtest/index.html'),page("Play the alpha preview | That's my Egg!","Play the That's my Egg! alpha preview directly on Roblox. Follow these steps to join from your device.",'playtest/',playtest(),'../'));
+await writeFile(resolve(out,'playtest/index.html'),page("Play the early development build | That's my Egg!","Play the early development build of That's my Egg! directly on Roblox. Follow these steps to join from your device.",'playtest/',playtest(),'../'));
 await writeFile(resolve(out,'report-bug/index.html'),page("Report a bug | That's my Egg!","Report a problem to Orchard Studios. Add a screenshot and point out what went wrong.",'report-bug/',await reportBody(),'../'));
 await mkdir(resolve(out,'leaderboards'),{recursive:true});
 await writeFile(resolve(out,'leaderboards/index.html'),page("Global leaderboards | That's my Egg!",

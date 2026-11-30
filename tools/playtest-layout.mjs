@@ -3,7 +3,7 @@ import {community, discordInvite, game} from './layout.mjs';
 export function playtest() {
   return `<div class="content-width playtest-page">
     <div class="playtest-intro">
-      <h1>Play the alpha preview</h1>
+      <h1>Play the early development build</h1>
       <p>That's my Egg! is open on Roblox. Sign in to your Roblox account to play right away.</p>
       <a class="button" href="${game}">Play on Roblox <span aria-hidden="true">↗</span></a>
     </div>
