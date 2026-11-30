@@ -1,4 +1,4 @@
-import {boards, rankingScope} from './leaderboard-boards.js?v=alpha35';
+import {boards, rankingScope} from './leaderboard-boards.js?v=playtime';
 
 (() => {
   const endpoint = 'https://thats-my-egg-leaderboards.djorchard-eggs.workers.dev/leaderboards';
@@ -29,13 +29,25 @@ import {boards, rankingScope} from './leaderboard-boards.js?v=alpha35';
       Number.isSafeInteger(row.score) && row.score >= 0);
   }
 
-  function render({id: key, currency, weight}, rows) {
+  function formatScore({currency, weight, duration}, score) {
+    if (duration) {
+      const hours = Math.floor(score / 3600);
+      const minutes = String(Math.floor(score / 60) % 60).padStart(2, '0');
+      const seconds = String(score % 60).padStart(2, '0');
+      return hours + ':' + minutes + ':' + seconds;
+    }
+    if (weight) return kilograms.format(score / 100);
+    return (currency ? '$' : '') + format.format(score);
+  }
+
+  function render(board, rows) {
+    const key = board.id;
     const body = document.querySelector('[data-board="' + key + '"]');
     const content = document.createDocumentFragment();
     for (const entry of rows) {
       const row = document.createElement('tr');
       row.append(...[entry.rank, entry.name ? '@' + entry.name : 'Roblox player',
-        weight ? kilograms.format(entry.score / 100) : (currency ? '$' : '') + format.format(entry.score)].map(value => {
+        formatScore(board, entry.score)].map(value => {
         const cell = document.createElement('td');
         cell.textContent = value;
         return cell;

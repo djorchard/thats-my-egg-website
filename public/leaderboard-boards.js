@@ -19,6 +19,8 @@ export const boards = [
     description: 'Total saved Stealth XP.', column: 'XP'},
   {id: 'playerLevel', store: 'EggPlayerLevel_v1', name: 'Player Level', heading: 'Player Level',
     description: 'Your overall level in the game.', column: 'Level'},
+  {id: 'playTime', store: 'EggPlaySeconds_v1', name: 'Total Time Played', heading: 'Total Time Played',
+    description: 'Total saved play time since the alpha reset.', column: 'Time (h:mm:ss)', duration: true},
   {id: 'income', store: 'EggIncomePerHour_v1', name: 'Income per hour', heading: 'Income per hour',
     description: 'Last recorded Cash earned per hour.', column: 'Cash per hour', currency: true},
 ];

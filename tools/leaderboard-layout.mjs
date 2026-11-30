@@ -30,5 +30,5 @@ export function leaderboards() {
     <noscript><p>Enable JavaScript to view the latest rankings.</p></noscript>
     ${boards.map(board).join('')}
   </div>
-  <script type="module" src="../leaderboards.js?v=alpha35"></script>`;
+  <script type="module" src="../leaderboards.js?v=playtime"></script>`;
 }

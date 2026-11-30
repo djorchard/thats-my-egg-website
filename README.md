@@ -24,7 +24,8 @@ species from saved discovery history, including species no longer owned.
 The four skill boards rank saved XP. Player Level uses the game's level,
 and Income per hour shows the last recorded rate. Eggs Rescued uses the saved
 rescue total. Heaviest Hatch uses the maximum comparable hatch weight in
-hundredths of a kilogram. Failed refreshes retain
+hundredths of a kilogram. Total Time Played ranks saved seconds and displays
+hours, minutes, and seconds. Failed refreshes retain
 the last successful snapshot.
 
 The live Worker needs the `DB` binding in `leaderboards-worker/wrangler.jsonc`
