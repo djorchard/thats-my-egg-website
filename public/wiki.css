@@ -145,7 +145,7 @@
   text-decoration: none;
 }
 .wiki-creature-grid a:hover { border-color: var(--gold); }
-.wiki-creature-art { background: #dce1dc; display: block; border-radius: 3px; }
+.wiki-creature-art { display: block; }
 .wiki-creature-art img { width: 100%; height: auto; }
 .wiki-creature-grid strong { display: block; margin: 8px 3px 0; line-height: 1.3; overflow-wrap: anywhere; }
 .wiki-creature-region { display: block; margin: 4px 3px 0; color: var(--muted); font-size: .84rem; }
@@ -166,7 +166,7 @@
   border-radius: 6px;
   overflow: hidden;
 }
-.wiki-infobox figure img { width: 100%; height: auto; background: #dce1dc; }
+.wiki-infobox figure img { width: 100%; height: auto; }
 .wiki-infobox figcaption { padding: 8px 14px; color: var(--muted); font-size: .85rem; }
 .wiki-facts { margin: 0; width: 100%; max-width: 540px; border-top: 1px solid var(--line); }
 .wiki-facts > div { display: grid; grid-template-columns: 2fr 3fr; gap: 10px; padding: 11px 12px; border-bottom: 1px solid var(--line); }
