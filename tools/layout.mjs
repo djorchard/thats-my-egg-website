@@ -2,9 +2,10 @@ export const escapeHtml = value => String(value).replace(/[&<>"']/g, c => ({'&':
 const e = escapeHtml;
 export const game = 'https://www.roblox.com/games/106981925573714/';
 export const community = 'https://www.roblox.com/communities/1067037205';
+export const discordInvite = 'https://discord.gg/nc2B68uqq';
 const earlyAccessEvent = 'https://www.roblox.com/events/819698607386133079';
 const socialLinks = [
-  ['Discord', 'https://discord.gg/nc2B68uqq'],
+  ['Discord', discordInvite],
   ['YouTube', 'https://www.youtube.com/@ThatsmyEgg'],
   ['TikTok', 'https://www.tiktok.com/@playthatsmyegg'],
   ['Instagram', 'https://www.instagram.com/playthatsmyegg/'],

@@ -1,4 +1,4 @@
-import {community, game} from './layout.mjs';
+import {community, discordInvite, game} from './layout.mjs';
 
 export function playtest() {
   return `<div class="content-width playtest-page">
@@ -18,6 +18,7 @@ export function playtest() {
     <aside class="playtest-note">
       <h2>Help shape the game</h2>
       <p>Try stealing an egg, escaping the guardian and hatching a creature at home. The game is still in development, so features and balance can change.</p>
+      <p><a class="text-link" href="${discordInvite}" target="_blank" rel="noopener">Join our Discord</a> and tell us what you think. We'd love to hear what you enjoyed, where you got stuck, and what you'd like to see next.</p>
       <p><a class="text-link" href="${community}">Join Orchard Studios on Roblox</a> for studio updates, or <a class="text-link" href="../report-bug/index.html">report a bug</a> if something goes wrong.</p>
     </aside>
   </div>`;
