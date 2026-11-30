@@ -629,10 +629,10 @@
     {
       "slug": "grim-creeper",
       "name": "Grim Creeper",
-      "description": "Glowing teal lines run across this purple pet. It hides in space rocks and feels a tremor through its square feet.",
+      "description": "Grim Creeper is a green, rock-skinned alien with a broad head and large dark eyes. It hatches from eggs released by Meteore.",
       "animalCombination": "Unknown",
       "region": "meteor",
-      "image": "grim-creeper.png"
+      "image": "grim-creeper-current.png"
     },
     {
       "slug": "hushstilt",
@@ -933,11 +933,11 @@
           "height": 1080
         },
         {
-          "file": "assets/meteor-egg-grim-creeper-20261116.png",
-          "alt": "The alien egg that can hatch Grim Creeper",
-          "caption": "One of the egg designs for a Meteore hatchling",
-          "width": 1620,
-          "height": 1080
+          "file": "wiki-assets/illustrations/grim-creeper-egg.png",
+          "alt": "A purple egg with glowing blue lines",
+          "caption": "Grim Creeper egg artwork",
+          "width": 512,
+          "height": 512
         }
       ]
     },
@@ -1172,11 +1172,11 @@
             "The development build has seven equally likely hatchlings: Grim Creeper, Noddlepod, Hushstilt, Orbwink, Riftshell, Cindergoo, and Starfrill. The egg’s quality is rolled separately. Check the Meteor section of Collection for your discoveries."
           ],
           "media": {
-            "file": "assets/meteor-egg-grim-creeper-20261116.png",
-            "alt": "The alien egg that can hatch Grim Creeper",
-            "caption": "One of the egg designs for a Meteore hatchling",
-            "width": 1620,
-            "height": 1080
+            "file": "wiki-assets/illustrations/grim-creeper-egg.png",
+            "alt": "A purple egg with glowing blue lines",
+            "caption": "Grim Creeper egg artwork",
+            "width": 512,
+            "height": 512
           }
         }
       ],
