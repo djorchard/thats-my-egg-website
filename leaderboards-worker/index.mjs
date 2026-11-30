@@ -84,7 +84,10 @@ function publicScores(rows, names) {
 export async function refreshLeaderboards(env, scheduledTime, fetcher = fetch) {
   if (!env.ROBLOX_LEADERBOARDS_KEY) return false;
   if (!/^[1-9]\d*$/.test(env.ROBLOX_UNIVERSE_ID)) throw Error('Missing Roblox universe ID');
-  const lists = await Promise.all(boards.map(board => listTop(env, board, fetcher)));
+  const lists = await Promise.all(boards.map(async board => {
+    const rows = await listTop(env, board, fetcher);
+    return board.weight ? rows.filter(({score}) => score > 0) : rows;
+  }));
   const names = await publicNames(lists.flat(), fetcher);
   const payload = JSON.stringify({
     updatedAt: new Date(scheduledTime).toISOString(),

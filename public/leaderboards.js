@@ -1,9 +1,10 @@
-import {boards} from './leaderboard-boards.js';
+import {boards} from './leaderboard-boards.js?v=10';
 
 (() => {
   const endpoint = 'https://thats-my-egg-leaderboards.djorchard-eggs.workers.dev/leaderboards';
   const status = document.querySelector('#leaderboards-status');
   const format = new Intl.NumberFormat('en-AU');
+  const kilograms = new Intl.NumberFormat('en-AU', {minimumFractionDigits: 2, maximumFractionDigits: 2});
   const time = new Intl.DateTimeFormat('en-AU', {
     dateStyle: 'medium', timeStyle: 'short', timeZone: 'Australia/Brisbane',
   });
@@ -28,13 +29,13 @@ import {boards} from './leaderboard-boards.js';
       Number.isSafeInteger(row.score) && row.score >= 0);
   }
 
-  function render({id: key, currency}, rows) {
+  function render({id: key, currency, weight}, rows) {
     const body = document.querySelector('[data-board="' + key + '"]');
     const content = document.createDocumentFragment();
     for (const entry of rows) {
       const row = document.createElement('tr');
       row.append(...[entry.rank, entry.name ? '@' + entry.name : 'Roblox player',
-        (currency ? '$' : '') + format.format(entry.score)].map(value => {
+        weight ? kilograms.format(entry.score / 100) : (currency ? '$' : '') + format.format(entry.score)].map(value => {
         const cell = document.createElement('td');
         cell.textContent = value;
         return cell;

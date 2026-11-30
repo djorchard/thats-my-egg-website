@@ -45,7 +45,9 @@ test('scheduled snapshot keeps separate top scores and survives bad or out-of-or
     const board = boards.find(({store}) => url.pathname.includes(store + '/'));
     assert.ok(board);
     if (!newStoresReady) return new Response(null, {status: 404});
-    return Response.json({orderedDataStoreEntries: [{id: '3', value: boards.indexOf(board) * 10}]});
+    const entries = [{id: '3', value: boards.indexOf(board) * 10}];
+    if (board.weight) entries.push({id: '2', value: 0});
+    return Response.json({orderedDataStoreEntries: entries});
   };
   try {
     const emptyBoards = Object.fromEntries(boards.map(({id}) => [id, []]));
