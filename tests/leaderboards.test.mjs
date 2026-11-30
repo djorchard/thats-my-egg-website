@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {DatabaseSync} from 'node:sqlite';
+import {boards} from '../public/leaderboard-boards.js';
 import worker, {refreshLeaderboards} from '../leaderboards-worker/index.mjs';
 
 test('scheduled snapshot keeps separate top scores and survives bad or out-of-order refreshes', async () => {
@@ -20,6 +21,7 @@ test('scheduled snapshot keeps separate top scores and survives bad or out-of-or
   const read = () => worker.fetch(new Request('https://worker.example/leaderboards', {headers: {Origin: site}}), env);
   let cashValue = 100;
   let fail = false;
+  let newStoresReady = false;
   const fetcher = async (url, options) => {
     if (typeof url === 'string') {
       assert.equal(url, 'https://users.roblox.com/v1/users');
@@ -37,11 +39,17 @@ test('scheduled snapshot keeps separate top scores and survives bad or out-of-or
       }
       return Response.json({orderedDataStoreEntries: [{id: '2', value: 90}]});
     }
-    assert.ok(url.pathname.includes('EggUniqueDiscoveries_v1'));
-    return Response.json({orderedDataStoreEntries: [{id: '2', value: 3}, {id: '3', value: 3}]});
+    if (url.pathname.includes('EggUniqueDiscoveries_v1')) {
+      return Response.json({orderedDataStoreEntries: [{id: '2', value: 3}, {id: '3', value: 3}]});
+    }
+    const board = boards.find(({store}) => url.pathname.includes(store + '/'));
+    assert.ok(board);
+    if (!newStoresReady) return new Response(null, {status: 404});
+    return Response.json({orderedDataStoreEntries: [{id: '3', value: boards.indexOf(board) * 10}]});
   };
   try {
-    assert.deepEqual(await (await read()).json(), {updatedAt: null, cash: [], discoveries: []});
+    const emptyBoards = Object.fromEntries(boards.map(({id}) => [id, []]));
+    assert.deepEqual(await (await read()).json(), {updatedAt: null, ...emptyBoards});
     assert.equal(await refreshLeaderboards({...env, ROBLOX_LEADERBOARDS_KEY: undefined}, 1000, fetcher), false);
     await refreshLeaderboards(env, 3000, fetcher);
     const response = await read();
@@ -49,6 +57,7 @@ test('scheduled snapshot keeps separate top scores and survives bad or out-of-or
     const published = await response.json();
     assert.deepEqual(published, {
       updatedAt: '1970-01-01T00:00:03.000Z',
+      ...emptyBoards,
       cash: [{rank: 1, name: 'ExamplePlayer', score: 100}, {rank: 2, name: 'OtherPlayer', score: 90}],
       discoveries: [{rank: 1, name: 'OtherPlayer', score: 3}, {rank: 1, name: null, score: 3}],
     });
@@ -58,6 +67,14 @@ test('scheduled snapshot keeps separate top scores and survives bad or out-of-or
     fail = true;
     await assert.rejects(refreshLeaderboards(env, 4000, fetcher), /HTTP 503/);
     assert.deepEqual(await (await read()).json(), published);
+    fail = false;
+    newStoresReady = true;
+    await refreshLeaderboards(env, 5000, fetcher);
+    const allBoards = await (await read()).json();
+    for (const [index, board] of boards.entries()) {
+      if (!board.required) assert.deepEqual(allBoards[board.id], [{rank: 1, name: null, score: index * 10}]);
+    }
+    assert.equal(allBoards.cash[0].score, 200);
   } finally {
     sqlite.close();
   }

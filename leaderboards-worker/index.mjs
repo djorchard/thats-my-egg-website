@@ -1,7 +1,9 @@
+import {boards} from '../public/leaderboard-boards.js';
+
 const scope = 'global';
 const limit = 100;
 const origins = new Set(['https://thatsmyegg.com', 'https://www.thatsmyegg.com']);
-const stores = {cash: 'EggCashBalance_v1', discoveries: 'EggUniqueDiscoveries_v1'};
+const emptyBoards = Object.fromEntries(boards.map(({id}) => [id, []]));
 const validUser = name => typeof name === 'string' && /^[A-Za-z0-9_]{1,20}$/.test(name);
 
 async function requestJson(fetcher, url, options, service) {
@@ -10,7 +12,7 @@ async function requestJson(fetcher, url, options, service) {
   return response.json();
 }
 
-async function listTop(env, store, fetcher) {
+async function listTop(env, {store, required}, fetcher) {
   const url = new URL('https://apis.roblox.com/cloud/v2/universes/' + env.ROBLOX_UNIVERSE_ID +
     '/ordered-data-stores/' + store + '/scopes/' + scope + '/entries');
   url.searchParams.set('maxPageSize', String(limit));
@@ -19,7 +21,13 @@ async function listTop(env, store, fetcher) {
   const users = new Set();
   const tokens = new Set();
   while (entries.length < limit) {
-    const data = await requestJson(fetcher, url, {headers: {'x-api-key': env.ROBLOX_LEADERBOARDS_KEY}}, store);
+    const response = await fetcher(url, {
+      headers: {'x-api-key': env.ROBLOX_LEADERBOARDS_KEY},
+      signal: AbortSignal.timeout(12000),
+    });
+    if (response.status === 404 && !required && entries.length === 0 && tokens.size === 0) return [];
+    if (!response.ok) throw Error(store + ' returned HTTP ' + response.status);
+    const data = await response.json();
     const page = data.orderedDataStoreEntries ?? [];
     if (!Array.isArray(page)) throw Error('Invalid leaderboard response');
     for (const row of page) {
@@ -49,6 +57,7 @@ async function publicNames(entries, fetcher) {
   const names = new Map();
   for (let index = 0; index < ids.length; index += limit) {
     const userIds = ids.slice(index, index + limit);
+    const requested = new Set(userIds);
     const result = await requestJson(fetcher, 'https://users.roblox.com/v1/users', {
       method: 'POST',
       headers: {'Content-Type': 'application/json'},
@@ -56,7 +65,7 @@ async function publicNames(entries, fetcher) {
     }, 'Roblox username lookup');
     if (!Array.isArray(result.data)) throw Error('Invalid username response');
     for (const user of result.data) {
-      if (userIds.includes(user.id) && validUser(user.name)) names.set(user.id, user.name);
+      if (requested.has(user.id) && validUser(user.name)) names.set(user.id, user.name);
     }
   }
   return names;
@@ -75,15 +84,11 @@ function publicScores(rows, names) {
 export async function refreshLeaderboards(env, scheduledTime, fetcher = fetch) {
   if (!env.ROBLOX_LEADERBOARDS_KEY) return false;
   if (!/^[1-9]\d*$/.test(env.ROBLOX_UNIVERSE_ID)) throw Error('Missing Roblox universe ID');
-  const [cash, discoveries] = await Promise.all([
-    listTop(env, stores.cash, fetcher),
-    listTop(env, stores.discoveries, fetcher),
-  ]);
-  const names = await publicNames([...cash, ...discoveries], fetcher);
+  const lists = await Promise.all(boards.map(board => listTop(env, board, fetcher)));
+  const names = await publicNames(lists.flat(), fetcher);
   const payload = JSON.stringify({
     updatedAt: new Date(scheduledTime).toISOString(),
-    cash: publicScores(cash, names),
-    discoveries: publicScores(discoveries, names),
+    ...Object.fromEntries(boards.map(({id}, index) => [id, publicScores(lists[index], names)])),
   });
   const result = await env.DB.prepare(
     'INSERT INTO leaderboard_snapshot (id, refreshed_at, payload) VALUES (1, ?, ?) ' +
@@ -108,7 +113,7 @@ export default {
     if (request.method !== 'GET') return new Response('{"error":"Method unavailable"}', {status: 405, headers});
     try {
       const snapshot = await env.DB.prepare('SELECT payload FROM leaderboard_snapshot WHERE id = 1').first();
-      if (!snapshot) return new Response('{"updatedAt":null,"cash":[],"discoveries":[]}', {headers});
+      if (!snapshot) return new Response(JSON.stringify({updatedAt: null, ...emptyBoards}), {headers});
       headers.set('Cache-Control', 'public, max-age=60');
       return new Response(snapshot.payload, {headers});
     } catch {

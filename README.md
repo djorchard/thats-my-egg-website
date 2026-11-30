@@ -21,13 +21,15 @@ The Rankings page reads a five-minute snapshot from the separate Worker in
 `leaderboards-worker/`. Its D1 table stores only the latest public rankings.
 Cash ranks the current saved wallet balance. Pet discoveries count unique
 species from saved discovery history, including species no longer owned.
-Failed refreshes retain the last successful snapshot.
+The four skill boards rank saved XP. Player Level uses the game's level,
+and Income per hour shows the last recorded rate. Failed refreshes retain
+the last successful snapshot.
 
 The live Worker needs the `DB` binding in `leaderboards-worker/wrangler.jsonc`
 and `ROBLOX_LEADERBOARDS_KEY` as a Worker secret. Use an Open Cloud key for
 universe `10772752721` with `universe.ordered-data-store.scope.entry:read` only.
 Provide the secret through Cloudflare, outside source and build output. The
-Worker reads `EggCashBalance_v1` and `EggUniqueDiscoveries_v1` in `global`
+Worker reads the ordered stores in `public/leaderboard-boards.js` in `global`
 scope. The Roblox game must publish scores to those stores before they appear.
 
 ```powershell

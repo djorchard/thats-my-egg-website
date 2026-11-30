@@ -1,3 +1,5 @@
+import {boards} from './leaderboard-boards.js';
+
 (() => {
   const endpoint = 'https://thats-my-egg-leaderboards.djorchard-eggs.workers.dev/leaderboards';
   const status = document.querySelector('#leaderboards-status');
@@ -8,6 +10,17 @@
   const refreshInterval = 5 * 60 * 1000;
   let lastUpdate = null;
 
+  function selectBoard() {
+    const selected = boards.find(board => '#' + board.id === location.hash) ?? boards[0];
+    for (const {id} of boards) {
+      const active = id === selected.id;
+      document.getElementById(id).hidden = !active;
+      const link = document.querySelector('.leaderboards-bar a[href="#' + id + '"]');
+      if (active) link.setAttribute('aria-current', 'true');
+      else link.removeAttribute('aria-current');
+    }
+  }
+
   function validate(list) {
     return Array.isArray(list) && list.length <= 100 && list.every(row =>
       Number.isInteger(row.rank) && row.rank >= 1 && row.rank <= 100 &&
@@ -15,13 +28,13 @@
       Number.isSafeInteger(row.score) && row.score >= 0);
   }
 
-  function render(key, rows) {
+  function render({id: key, currency}, rows) {
     const body = document.querySelector('[data-board="' + key + '"]');
     const content = document.createDocumentFragment();
     for (const entry of rows) {
       const row = document.createElement('tr');
       row.append(...[entry.rank, entry.name ? '@' + entry.name : 'Roblox player',
-        (key === 'cash' ? '$' : '') + format.format(entry.score)].map(value => {
+        (currency ? '$' : '') + format.format(entry.score)].map(value => {
         const cell = document.createElement('td');
         cell.textContent = value;
         return cell;
@@ -38,7 +51,9 @@
       const response = await fetch(endpoint, {signal: AbortSignal.timeout(12000)});
       if (!response.ok) throw Error('Could not load rankings');
       const snapshot = await response.json();
-      if (!validate(snapshot.cash) || !validate(snapshot.discoveries)) throw Error('Invalid rankings');
+      const entries = boards.map(board => [board,
+        board.required || Object.hasOwn(snapshot, board.id) ? snapshot[board.id] : []]);
+      if (!entries.every(([, list]) => validate(list))) throw Error('Invalid rankings');
       if (snapshot.updatedAt === null) {
         if (!lastUpdate) status.textContent = 'Rankings are waiting for their first update.';
         return;
@@ -46,8 +61,7 @@
       const timestamp = Date.parse(snapshot.updatedAt);
       if (!Number.isFinite(timestamp)) throw Error('Invalid update time');
       if (lastUpdate !== null && timestamp < lastUpdate) return;
-      render('cash', snapshot.cash);
-      render('discoveries', snapshot.discoveries);
+      for (const [board, rows] of entries) render(board, rows);
       lastUpdate = timestamp;
       const label = time.format(timestamp) + ' AEST';
       status.textContent = Date.now() - timestamp > 3 * refreshInterval
@@ -60,6 +74,8 @@
     }
   }
 
+  selectBoard();
+  window.addEventListener('hashchange', selectBoard);
   load();
   setInterval(() => {if (!document.hidden) load();}, refreshInterval);
 })();
