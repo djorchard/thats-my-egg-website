@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -1032,7 +1032,7 @@
             "If there is no suitable Garden space, the game may offer a choice or keep the new creature in Stored pets. Read the confirmation before selecting which pet to keep in the Garden.",
             "On your first hatch of a species, choose Pose together on its Birth Certificate for a Garden portrait with the hatchling. The caption shows its name, hatch date, birth weight and quality. Take photo opens Roblox's save prompt. Use Hide controls for a device screenshot, or Back to return to the same certificate. You can take the photo before choosing a placement if your Garden is full.",
             "Earn Clean Getaway by leaving Home, taking a wild egg and returning without using a weapon or dropping the egg. Delivery XP and hatch skill XP increase by 25%. A hatch that pays Cash also pays 25% more.",
-            "Earn Stealth Capture by using Sneak outside Home and recovering the egg without being spotted by a guardian or wild parent. Both stamps can appear on the same Birth Certificate. Dropping the egg ends its eligibility. Earned stamps stay with a gifted egg."
+            "Earn Stealth Capture by using Sneak outside Home and recovering the egg without being spotted. You can also earn it by spending at least 30 seconds total in Sneak while carrying the egg and reaching Home in Sneak. Continuous Sneak from pickup to Home earns 50 Stealth XP. Both stamps can appear on the same Birth Certificate. Dropping the egg ends its eligibility. Earned stamps stay with a gifted egg."
           ],
           "media": {
             "file": "wiki-assets/illustrations/birth-certificate-preview.webp",
@@ -1092,6 +1092,14 @@
           "paragraphs": [
             "Open Discover and find the reward tile after a biome's creatures. Discover all seven Sunnyside Backyard species and claim the Home Egg Letter Box to unlock mail and weekly likes at your Home.",
             "Discover all seven Golden Dunes species to claim the Turbo Boost 4000. If you earned it in Sunnyside Backyard, you keep it and can still claim your letter box."
+          ]
+        },
+        {
+          "title": "Catch fish",
+          "paragraphs": [
+            "Equip a Fishing Rod and cast into reachable water, such as the Home public pool or Ripplewater Lake. You can claim a rod after completing Ripplewater Lake's Discover collection.",
+            "After a valid landing, hit the green reel zone five times in 90 seconds and collect the Fish. The last two zones move. Retrieve a cast that hits dry ground or an obstacle before trying again.",
+            "Listen for a plunk on a valid landing, four ticks for the first four hits and a flourish when the fish appears. A following Snanglerfish widens the green zone on your next cast."
           ]
         }
       ],
