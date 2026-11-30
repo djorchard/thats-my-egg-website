@@ -632,7 +632,7 @@
       "description": "Grim Creeper is a green, rock-skinned alien with a broad head and large dark eyes. It hatches from eggs released by Meteore.",
       "animalCombination": "Unknown",
       "region": "meteor",
-      "image": "grim-creeper-current.png"
+      "image": "grim-creeper-perspective.png"
     },
     {
       "slug": "hushstilt",
