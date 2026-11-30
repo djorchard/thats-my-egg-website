@@ -933,9 +933,9 @@
           "height": 1080
         },
         {
-          "file": "wiki-assets/illustrations/grim-creeper-egg.png",
-          "alt": "A purple egg with glowing blue lines",
-          "caption": "Grim Creeper egg artwork",
+          "file": "wiki-assets/illustrations/grim-creeper-egg-current.png",
+          "alt": "A green egg with lighter markings across its shell",
+          "caption": "Grim Creeper's current egg in Studio",
           "width": 512,
           "height": 512
         }
@@ -1172,9 +1172,9 @@
             "The development build has seven equally likely hatchlings: Grim Creeper, Noddlepod, Hushstilt, Orbwink, Riftshell, Cindergoo, and Starfrill. The egg’s quality is rolled separately. Check the Meteor section of Collection for your discoveries."
           ],
           "media": {
-            "file": "wiki-assets/illustrations/grim-creeper-egg.png",
-            "alt": "A purple egg with glowing blue lines",
-            "caption": "Grim Creeper egg artwork",
+            "file": "wiki-assets/illustrations/grim-creeper-egg-current.png",
+            "alt": "A green egg with lighter markings across its shell",
+            "caption": "Grim Creeper's current egg in Studio",
             "width": 512,
             "height": 512
           }
