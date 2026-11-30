@@ -4,7 +4,7 @@ import {readFileSync} from 'node:fs';
 import {DatabaseSync} from 'node:sqlite';
 import worker, {refreshLeaderboards} from '../leaderboards-worker/index.mjs';
 
-test('hourly snapshot keeps separate top scores and survives bad or out-of-order refreshes', async () => {
+test('scheduled snapshot keeps separate top scores and survives bad or out-of-order refreshes', async () => {
   const sqlite = new DatabaseSync(':memory:');
   sqlite.exec(readFileSync(new URL('../leaderboards-worker/schema.sql', import.meta.url), 'utf8'));
   const env = {ROBLOX_UNIVERSE_ID: '10772752721', ROBLOX_LEADERBOARDS_KEY: 'test-only',

@@ -5,6 +5,7 @@
   const time = new Intl.DateTimeFormat('en-AU', {
     dateStyle: 'medium', timeStyle: 'short', timeZone: 'Australia/Brisbane',
   });
+  const refreshInterval = 5 * 60 * 1000;
   let lastUpdate = null;
 
   function validate(list) {
@@ -49,9 +50,9 @@
       render('discoveries', snapshot.discoveries);
       lastUpdate = timestamp;
       const label = time.format(timestamp) + ' AEST';
-      status.textContent = Date.now() - timestamp > 75 * 60 * 1000
+      status.textContent = Date.now() - timestamp > 3 * refreshInterval
         ? 'Showing the last available rankings from ' + label + '.'
-        : 'Updated ' + label + '. Refreshes hourly.';
+        : 'Updated ' + label + '. Refreshes every five minutes.';
     } catch {
       status.textContent = lastUpdate
         ? 'Showing the last available rankings from ' + time.format(lastUpdate) + ' AEST.'
@@ -60,5 +61,5 @@
   }
 
   load();
-  setInterval(() => {if (!document.hidden) load();}, 5 * 60 * 1000);
+  setInterval(() => {if (!document.hidden) load();}, refreshInterval);
 })();

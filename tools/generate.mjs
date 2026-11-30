@@ -30,11 +30,11 @@ await writeFile(resolve(out,'index.html'),page("That's my Egg! | Roblox game in 
 await mkdir(resolve(out,'updates'),{recursive:true});
 await writeFile(resolve(out,'updates/index.html'),page("Development news | That's my Egg!","Development updates, new creatures, and work in progress on That's my Egg!.",'updates/',archive(posts),'../'));
 await mkdir(resolve(out,'playtest'),{recursive:true});
-await writeFile(resolve(out,'playtest/index.html'),page("Early playtester signup | That's my Egg!","Join Orchard Studios' early playtester list for That's my Egg!. Enter your Roblox username to sign up.",'playtest/',playtest(),'../'));
+await writeFile(resolve(out,'playtest/index.html'),page("Play the alpha preview | That's my Egg!","Play the That's my Egg! alpha preview directly on Roblox. Follow these steps to join from your device.",'playtest/',playtest(),'../'));
 await writeFile(resolve(out,'report-bug/index.html'),page("Report a bug | That's my Egg!","Report a problem to Orchard Studios. Add a screenshot and point out what went wrong.",'report-bug/',await reportBody(),'../'));
 await mkdir(resolve(out,'leaderboards'),{recursive:true});
 await writeFile(resolve(out,'leaderboards/index.html'),page("Global leaderboards | That's my Egg!",
-  'See the global top 100 for in-game Cash balance and unique creatures discovered. Rankings refresh hourly.',
+  'See the global top 100 for in-game Cash balance and unique creatures discovered. Rankings refresh every five minutes.',
   'leaderboards/',leaderboards(),'../'));
 for(const post of posts){
   const folder=resolve(out,'updates',post.slug);

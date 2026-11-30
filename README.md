@@ -17,7 +17,7 @@ the separate private Cloudflare D1 database through the Worker in worker/.
 
 ## Global leaderboards
 
-The Rankings page reads an hourly snapshot from the separate Worker in
+The Rankings page reads a five-minute snapshot from the separate Worker in
 `leaderboards-worker/`. Its D1 table stores only the latest public rankings.
 Cash ranks the current saved wallet balance. Pet discoveries count unique
 species from saved discovery history, including species no longer owned.
@@ -56,20 +56,14 @@ evidence outside this public repository.
 
 ## Player pages
 
-- /playtest/ checks the submitted Roblox username's format and saves it
-  privately before showing confirmation. It does not authenticate Roblox
-  ownership or depend on Roblox availability. Case-insensitive duplicate names
-  have one record. It does not send friend requests. Credentials stay in Windows
-  Credential Manager and Cloudflare secrets, never this repository.
-  New entries have a deduplicated email outbox. Email delivery requires the
-  configured sender domain and recipient to be enabled in Cloudflare.
+- /playtest/ links directly to the Roblox alpha preview and explains how to join.
+  It links to the Orchard Studios Roblox community and the bug report page.
 - /report-bug/ reuses the existing report form, screenshot annotations and
   private report service. No developer inbox or private report list is served.
 - /wiki/ has player guides, illustrated creature profiles, regional pages, and
   search. Edit `content/public-wiki.json` for copy and facts. The build generates
   the directories and search list from those same public records.
-- public/playtest-config.json and report-bug/config.json contain public
-  service URLs and Turnstile site keys. They contain no secrets.
+- report-bug/config.json contains the public report service URL and Turnstile site key.
 
 ## Domain
 
@@ -92,7 +86,4 @@ art. Current post photos and the development gallery use actual Studio captures
 taken on 7 November 2026. Asset source paths,
 hashes, and export details are in `artwork-manifest.json`. Originals remain in
 the private game project. Builder font files are unchanged; see the bundled
-font NOTICE for usage terms. Signup collects the submitted Roblox username
-for arranging playtests. The private database also
-retains the signup time and waiting status. No password, email or player login
-is requested. Cloudflare Turnstile and rate limiting protect the forms.
+font NOTICE for usage terms.
