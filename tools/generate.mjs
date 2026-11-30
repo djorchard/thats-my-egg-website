@@ -5,6 +5,7 @@ import {page,home,archive,article,escapeHtml as e} from './layout.mjs';
 import {playtest} from './playtest-layout.mjs';
 import {wikiPages} from './public-wiki.mjs';
 import {reportBody} from './report-layout.mjs';
+import {leaderboards} from './leaderboard-layout.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const out=resolve(root,'dist');
 const origin='https://thatsmyegg.com';
@@ -31,13 +32,17 @@ await writeFile(resolve(out,'updates/index.html'),page("Development news | That'
 await mkdir(resolve(out,'playtest'),{recursive:true});
 await writeFile(resolve(out,'playtest/index.html'),page("Early playtester signup | That's my Egg!","Join Orchard Studios' early playtester list for That's my Egg!. Enter your Roblox username to sign up.",'playtest/',playtest(),'../'));
 await writeFile(resolve(out,'report-bug/index.html'),page("Report a bug | That's my Egg!","Report a problem to Orchard Studios. Add a screenshot and point out what went wrong.",'report-bug/',await reportBody(),'../'));
+await mkdir(resolve(out,'leaderboards'),{recursive:true});
+await writeFile(resolve(out,'leaderboards/index.html'),page("Global leaderboards | That's my Egg!",
+  'See the global top 100 for in-game Cash balance and unique creatures discovered. Rankings refresh hourly.',
+  'leaderboards/',leaderboards(),'../'));
 for(const post of posts){
   const folder=resolve(out,'updates',post.slug);
   await mkdir(folder,{recursive:true});
   await writeFile(resolve(folder,'index.html'),page(`${post.title} | That's my Egg!`,post.summary,`updates/${post.slug}/`,article(post),'../../',post.image));
 }
 await writeFile(resolve(out,'feed.xml'),`<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>That's my Egg! development news</title><link>${origin}/</link><description>Development news from That's my Egg!, a Roblox game in development.</description><language>en-AU</language>${posts.map(p=>`<item><title>${e(p.title)}</title><link>${origin}/updates/${p.slug}/</link><guid>${origin}/updates/${p.slug}/</guid><pubDate>${new Date(`${p.date}T12:00:00+10:00`).toUTCString()}</pubDate><description>${e(p.summary)}</description></item>`).join('')}</channel></rss>`);
-await writeFile(resolve(out,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['','updates/','playtest/','report-bug/',...wiki.map(x=>x.url),...posts.map(p=>`updates/${p.slug}/`)].map(path=>`<url><loc>${origin}/${path}</loc></url>`).join('')}</urlset>`);
+await writeFile(resolve(out,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['','updates/','playtest/','report-bug/','leaderboards/',...wiki.map(x=>x.url),...posts.map(p=>`updates/${p.slug}/`)].map(path=>`<url><loc>${origin}/${path}</loc></url>`).join('')}</urlset>`);
 await writeFile(resolve(out,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
 await writeFile(resolve(out,'CNAME'),'thatsmyegg.com\n');
 await writeFile(resolve(out,'.nojekyll'),'');

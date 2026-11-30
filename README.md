@@ -15,6 +15,26 @@ Open http://127.0.0.1:8898. Stop the owned preview with Ctrl+C.
 No package installation is needed for the static build. Production signups use
 the separate private Cloudflare D1 database through the Worker in worker/.
 
+## Global leaderboards
+
+The Rankings page reads an hourly snapshot from the separate Worker in
+`leaderboards-worker/`. Its D1 table stores only the latest public rankings.
+Cash ranks the current saved wallet balance. Pet discoveries count unique
+species from saved discovery history, including species no longer owned.
+Failed refreshes retain the last successful snapshot.
+
+The live Worker needs the `DB` binding in `leaderboards-worker/wrangler.jsonc`
+and `ROBLOX_LEADERBOARDS_KEY` as a Worker secret. Use an Open Cloud key for
+universe `10772752721` with `universe.ordered-data-store.scope.entry:read` only.
+Provide the secret through Cloudflare, outside source and build output. The
+Worker reads `EggCashBalance_v1` and `EggUniqueDiscoveries_v1` in `global`
+scope. The Roblox game must publish scores to those stores before they appear.
+
+```powershell
+npx wrangler d1 execute thats-my-egg-leaderboards --remote --config leaderboards-worker/wrangler.jsonc --file leaderboards-worker/schema.sql
+npx wrangler deploy --config leaderboards-worker/wrangler.jsonc
+```
+
 ## Add a development update
 
 Add a record to `content/posts.json`, using the existing post as the schema.

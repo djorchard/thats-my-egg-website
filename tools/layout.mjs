@@ -16,6 +16,7 @@ function header(base, current) {
       ${nav('About the game',`${base}index.html#about`,'about')}
       ${nav('Report a bug',`${base}report-bug/index.html`,'report')}
       ${nav('Early playtest',`${base}playtest/index.html`,'playtest')}
+      ${nav('Rankings',`${base}leaderboards/index.html`,'leaderboards')}
     </nav>
     <a class="button small" href="${game}" target="_blank" rel="noopener">View on Roblox <span aria-hidden="true">↗</span></a>
   </div></header>`;
@@ -24,7 +25,7 @@ function footer(base) {
   return `<footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><img src="${base}assets/orchard-studios-wordmark.png" width="960" height="201" alt="Orchard Studios" loading="lazy"><p>That's my Egg! is a Roblox game by Orchard Studios.<br>Currently under development.</p></div><nav aria-label="Footer navigation"><a href="${base}updates/index.html">Development news</a><a href="${base}wiki/index.html">Creature wiki</a><a href="${base}playtest/index.html">Early playtester signup</a><a href="${base}feed.xml">RSS feed</a><a href="${base}report-bug/index.html">Report a bug</a><a href="${game}" target="_blank" rel="noopener">Roblox game page</a></nav></div><div class="footer-legal"><span>© 2026 Orchard Studios</span></div></footer>`;
 }
 export function page(title, description, path, body, base='./', image='world.jpg') {
-  const current=path===''?'home':path.startsWith('updates/')?'news':path.startsWith('playtest/')?'playtest':path.startsWith('wiki/')?'wiki':path.startsWith('report-bug/')?'report':'';
+  const current=path===''?'home':path.startsWith('updates/')?'news':path.startsWith('playtest/')?'playtest':path.startsWith('wiki/')?'wiki':path.startsWith('report-bug/')?'report':path.startsWith('leaderboards/')?'leaderboards':'';
   return `<!doctype html><html lang="en"><head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#171c22">
   <title>${e(title)}</title><meta name="description" content="${e(description)}"><link rel="canonical" href="https://thatsmyegg.com/${path}">

@@ -1,0 +1,23 @@
+{
+	"name": "thats-my-egg-leaderboards",
+	"account_id": "84847e5704373fb35830333471b96bbd",
+	"main": "index.mjs",
+	"compatibility_date": "2026-11-07",
+	"workers_dev": true,
+	"preview_urls": false,
+	"vars": {
+		"ROBLOX_UNIVERSE_ID": "10772752721"
+	},
+	"triggers": {
+		"crons": [
+			"0 * * * *"
+		]
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "thats-my-egg-leaderboards",
+			"database_id": "a476ef85-719d-49a6-8e05-df962c58e2da"
+		}
+	]
+}

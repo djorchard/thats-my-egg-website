@@ -1,0 +1,64 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {DatabaseSync} from 'node:sqlite';
+import worker, {refreshLeaderboards} from '../leaderboards-worker/index.mjs';
+
+test('hourly snapshot keeps separate top scores and survives bad or out-of-order refreshes', async () => {
+  const sqlite = new DatabaseSync(':memory:');
+  sqlite.exec(readFileSync(new URL('../leaderboards-worker/schema.sql', import.meta.url), 'utf8'));
+  const env = {ROBLOX_UNIVERSE_ID: '10772752721', ROBLOX_LEADERBOARDS_KEY: 'test-only',
+    DB: {prepare(query) {
+      const stmt = sqlite.prepare(query);
+      return {
+        bind(...args) {return {run() {stmt.run(...args); return {success: true};}};},
+        first() {return stmt.get();},
+      };
+    }},
+  };
+  const site = 'https://thatsmyegg.com';
+  const read = () => worker.fetch(new Request('https://worker.example/leaderboards', {headers: {Origin: site}}), env);
+  let cashValue = 100;
+  let fail = false;
+  const fetcher = async (url, options) => {
+    if (typeof url === 'string') {
+      assert.equal(url, 'https://users.roblox.com/v1/users');
+      assert.equal(options.headers['x-api-key'], undefined);
+      assert.deepEqual(JSON.parse(options.body).userIds, [1, 2, 3]);
+      return Response.json({data: [{id: 1, name: 'ExamplePlayer'}, {id: 2, name: 'OtherPlayer'}]});
+    }
+    assert.equal(options.headers['x-api-key'], 'test-only');
+    assert.equal(url.searchParams.get('orderBy'), 'value desc');
+    assert.equal(url.searchParams.get('maxPageSize'), '100');
+    if (fail) return new Response(null, {status: 503});
+    if (url.pathname.includes('EggCashBalance_v1')) {
+      if (!url.searchParams.has('pageToken')) {
+        return Response.json({orderedDataStoreEntries: [{id: '1', value: cashValue}], nextPageToken: 'page2'});
+      }
+      return Response.json({orderedDataStoreEntries: [{id: '2', value: 90}]});
+    }
+    assert.ok(url.pathname.includes('EggUniqueDiscoveries_v1'));
+    return Response.json({orderedDataStoreEntries: [{id: '2', value: 3}, {id: '3', value: 3}]});
+  };
+  try {
+    assert.deepEqual(await (await read()).json(), {updatedAt: null, cash: [], discoveries: []});
+    assert.equal(await refreshLeaderboards({...env, ROBLOX_LEADERBOARDS_KEY: undefined}, 1000, fetcher), false);
+    await refreshLeaderboards(env, 3000, fetcher);
+    const response = await read();
+    assert.equal(response.headers.get('Access-Control-Allow-Origin'), site);
+    const published = await response.json();
+    assert.deepEqual(published, {
+      updatedAt: '1970-01-01T00:00:03.000Z',
+      cash: [{rank: 1, name: 'ExamplePlayer', score: 100}, {rank: 2, name: 'OtherPlayer', score: 90}],
+      discoveries: [{rank: 1, name: 'OtherPlayer', score: 3}, {rank: 1, name: null, score: 3}],
+    });
+    cashValue = 200;
+    await refreshLeaderboards(env, 2000, fetcher);
+    assert.deepEqual(await (await read()).json(), published);
+    fail = true;
+    await assert.rejects(refreshLeaderboards(env, 4000, fetcher), /HTTP 503/);
+    assert.deepEqual(await (await read()).json(), published);
+  } finally {
+    sqlite.close();
+  }
+});
