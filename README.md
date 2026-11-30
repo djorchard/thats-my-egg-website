@@ -21,12 +21,11 @@ The Rankings page reads a five-minute snapshot from the separate Worker in
 `leaderboards-worker/`. Its D1 table stores only the latest public rankings.
 Cash ranks the current saved wallet balance. Pet discoveries count unique
 species from saved discovery history, including species no longer owned.
-The four skill boards rank saved XP. Player Level uses the game's level,
-and Income per hour shows the last recorded rate. Eggs Rescued uses the saved
-rescue total. Heaviest Hatch uses the maximum comparable hatch weight in
-hundredths of a kilogram. Total Time Played ranks saved seconds and displays
-hours, minutes, and seconds. Failed refreshes retain
-the last successful snapshot.
+Income per hour shows the last recorded rate. Eggs Rescued uses the saved
+rescue total. Heaviest Hatch ranks the maximum comparable hatch weight in
+hundredths of a kilogram and names the creature when a matching record is
+available. Total Time Played ranks saved seconds and displays hours, minutes,
+and seconds. Failed ranking refreshes retain the last successful snapshot.
 
 The live Worker needs the `DB` binding in `leaderboards-worker/wrangler.jsonc`
 and `ROBLOX_LEADERBOARDS_KEY` as a Worker secret. Use an Open Cloud key for
@@ -34,6 +33,10 @@ universe `10772752721` with `universe.ordered-data-store.scope.entry:read` only.
 Provide the secret through Cloudflare, outside source and build output. The
 Worker reads the website stores listed in `public/leaderboard-boards.js` in
 `alpha35`. This scope includes only profiles that completed the alpha reset.
+Heaviest Hatch also reads the derived `EggHeaviestNamedHatch_v1` ordered store.
+Its value contains the weight score and a 24-bit code for the public catalogue
+name. The Worker displays a name only when the weight matches the rank and the
+public catalogue resolves the code.
 For a future reset, update the website scope in the game and Worker together.
 The Worker serves snapshots tagged with its current scope.
 

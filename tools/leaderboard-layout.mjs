@@ -1,6 +1,6 @@
 import {boards} from '../public/leaderboard-boards.js';
 
-function board({id, heading, description, column}) {
+function board({id, heading, description, column, weight}) {
   return `<section class="leaderboard-card" id="${id}" aria-labelledby="${id}-heading">
     <header>
       <h2 id="${id}-heading">${heading}</h2>
@@ -8,14 +8,14 @@ function board({id, heading, description, column}) {
     </header>
     <p class="leaderboard-empty" data-empty="${id}" hidden>No scores yet.</p>
     <table aria-labelledby="${id}-heading" hidden>
-      <thead><tr><th scope="col">Rank</th><th scope="col">Roblox player</th><th scope="col">${column}</th></tr></thead>
+      <thead><tr><th scope="col">Rank</th><th scope="col">Roblox player</th>${weight ? '<th scope="col">Creature</th>' : ''}<th scope="col">${column}</th></tr></thead>
       <tbody data-board="${id}"></tbody>
     </table>
   </section>`;
 }
 
 export function leaderboards() {
-  return `<link rel="stylesheet" href="../leaderboards.css?v=8">
+  return `<link rel="stylesheet" href="../leaderboards.css?v=hatch-creatures">
   <div class="content-width leaderboards-page">
     <div class="leaderboards-intro">
       <h1>Global Top 100</h1>
@@ -30,5 +30,5 @@ export function leaderboards() {
     <noscript><p>Enable JavaScript to view the latest rankings.</p></noscript>
     ${boards.map(board).join('')}
   </div>
-  <script type="module" src="../leaderboards.js?v=playtime"></script>`;
+  <script type="module" src="../leaderboards.js?v=hatch-creatures"></script>`;
 }

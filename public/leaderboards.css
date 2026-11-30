@@ -35,6 +35,7 @@
 }
 .leaderboard-card th { font-size: .85rem; color: var(--muted); }
 .leaderboard-card td:nth-child(2) { overflow-wrap: anywhere; }
+#heaviestHatch td:nth-child(3) { overflow-wrap: anywhere; }
 .leaderboard-card th:last-child, .leaderboard-card td:last-child { text-align: right; white-space: nowrap; }
 .leaderboard-card td:first-child { color: var(--gold); font-weight: 700; }
 .leaderboard-card td:last-child { font-weight: 700; }

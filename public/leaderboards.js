@@ -1,4 +1,4 @@
-import {boards, rankingScope} from './leaderboard-boards.js?v=playtime';
+import {boards, rankingScope} from './leaderboard-boards.js?v=hatch-creatures';
 
 (() => {
   const endpoint = 'https://thats-my-egg-leaderboards.djorchard-eggs.workers.dev/leaderboards';
@@ -46,8 +46,10 @@ import {boards, rankingScope} from './leaderboard-boards.js?v=playtime';
     const content = document.createDocumentFragment();
     for (const entry of rows) {
       const row = document.createElement('tr');
-      row.append(...[entry.rank, entry.name ? '@' + entry.name : 'Roblox player',
-        formatScore(board, entry.score)].map(value => {
+      const values = [entry.rank, entry.name ? '@' + entry.name : 'Roblox player'];
+      if (board.weight) values.push(typeof entry.creature === 'string' ? entry.creature : 'Unavailable');
+      values.push(formatScore(board, entry.score));
+      row.append(...values.map(value => {
         const cell = document.createElement('td');
         cell.textContent = value;
         return cell;

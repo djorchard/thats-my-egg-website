@@ -1,5 +1,16 @@
 import {boards, rankingScope} from '../public/leaderboard-boards.js';
+import publicWiki from '../content/public-wiki.json' with {type: 'json'};
+
 const limit = 100;
+const creatureCodeBase = 2 ** 24;
+const creatureNames = new Map();
+for (const {name} of publicWiki.creatures) {
+  let code = 0;
+  for (const char of name.toLowerCase().replace(/[^a-z0-9]/g, '')) {
+    code = (code * 31 + char.charCodeAt(0)) % creatureCodeBase;
+  }
+  if (code !== 0) creatureNames.set(code, creatureNames.has(code) ? null : name);
+}
 const origins = new Set(['https://thatsmyegg.com', 'https://www.thatsmyegg.com']);
 const emptySnapshot = JSON.stringify({
   scope: rankingScope, updatedAt: null, ...Object.fromEntries(boards.map(({id}) => [id, []])),
@@ -71,28 +82,39 @@ async function publicNames(entries, fetcher) {
   return names;
 }
 
-function publicScores(rows, names) {
+function publicScores(rows, names, hatchDetails) {
   let rank = 0;
   let previous;
   return rows.map(({userId, score}, index) => {
     if (previous !== score) rank = index + 1;
     previous = score;
-    return {rank, name: names.get(userId) ?? null, score};
+    const row = {rank, name: names.get(userId) ?? null, score};
+    if (hatchDetails) {
+      const packed = hatchDetails.get(userId);
+      row.creature = Math.floor(packed / creatureCodeBase) === score
+        ? creatureNames.get(packed % creatureCodeBase) ?? null : null;
+    }
+    return row;
   });
 }
 
 export async function refreshLeaderboards(env, scheduledTime, fetcher = fetch) {
   if (!env.ROBLOX_LEADERBOARDS_KEY) return false;
   if (!/^[1-9]\d*$/.test(env.ROBLOX_UNIVERSE_ID)) throw Error('Missing Roblox universe ID');
-  const lists = await Promise.all(boards.map(async board => {
-    const rows = await listTop(env, board, fetcher);
-    return board.weight ? rows.filter(({score}) => score > 0) : rows;
-  }));
+  const [lists, namedHatches] = await Promise.all([
+    Promise.all(boards.map(async board => {
+      const rows = await listTop(env, board, fetcher);
+      return board.weight ? rows.filter(({score}) => score > 0) : rows;
+    })),
+    listTop(env, {store: 'EggHeaviestNamedHatch_v1'}, fetcher).catch(() => []),
+  ]);
+  const hatchDetails = new Map(namedHatches.map(({userId, score}) => [userId, score]));
   const names = await publicNames(lists.flat(), fetcher);
   const payload = JSON.stringify({
     scope: rankingScope,
     updatedAt: new Date(scheduledTime).toISOString(),
-    ...Object.fromEntries(boards.map(({id}, index) => [id, publicScores(lists[index], names)])),
+    ...Object.fromEntries(boards.map(({id, weight}, index) =>
+      [id, publicScores(lists[index], names, weight ? hatchDetails : undefined)])),
   });
   const result = await env.DB.prepare(
     'INSERT INTO leaderboard_snapshot (id, refreshed_at, payload) VALUES (1, ?, ?) ' +
@@ -117,11 +139,16 @@ export default {
     if (request.method !== 'GET') return new Response('{"error":"Method unavailable"}', {status: 405, headers});
     try {
       const snapshot = await env.DB.prepare('SELECT payload FROM leaderboard_snapshot WHERE id = 1').first();
-      if (!snapshot || JSON.parse(snapshot.payload).scope !== rankingScope) {
+      const saved = snapshot && JSON.parse(snapshot.payload);
+      if (!saved || saved.scope !== rankingScope) {
         return new Response(emptySnapshot, {headers});
       }
       headers.set('Cache-Control', 'public, max-age=60');
-      return new Response(snapshot.payload, {headers});
+      return Response.json({
+        scope: rankingScope,
+        updatedAt: saved.updatedAt,
+        ...Object.fromEntries(boards.map(({id}) => [id, saved[id] ?? []])),
+      }, {headers});
     } catch {
       return new Response('{"error":"Rankings are temporarily unavailable"}', {status: 503, headers});
     }

@@ -33,7 +33,7 @@ await writeFile(resolve(out,'playtest/index.html'),page("Play the early developm
 await writeFile(resolve(out,'report-bug/index.html'),page("Report a bug | That's my Egg!","Report a problem to Orchard Studios. Add a screenshot and point out what went wrong.",'report-bug/',await reportBody(),'../'));
 await mkdir(resolve(out,'leaderboards'),{recursive:true});
 await writeFile(resolve(out,'leaderboards/index.html'),page("Global leaderboards | That's my Egg!",
-  'See the global top 100 for Cash, eggs rescued, heaviest hatches, pet discoveries, play time and player progression. Rankings refresh every five minutes.',
+  'See the global top 100 for Cash, pet discoveries, eggs rescued, heaviest hatches, play time and income. Rankings refresh every five minutes.',
   'leaderboards/',leaderboards(),'../'));
 for(const post of posts){
   const folder=resolve(out,'updates',post.slug);
