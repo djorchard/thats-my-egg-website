@@ -339,5 +339,51 @@
         ]
       }
     ]
+  },
+  {
+    "slug": "2026-12-02-ruins-river-bends-and-well-rested-chickens",
+    "date": "2026-12-02",
+    "category": "Development update",
+    "title": "Ruins, river bends and well-rested chickens.",
+    "summary": "A portal shortcut for Jungle collectors, a winding swim at Ripplewater and a comfortable pasture for Clover Farm's Cluckittys. Here's a look at the development build.",
+    "image": "jungle-portal-20261202.png",
+    "imageAlt": "An egg-carved stone portal at the Jungle coastal ruin, looking through to Home",
+    "imageCaption": "The Jungle portal in a Studio Edit preview of the coastal ruin.",
+    "sections": [
+      {
+        "heading": "Seven discoveries, one shortcut",
+        "paragraphs": [
+          "Hatch and discover all seven current Jungle Wilds species and the new collection reward unlocks a portal between Home and the Jungle. You can head out from Home during the day, then use the return trip even after night falls.",
+          "Held or equipped eggs block the portal. You still have to get a stolen egg home yourself. The portal has standards."
+        ]
+      },
+      {
+        "heading": "A demanding day at Clover Farm",
+        "paragraphs": [
+          "Two Cluckittys now wander around the pasture, settle down for a nap and get up to do it again. Corn rows and hay bales frame their yard, with a woven nest and a decorative egg.",
+          "A short walk, then another nap. An ambitious timetable."
+        ],
+        "image": "cluckitty-pasture-20261202.png",
+        "imageAlt": "Two Cluckittys in a grassy pasture beside corn, hay bales and a woven nest with a decorative egg",
+        "imageCaption": "The pasture pair and their decorative nest egg, shown in Studio Edit."
+      },
+      {
+        "heading": "Take the bend at Ripplewater",
+        "paragraphs": [
+          "Ripplewater's river now follows two bends below the bridge, with gentler grassy banks and reeds and slate rocks along the water. We swam the route from the bridge to the outlet in Studio to check that the channel stays connected.",
+          "The swim ends at the existing outlet boundary."
+        ],
+        "image": "ripplewater-banks-20261202.jpg",
+        "imageAlt": "Ripplewater's winding river between grassy banks, with reeds, rocks, trees and a fenced bridge",
+        "imageCaption": "The dressed riverbanks in Studio Edit. Swimming was checked separately in Studio Play."
+      },
+      {
+        "heading": "A look at the build",
+        "paragraphs": [
+          "Portal unlocks and travel restrictions, the Cluckittys' wandering and naps, and the river swim have had focused Studio checks. The new bank decorations have been checked in Edit.",
+          "These are previews from the Studio development build. Wider playtesting is still ahead."
+        ]
+      }
+    ]
   }
 ]
