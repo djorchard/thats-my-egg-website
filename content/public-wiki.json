@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -1241,7 +1241,7 @@
         {
           "title": "Find the fallen meteor",
           "paragraphs": [
-            "Each eligible in-game day has a 3 in 365 chance of an eclipse. Meteore can land in Sunnyside Backyard, Clover Farm, Ripplewater Lake, Acorn Woods, or Jungle Wilds. Follow the Meteore arrow to the falling rock and then to its landing site."
+            "The server rolls once per eligible in-game day, with two winning outcomes out of 365 for each connected player at roll time. Meteore can land in Sunnyside Backyard, Clover Farm, Ripplewater Lake, Acorn Woods, or Jungle Wilds. Follow the Meteore arrow to the falling rock and then to its landing site."
           ],
           "media": {
             "file": "assets/eclipse-preview-20261116.png",
@@ -1255,13 +1255,13 @@
           "title": "Break Meteore open",
           "paragraphs": [
             "Work together or take it on yourself. Meteore has 180 health and takes 60 Club hits, 180 hand hits, or a mix. To hit it by hand, put away your equipped item and choose Hit by hand. Move closer as the rock shrinks.",
-            "The broken meteor drops one to three alien eggs. Hold the pickup button, carry an egg into the Home Safe Zone before dusk, and hatch it in your Home garden."
+            "The broken meteor drops one to three alien eggs. They are twice as heavy as their usual shell equivalents. Check the pickup card to see how much of the load you can handle. You can still recover an overloaded egg at half speed. Carry it into the Home Safe Zone before dusk and hatch it in your Home Garden."
           ]
         },
         {
           "title": "Possible hatchlings",
           "paragraphs": [
-            "The development build has seven equally likely hatchlings: Grim Creeper, Noddlepod, Hushstilt, Orbwink, Riftshell, Cindergoo, and Starfrill. The egg’s quality is rolled separately. Check the Meteor section of Collection for your discoveries."
+            "The development build has seven possible hatchlings: Grim Creeper, Noddlepod, Hushstilt, Orbwink, Riftshell, Cindergoo, and Starfrill. Rarer conservation tiers have lower odds, and eggs from the same Meteore each contain a different species. Quality is rolled separately, with Fine through Legendary weighted 20 times higher relative to Standard than for ordinary eggs. Check the Meteor section of Collection for your discoveries."
           ],
           "media": {
             "file": "wiki-assets/illustrations/grim-creeper-egg-current.png",
