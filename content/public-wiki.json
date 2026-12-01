@@ -8,7 +8,8 @@
       "description": "A tiny, round pollinator with soft striped fluff, long listening ears and buzzing wings. Bunblebee drifts between flowers, gathering sweetness before curling up in a sheltered blossom.",
       "animalCombination": "Bumblebee + Rabbit",
       "region": "backyard",
-      "image": "bunblebee.png"
+      "image": "bunblebee.png",
+      "hatchGift": "Sticky honey"
     },
     {
       "slug": "cockapoodle",
@@ -16,7 +17,8 @@
       "description": "A lively curly-coated companion with soft hanging ears, a sunny crest and feathered wings. Cockapoodle bounds along on four gentle paws, lifting its feathered tail whenever something catches its attention.",
       "animalCombination": "Cockatoo + Poodle",
       "region": "backyard",
-      "image": "cockapoodle.png"
+      "image": "cockapoodle.png",
+      "hatchGift": "Daisy"
     },
     {
       "slug": "labraduck",
@@ -24,7 +26,8 @@
       "description": "A golden-feathered guardian with soft hanging ears, bright eyes and a broad amber bill. Labraduck counts every egg before settling beside the water, keeping a watchful eye on its home.",
       "animalCombination": "Labrador + Duck",
       "region": "backyard",
-      "image": "labraduck.png"
+      "image": "labraduck.png",
+      "hatchGift": "Fish"
     },
     {
       "slug": "ladymole",
@@ -32,7 +35,8 @@
       "description": "Ladymole noses through the woodland leaf litter with wide pink paws, a scarlet spotted shell and two curious antennae.",
       "animalCombination": "Eastern Mole + Seven-spotted Lady Beetle",
       "region": "backyard",
-      "image": "ladymole.png"
+      "image": "ladymole.png",
+      "hatchGift": "Mushroom Spawn"
     },
     {
       "slug": "squeakapede",
@@ -40,7 +44,8 @@
       "description": "Squeakapede rustles through the garden on a rippling row of pink paws, sniffing for seeds beneath fallen leaves. Its soft grey rings bunch gently whenever it stops to wiggle its antennae.",
       "animalCombination": "Millipede + Mouse",
       "region": "backyard",
-      "image": "squeakapede.png"
+      "image": "squeakapede.png",
+      "hatchGift": "Berries"
     },
     {
       "slug": "wriggsalotl",
@@ -48,7 +53,8 @@
       "description": "A cheerful little burrower with a long, flexible body and fluttering frilled gills. Wriggsalotl slips through damp soil and wriggles with delight whenever it finds a fresh puddle.",
       "animalCombination": "Worm + Axolotl",
       "region": "backyard",
-      "image": "wriggsalotl.png"
+      "image": "wriggsalotl.png",
+      "hatchGift": "Water Lily"
     },
     {
       "slug": "humminglow",
@@ -56,7 +62,8 @@
       "description": "Humminglow hovers among garden flowers. At dusk its golden lantern shines between the leaves.",
       "animalCombination": "Ruby-throated Hummingbird + Big Dipper Firefly",
       "region": "backyard",
-      "image": "humminglow.png"
+      "image": "humminglow.png",
+      "hatchGift": "Marigold"
     },
     {
       "slug": "alpanda",
@@ -64,7 +71,8 @@
       "description": "Cloud-soft cream fleece, rounded dark ears and gentle eye markings give Alpanda a calm, thoughtful look. Its long neck rises above a dark shoulder band, while sturdy black legs and a little fluffy tail complete its soft silhouette.",
       "animalCombination": "Alpaca + Panda",
       "region": "farmland",
-      "image": "alpanda.png"
+      "image": "alpanda.png",
+      "hatchGift": "Zinnia"
     },
     {
       "slug": "cluckitty",
@@ -72,7 +80,8 @@
       "description": "A plump featherball with pointed ears, bright eyes and a tiny beak. Cluckitty purrs in warm nesting places, then springs up to chase any leaf that tumbles past.",
       "animalCombination": "Chicken + Kitten",
       "region": "farmland",
-      "image": "cluckitty.png"
+      "image": "cluckitty.png",
+      "hatchGift": "Corn Seeds"
     },
     {
       "slug": "donkeyote",
@@ -80,7 +89,8 @@
       "description": "With tall ears, a golden mane and a bushy tail, Donkeyote trots along Clover Farm's fence lines and pauses to listen for the rustle of seed pods.",
       "animalCombination": "Donkey + Coyote",
       "region": "farmland",
-      "image": "donkeyote.png"
+      "image": "donkeyote.png",
+      "hatchGift": "Corn"
     },
     {
       "slug": "mooroo",
@@ -88,7 +98,8 @@
       "description": "A spotted hopper with tall ears, small ivory horns and a broad pink muzzle. Kangamoo holds its short hoofed forelimbs above a roomy pouch, using powerful hind legs and a thick tufted tail to bound between grassy clearings.",
       "animalCombination": "Cow + Kangaroo",
       "region": "farmland",
-      "image": "mooroo.png"
+      "image": "mooroo.png",
+      "hatchGift": "Spring pad"
     },
     {
       "slug": "puglet",
@@ -96,7 +107,8 @@
       "description": "A plump little companion with expressive brown eyes, a wrinkled dark muzzle and a soft pink snout. Puglet shuffles on tiny hooves and curls its tail tightly before settling into the warmest patch of straw.",
       "animalCombination": "Pig + Pug",
       "region": "farmland",
-      "image": "puglet.png"
+      "image": "puglet.png",
+      "hatchGift": "Carrot"
     },
     {
       "slug": "flamingoat",
@@ -104,7 +116,8 @@
       "description": "Pink feathers cover Flamingoat's slender body, rising along a graceful neck to a bright face with tiny curved horns. It steps through shallow water on dainty dark hooves, carefully testing each stone before moving on.",
       "animalCombination": "Flamingo + Goat",
       "region": "farmland",
-      "image": "flamingoat.png"
+      "image": "flamingoat.png",
+      "hatchGift": "Tulip"
     },
     {
       "slug": "woolrus",
@@ -112,7 +125,8 @@
       "description": "Thick cream curls surround Woolrus's round body, broad muzzle and two small ivory tusks. Its soft whiskers twitch above sturdy split hooves as it searches for tender shoots.",
       "animalCombination": "Sheep + Walrus",
       "region": "farmland",
-      "image": "woolrus.png"
+      "image": "woolrus.png",
+      "hatchGift": "Dried Fish"
     },
     {
       "slug": "goosemoose",
@@ -120,7 +134,8 @@
       "description": "A long-necked lake bird with broad wings and a pair of branching antlers. Goosemoose paddles between reed beds and lifts off across open water.",
       "animalCombination": "Canada Goose + Moose",
       "region": "lake",
-      "image": "goosemoose.png"
+      "image": "goosemoose.png",
+      "hatchGift": "Berry Bush Seedling"
     },
     {
       "slug": "hamsturtle",
@@ -128,7 +143,8 @@
       "description": "A round little forager with full cheeks, tiny paws and a sturdy shell. Hamsturtle carries its favourite hiding place everywhere, stopping often to tuck away another mouthful of food.",
       "animalCombination": "Hamster + Turtle",
       "region": "lake",
-      "image": "hamsturtle.png"
+      "image": "hamsturtle.png",
+      "hatchGift": "Seaweed"
     },
     {
       "slug": "platypuffin",
@@ -136,7 +152,8 @@
       "description": "Warm brown feathers, cream cheek patches and a broad orange bill give Platypuffin a cheerful face. It waddles along quiet shores, paddles through the reeds and takes short, busy flights over the lake. Its wide flat tail leaves little ripples wherever it goes.",
       "animalCombination": "Platypus + Atlantic Puffin",
       "region": "lake",
-      "image": "platypuffin.png"
+      "image": "platypuffin.png",
+      "hatchGift": "Dried Fish"
     },
     {
       "slug": "crocodoodle-doo",
@@ -144,7 +161,8 @@
       "description": "A low, green prowler with a broad snout, tiny rounded teeth and a bright red crest. Crocodoodle Doo carries a proud fan of tail feathers and greets the morning with a call that ends in a bubbly little snap.",
       "animalCombination": "Crocodile + Rooster",
       "region": "lake",
-      "image": "crocodoodle-doo.png"
+      "image": "crocodoodle-doo.png",
+      "hatchGift": "Water bomb"
     },
     {
       "slug": "hootopotamus",
@@ -152,7 +170,8 @@
       "description": "A round, downy water-dweller with bright amber eyes, a broad muzzle and soft feathered wings. Hootopotamus dozes beside cool pools by day, waking at dusk to listen for familiar calls.",
       "animalCombination": "Owl + Hippopotamus",
       "region": "lake",
-      "image": "hootopotamus.png"
+      "image": "hootopotamus.png",
+      "hatchGift": "Water Lily"
     },
     {
       "slug": "manapill",
@@ -160,7 +179,8 @@
       "description": "Manapill paddles along the lake bed, with a round blue shell and two pale-tipped flippers.",
       "animalCombination": "Florida Manatee + Common Pillbug",
       "region": "lake",
-      "image": "manapill.png"
+      "image": "manapill.png",
+      "hatchGift": "Seaweed"
     },
     {
       "slug": "purranha",
@@ -168,7 +188,8 @@
       "description": "Silver-blue scales and dark flowing stripes cover Purranha's rounded body. Bright blue eyes, pink ear fins and a tiny triangular-toothed grin give it a playful look, while fine whiskers frame a shallow cream muzzle that blends smoothly into its gilled sides.",
       "animalCombination": "Cat + Piranha",
       "region": "lake",
-      "image": "purranha.png"
+      "image": "purranha.png",
+      "hatchGift": "Fish"
     },
     {
       "slug": "botterfly",
@@ -176,7 +197,8 @@
       "description": "Orange and turquoise patterns flow across Botterfly's soft coat, broad wings and long swimming tail. Its whiskered face stays alert as it paddles through quiet water or opens its wings above the reeds.",
       "animalCombination": "Butterfly + Otter",
       "region": "forest",
-      "image": "botterfly.png"
+      "image": "botterfly.png",
+      "hatchGift": "Bubble trap"
     },
     {
       "slug": "treewi",
@@ -184,7 +206,8 @@
       "description": "Treewi shuffles through the leaf litter on rootlike feet. Two ferns bob above its bark plates as it pokes under fallen leaves for snacks.",
       "animalCombination": "Kiwi + Ent",
       "region": "forest",
-      "image": "treewi.png"
+      "image": "treewi.png",
+      "hatchGift": "Berry Bush Seedling"
     },
     {
       "slug": "badgermunk",
@@ -192,7 +215,8 @@
       "description": "A bright-eyed woodland burrower with a cream stripe, soft round ears and a broad banded tail. Badgermunk stashes seeds in tidy piles, then does a delighted little bounce when it finds one it forgot.",
       "animalCombination": "American Badger + Eastern Chipmunk",
       "region": "forest",
-      "image": "badgermunk.png"
+      "image": "badgermunk.png",
+      "hatchGift": "Mushrooms"
     },
     {
       "slug": "koalameleon",
@@ -200,7 +224,8 @@
       "description": "A soft-eared climber with a broad dark nose, gentle eyes and a tightly curled tail. Koalameleon's coat shifts through shades of green as its mood changes, helping it settle quietly among the leaves.",
       "animalCombination": "Koala + Chameleon",
       "region": "forest",
-      "image": "koalameleon.png"
+      "image": "koalameleon.png",
+      "hatchGift": "Zinnia"
     },
     {
       "slug": "porcupython",
@@ -208,7 +233,8 @@
       "description": "Soft-tipped quills cover Porcupython's long, flexible back, leaving its belly smooth. It watches the world with a patient gaze before winding into a cosy coil with its delicate underside tucked safely away.",
       "animalCombination": "Porcupine + Python",
       "region": "forest",
-      "image": "porcupython.png"
+      "image": "porcupython.png",
+      "hatchGift": "Spike trap"
     },
     {
       "slug": "quokkaflash",
@@ -216,7 +242,8 @@
       "description": "Quokkacopter bounds through the reeds and takes off on four rainbow-veined wings.",
       "animalCombination": "Quokka + Common Green Darner Dragonfly",
       "region": "forest",
-      "image": "quokkaflash.png"
+      "image": "quokkaflash.png",
+      "hatchGift": "Bluebell"
     },
     {
       "slug": "skunkle-ant",
@@ -224,7 +251,8 @@
       "description": "Skunkle Ant scurries through leaf litter on six sturdy legs, tapping the ground with its pale-tipped antennae. Its cream bands and fluffy plume disappear beneath the roots when it stops to stash a snack.",
       "animalCombination": "Striped Skunk + Black Garden Ant",
       "region": "forest",
-      "image": "skunkle-ant.png"
+      "image": "skunkle-ant.png",
+      "hatchGift": "Chocolate Cosmos"
     },
     {
       "slug": "banaconda",
@@ -232,7 +260,8 @@
       "description": "A long, curved burrower with golden skin, tiny brown freckles and a smooth cream belly. Banaconda settles into warm loops beneath broad leaves and takes great care choosing its favourite patch of shade.",
       "animalCombination": "Banana + Anaconda",
       "region": "jungle",
-      "image": "banaconda.png"
+      "image": "banaconda.png",
+      "hatchGift": "Banana Seedling"
     },
     {
       "slug": "pangolinx",
@@ -240,7 +269,8 @@
       "description": "Pangolinx pads along the jungle floor with tufted ears, a plated back and a long armoured tail.",
       "animalCombination": "White-bellied Pangolin + Canada Lynx",
       "region": "jungle",
-      "image": "pangolinx.png"
+      "image": "pangolinx.png",
+      "hatchGift": "Trail Mix"
     },
     {
       "slug": "peacobara",
@@ -248,7 +278,8 @@
       "description": "Shimmering teal, emerald and blue feathers cover Peacockybara's rounded body and gentle face. It moves with quiet composure, its splendid tail fan patterned with golden eyespots.",
       "animalCombination": "Peacock + Capybara",
       "region": "jungle",
-      "image": "peacobara.png"
+      "image": "peacobara.png",
+      "hatchGift": "Tulip"
     },
     {
       "slug": "tapirrot",
@@ -256,7 +287,8 @@
       "description": "Tapirrot trots between jungle roots, sniffing out ripe fruit with its soft snout. Its bright crest bobs as it explores, and its red, yellow and blue wings open to carry it across streams.",
       "animalCombination": "Tapir + Scarlet Macaw",
       "region": "jungle",
-      "image": "tapirrot.png"
+      "image": "tapirrot.png",
+      "hatchGift": "Banana"
     },
     {
       "slug": "tarantulama",
@@ -264,7 +296,8 @@
       "description": "Cream wool surrounds Tarantulama's long neck, upright ears and gentle face. Eight soft, careful legs carry its rounded body over uneven ground, lifting clear of its own tumbling curls.",
       "animalCombination": "Tarantula + Llama",
       "region": "jungle",
-      "image": "tarantulama.png"
+      "image": "tarantulama.png",
+      "hatchGift": "Sticky honey"
     },
     {
       "slug": "dandylion",
@@ -272,7 +305,8 @@
       "description": "A golden wanderer with soft padded paws and a bright mane of yellow petals. Dandylion's warm coat ends in one fluffy white seed head at the tip of its tail, which bobs gently with every step.",
       "animalCombination": "Lion + Dandelion",
       "region": "jungle",
-      "image": "dandylion.png"
+      "image": "dandylion.png",
+      "hatchGift": "Dandelion"
     },
     {
       "slug": "tigebra",
@@ -280,7 +314,8 @@
       "description": "Tigebra pads through the undergrowth on soft paws. Its striped ears perk up before it pounces.",
       "animalCombination": "Tiger + Zebra",
       "region": "jungle",
-      "image": "tigebra.png"
+      "image": "tigebra.png",
+      "hatchGift": "Chili Seeds"
     },
     {
       "slug": "armadillope",
@@ -288,7 +323,8 @@
       "description": "A nimble grazer wrapped in rounded bands of protective armour. Armadillope bounds across dry grass on slender legs, then folds itself into a compact shelter beneath a shady rock.",
       "animalCombination": "Armadillo + Antelope",
       "region": "desert",
-      "image": "armadillope.png"
+      "image": "armadillope.png",
+      "hatchGift": "Cactus Seeds"
     },
     {
       "slug": "geckostrich",
@@ -296,7 +332,8 @@
       "description": "Geckostrich crosses the dunes on long legs. Its small wings flare when it picks up speed.",
       "animalCombination": "Leopard Gecko + Ostrich",
       "region": "desert",
-      "image": "geckostrich.png"
+      "image": "geckostrich.png",
+      "hatchGift": "Marigold"
     },
     {
       "slug": "swobra",
@@ -304,7 +341,8 @@
       "description": "Swobra trails its long tail behind it like a ribbon. Its gold-marked hood rises above the water as its webbed feet paddle beneath the surface.",
       "animalCombination": "Swan + Cobra",
       "region": "desert",
-      "image": "swobra.png"
+      "image": "swobra.png",
+      "hatchGift": "Cactus Seeds"
     },
     {
       "slug": "vulturkey",
@@ -312,7 +350,8 @@
       "description": "Vulturkey fans its tail on the dunes, then spreads broad wings to cross the gullies.",
       "animalCombination": "Turkey Vulture + Wild Turkey",
       "region": "desert",
-      "image": "vulturkey.png"
+      "image": "vulturkey.png",
+      "hatchGift": "Dried Fish"
     },
     {
       "slug": "camoucan",
@@ -320,7 +359,8 @@
       "description": "Camoucan sways along on long padded legs, its feather cape settling over its hump. A bright toucan bill peeks over the dunes.",
       "animalCombination": "Camel + Toucan",
       "region": "desert",
-      "image": "camoucan.png"
+      "image": "camoucan.png",
+      "hatchGift": "Prickly Pear"
     },
     {
       "slug": "jerboar",
@@ -328,7 +368,8 @@
       "description": "Jerboar lifts its tall ears above the sand while its compact hooves pick a quick path between the rocks.",
       "animalCombination": "Euphrates Jerboa + Eurasian Wild Boar",
       "region": "desert",
-      "image": "jerboar.png"
+      "image": "jerboar.png",
+      "hatchGift": "Prickly Pear"
     },
     {
       "slug": "meerkabou",
@@ -336,7 +377,8 @@
       "description": "A watchful little sentinel with velvety antlers and a thick, fluffy collar. Meerkabou rises onto its sturdy back feet to announce every visitor, sometimes sounding the alarm for a falling leaf.",
       "animalCombination": "Meerkat + Caribou",
       "region": "desert",
-      "image": "meerkabou.png"
+      "image": "meerkabou.png",
+      "hatchGift": "Trail Mix"
     },
     {
       "slug": "harpyeena",
@@ -344,7 +386,8 @@
       "description": "Rounded ears and broad feathered wings give Harpyeena its familiar outline. It pads along cliff paths and takes flight where the rock falls away.",
       "animalCombination": "Harpy Eagle + Spotted Hyena",
       "region": "volcano",
-      "image": "harpyeena.png"
+      "image": "harpyeena.png",
+      "hatchGift": "Dried Fish"
     },
     {
       "slug": "sizzilizard",
@@ -352,7 +395,8 @@
       "description": "Sizzilizard scampers across warm lava stone, flicking its long tail for balance. It pecks for seeds and beetles in the cracks between the rocks.",
       "animalCombination": "Galapagos lava lizard + Volcano junco",
       "region": "volcano",
-      "image": "sizzilizard.png"
+      "image": "sizzilizard.png",
+      "hatchGift": "Chili Seeds"
     },
     {
       "slug": "bearbecue",
@@ -360,7 +404,8 @@
       "description": "A broad-backed creature with a mantle of glowing feathers and a warm fan tail. Bearbecue pads along the rocky slopes, then folds its paws and lifts into the mountain air.",
       "animalCombination": "Brown Bear + Phoenix",
       "region": "volcano",
-      "image": "bearbecue.png"
+      "image": "bearbecue.png",
+      "hatchGift": "Chili"
     },
     {
       "slug": "cracklecrest",
@@ -368,7 +413,8 @@
       "description": "Cracklecrest lifts its copper crest when it hears a sound. Its sensitive whiskers help it find its way between rocks, and its spotted tail steadies it on narrow ledges.",
       "animalCombination": "Spotted-tailed quoll + Hoopoe",
       "region": "volcano",
-      "image": "cracklecrest.png"
+      "image": "cracklecrest.png",
+      "hatchGift": "Poppy"
     },
     {
       "slug": "dragorilla",
@@ -376,7 +422,8 @@
       "description": "A broad-shouldered giant with powerful hands, emerald scales and folded membrane wings. Dragorilla can look imposing until it carefully cups a tiny flower between its enormous palms.",
       "animalCombination": "Dragon + Gorilla",
       "region": "volcano",
-      "image": "dragorilla.png"
+      "image": "dragorilla.png",
+      "hatchGift": "Spike trap"
     },
     {
       "slug": "rhinomodo",
@@ -384,7 +431,8 @@
       "description": "Rhinomodo plants its broad feet before charging, sweeping its long scaly tail behind its horn.",
       "animalCombination": "Rhinoceros + Komodo dragon",
       "region": "volcano",
-      "image": "rhinomodo.png"
+      "image": "rhinomodo.png",
+      "hatchGift": "Carrot"
     },
     {
       "slug": "tuamander",
@@ -392,7 +440,8 @@
       "description": "Tuamander spends the day under damp roots and mossy stones. It scurries out after rain to hunt insects, its ivory spines peeking above the leaf litter.",
       "animalCombination": "Fire Salamander + Tuatara",
       "region": "volcano",
-      "image": "tuamander.png"
+      "image": "tuamander.png",
+      "hatchGift": "Spike trap"
     },
     {
       "slug": "aardbark",
@@ -400,7 +449,8 @@
       "description": "Aardbark sniffs out trails in warm ash and digs between the rocks with its broad front paws.",
       "animalCombination": "African wild dog + Aardvark",
       "region": "inferno",
-      "image": "aardbark.png"
+      "image": "aardbark.png",
+      "hatchGift": "Mushrooms"
     },
     {
       "slug": "lemu",
@@ -408,7 +458,8 @@
       "description": "Lemu picks its way across warm stone, keeping its striped tail curled above its back. It lowers its head when it runs.",
       "animalCombination": "Ring-tailed lemur + Emu",
       "region": "inferno",
-      "image": "lemu.png"
+      "image": "lemu.png",
+      "hatchGift": "Berries"
     },
     {
       "slug": "scorpicorn",
@@ -416,7 +467,8 @@
       "description": "Pearly armour, a flowing lavender mane and a golden spiral horn give Scorpicorn a luminous silhouette. Six small legs carry it forward, with rounded pincers at the front and a curling gold-tipped tail above its back.",
       "animalCombination": "Scorpion + Unicorn",
       "region": "inferno",
-      "image": "scorpicorn.png"
+      "image": "scorpicorn.png",
+      "hatchGift": "Pansy"
     },
     {
       "slug": "snanglerfish",
@@ -424,7 +476,8 @@
       "description": "Snanglerfish creeps along warm stone, sweeping its amber lure over the cracks. It tucks its feelers close when a shadow passes.",
       "animalCombination": "Anglerfish + Land snail",
       "region": "inferno",
-      "image": "snanglerfish.png"
+      "image": "snanglerfish.png",
+      "hatchGift": "Fake Egg"
     },
     {
       "slug": "twigfrill",
@@ -432,7 +485,8 @@
       "description": "Twigfrill creeps between warm rocks, then spreads its frill when it hears footsteps.",
       "animalCombination": "Frilled lizard + Thorny stick insect",
       "region": "inferno",
-      "image": "twigfrill.png"
+      "image": "twigfrill.png",
+      "hatchGift": "Spike trap"
     },
     {
       "slug": "thorny-mantis",
@@ -440,7 +494,8 @@
       "description": "Thorny Mantis picks its way across the hot rock with its hooked claws held high, then pauses to watch the glowing cracks beneath its feet.",
       "animalCombination": "Thorny Devil + Praying Mantis",
       "region": "inferno",
-      "image": "thorny-mantis.png"
+      "image": "thorny-mantis.png",
+      "hatchGift": "Spike trap"
     },
     {
       "slug": "wolverevil",
@@ -448,7 +503,8 @@
       "description": "Wolverevil pads through the ash with its nose low and bursts forward when it catches a scent.",
       "animalCombination": "Wolverine + Tasmanian devil",
       "region": "inferno",
-      "image": "wolverevil.png"
+      "image": "wolverevil.png",
+      "hatchGift": "Powerthirst"
     },
     {
       "slug": "froggle",
@@ -624,7 +680,8 @@
       "description": "Cindergoo ripples forwards on a broad amber foot. Three black meteor chips shift on its back as it stretches to inspect a pebble.",
       "animalCombination": "Velvet worm + Sea cucumber",
       "region": "meteor",
-      "image": "cindergoo.png"
+      "image": "cindergoo.png",
+      "hatchGift": "Chili"
     },
     {
       "slug": "grim-creeper",
@@ -632,7 +689,8 @@
       "description": "Grim Creeper is a green, rock-skinned alien with a broad head and large dark eyes. It hatches from eggs released by Meteore.",
       "animalCombination": "Unknown",
       "region": "meteor",
-      "image": "grim-creeper-perspective.png"
+      "image": "grim-creeper-perspective.png",
+      "hatchGift": "Fake Egg"
     },
     {
       "slug": "hushstilt",
@@ -640,7 +698,8 @@
       "description": "Hushstilt raises its long legs to step over stones. Three amber lights along its head blink when it pauses to listen.",
       "animalCombination": "Unknown",
       "region": "meteor",
-      "image": "hushstilt.png"
+      "image": "hushstilt.png",
+      "hatchGift": "Spike trap"
     },
     {
       "slug": "noddlepod",
@@ -648,7 +707,8 @@
       "description": "Noddlepod curls its fins close when it settles inside a rock. Its broad toes steady it when it waddles across the garden.",
       "animalCombination": "Unknown",
       "region": "meteor",
-      "image": "noddlepod.png"
+      "image": "noddlepod.png",
+      "hatchGift": "Berry Bush Seedling"
     },
     {
       "slug": "orbwink",
@@ -656,7 +716,8 @@
       "description": "Orbwink tips its head as its dark lenses catch the light. It scurries between stones on two small feet.",
       "animalCombination": "Unknown",
       "region": "meteor",
-      "image": "orbwink.png"
+      "image": "orbwink.png",
+      "hatchGift": "Bubble trap"
     },
     {
       "slug": "riftshell",
@@ -664,7 +725,8 @@
       "description": "Riftshell braces its shell on four legs while its pincers turn over pebbles. Three blue lights glow beneath its crescent vanes.",
       "animalCombination": "Unknown",
       "region": "meteor",
-      "image": "riftshell.png"
+      "image": "riftshell.png",
+      "hatchGift": "Bluebell"
     },
     {
       "slug": "starfrill",
@@ -672,7 +734,8 @@
       "description": "Starfrill curls its six limbs around itself to sleep. When it wakes, it uncurls one limb at a time.",
       "animalCombination": "Sea star + Sea anemone",
       "region": "meteor",
-      "image": "starfrill.png"
+      "image": "starfrill.png",
+      "hatchGift": "Moonblossom"
     },
     {
       "slug": "rambutan",
@@ -680,7 +743,8 @@
       "description": "Rambutan scrambles over roots to reach ripe fruit. Its red fleece ripples as it lands.",
       "animalCombination": "Ram + Rambutan fruit",
       "region": "special",
-      "image": "rambutan.png"
+      "image": "rambutan.png",
+      "hatchGift": "Rambutan Sapling"
     },
     {
       "slug": "fennthorn",
@@ -1028,7 +1092,9 @@
         {
           "title": "Hatching and discovery",
           "paragraphs": [
-            "Use the egg's Hatch action when it is ready. A successful hatch adds a creature and shows its Birth Certificate with the individual pet's details.",
+            "Use Hatch when the egg is ready. The Birth Certificate shows the creature's details and its rewards. Every ordinary hatch gives one species gift, including repeat hatches. Tap the +1 item tile to collect it, or select OK to collect the remaining tiles together.",
+            "The gift is credited at hatch, so closing the certificate keeps it safe. If a bag gift cannot fit, the egg stays ready while you make room. A hatch can still finish when you already hold 9,999 of its trap, with no extra trap tile.",
+            "Bunblebee gives Sticky honey and Kangamoo gives a Spring pad. Each unlocks purchases of its trap. Spiky creatures give a Spike trap. Hatch Porcupython to unlock it in the shop for 35,000 Cash. It deals 15 HP damage once on contact. You can use a gifted trap even if its shop purchase is still locked.",
             "If there is no suitable Garden space, the game may offer a choice or keep the new creature in Stored pets. Read the confirmation before selecting which pet to keep in the Garden.",
             "On your first hatch of a species, choose Pose together on its Birth Certificate for a Garden portrait with the hatchling. The caption shows its name, hatch date, birth weight and quality. Take photo opens Roblox's save prompt. Use Hide controls for a device screenshot, or Back to return to the same certificate. You can take the photo before choosing a placement if your Garden is full.",
             "Earn Clean Getaway by leaving Home, taking a wild egg and returning without using a weapon or dropping the egg. Delivery XP and hatch skill XP increase by 25%. A hatch that pays Cash also pays 25% more.",
@@ -1075,7 +1141,7 @@
         {
           "title": "Feeding and petting",
           "paragraphs": [
-            "Offer Fish to a pet that eats meat. Banana and Corn suit plant eaters. Pets that eat both can take all three.",
+            "Offer Fish or Dried Fish to a meat eater. Plant eaters accept Corn, Banana, Carrot, Prickly Pear, Seaweed and Mushrooms. Pets with both diets can take any of those foods.",
             "Hold suitable food near an owned garden pet and use Feed. Praise is available through its own prompt. Feeding can briefly increase the pet’s income.",
             "Hungry garden pets can seek suitable dropped food. Plant eaters can also eat ripe corn in their own garden."
           ]
@@ -1083,14 +1149,15 @@
         {
           "title": "Find flowers for your garden",
           "paragraphs": [
-            "Look for wild flowers near the Sunnyside Backyard entrance and training dummy. Pick up a flower and plant it in your own garden.",
-            "If a spot is empty after someone picks its flower, give it time to regrow."
+            "Pick wild flowers, buy them in the Supermarket or collect a flower from a hatch certificate. Equip the flower and choose an empty flower pot at Home.",
+            "One spot at Ripplewater Lake always grows Water Lily. Other wild spots can grow the softly glowing Moonblossom. Wild flowers regrow in 15 minutes."
           ]
         },
         {
           "title": "Biome Collection rewards",
           "paragraphs": [
             "Open Discover and find the reward tile after a biome's creatures. Discover all seven Sunnyside Backyard species and claim the Home Egg Letter Box to unlock mail and weekly likes at your Home.",
+            "Discover all seven Clover Farm species to claim the Shovel, even if you previously claimed the farm's seed reward. Completing Jungle Wilds gives a Banana Seedling.",
             "Discover all seven Golden Dunes species to claim the Turbo Boost 4000. If you earned it in Sunnyside Backyard, you keep it and can still claim your letter box."
           ]
         },
@@ -1100,6 +1167,23 @@
             "Equip a Fishing Rod and cast into reachable water, such as the Home public pool or Ripplewater Lake. You can claim a rod after completing Ripplewater Lake's Discover collection.",
             "After a valid landing, hit the green reel zone five times in 90 seconds and collect the Fish. The last two zones move. Retrieve a cast that hits dry ground or an obstacle before trying again.",
             "Listen for a plunk on a valid landing, four ticks for the first four hits and a flourish when the fish appears. A following Snanglerfish widens the green zone on your next cast."
+          ]
+        },
+        {
+          "title": "Grow and move crops",
+          "paragraphs": [
+            "Equip a seed, seedling, spawn or sapling and select dry ground in your own Garden. Leave eight studs between plants. You can grow three plants of each kind. Growth continues while you are away. A full bag leaves the harvest on the plant.",
+            "Carrot Seeds grow one Carrot in five minutes. Plant another seed after pulling it. Mushroom Spawn costs 35,000 Cash and grows two Mushrooms every ten minutes. A Berry Bush Seedling produces three Berries every fifteen minutes.",
+            "Chili Seeds grow two Chilies every thirty minutes. Cactus Seeds grow two Prickly Pears every two hours. Corn Seeds grow one ear each hour and a Banana Seedling gives six Bananas every 48 hours. Hatch Rambutan for a Rambutan Sapling that grows four Rambutan Fruit every 24 hours.",
+            "Equip the Shovel, select your crop, then select a clear patch of dry ground. Moving it costs nothing and keeps its growth time and any ripe produce. To permanently clear a plant, activate Relocate at Home, select the crop and confirm Remove crop. Uprooting returns neither the seed nor its produce."
+          ]
+        },
+        {
+          "title": "Choose food for yourself",
+          "paragraphs": [
+            "Carrot and Dried Fish each restore 10% health. Berries restore 10% health and 10% stamina. Prickly Pear restores 25% health, and Rambutan Fruit restores 20%.",
+            "Mushrooms restore 10% stamina and Trail Mix restores 20%. Powerthirst gives a full refill when your stamina is below half.",
+            "Chili gives 10% faster running for one minute. Seaweed gives 5% faster swimming for two minutes. Each replaces your current timed food effect."
           ]
         }
       ],

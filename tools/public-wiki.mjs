@@ -50,10 +50,11 @@ function validate(data) {
 
   const creatures = new Set();
   for (const creature of data.creatures) {
-    allowFields(creature, ['slug', 'name', 'description', 'animalCombination', 'region', 'image', 'archived'], 'creature');
+    allowFields(creature, ['slug', 'name', 'description', 'animalCombination', 'region', 'image', 'archived', 'hatchGift'], 'creature');
     if (!slug(creature.slug) || creatures.has(creature.slug) ||
         ![creature.name, creature.description, creature.animalCombination].every(text) ||
         ('archived' in creature && creature.archived !== true) ||
+        ('hatchGift' in creature && !text(creature.hatchGift)) ||
         !regions.has(creature.region) || !/^[a-z0-9-]+\.png$/.test(creature.image)) {
       throw Error(`Invalid public creature ${creature.slug}`);
     }
@@ -158,7 +159,7 @@ function searchContents(data, regions, activeCreatures, base) {
     })),
     ...activeCreatures.map(c => ({
       title: c.name, path: creaturePath(c), type: 'Creature',
-      description: `${regions.get(c.region).name} · ${c.animalCombination}`, terms: `${c.description} ${c.slug.replaceAll('-', ' ')}`
+      description: `${regions.get(c.region).name} · ${c.animalCombination}`, terms: `${c.description} ${c.slug.replaceAll('-', ' ')} ${c.hatchGift ?? ''}`
     })),
     ...data.regions.filter(r => !r.hidden).map(r => ({
       title: r.name, path: regionPath(r), type: 'Region', description: r.description, icon: r.icon,
@@ -256,7 +257,8 @@ export async function wikiPages(page) {
         <figure><div class="wiki-portrait-scene">${backdrop(base, region)}
           <img class="wiki-profile-creature" src="${base}wiki-assets/${creature.image}" width="512" height="512" alt="${e(creature.name)}"></div>
         <figcaption>Creature artwork</figcaption></figure>
-        ${facts([['Region', link(base, regionPath(region), region.name)], ['Animal combination', e(creature.animalCombination)], ...guardian])}
+        ${facts([['Region', link(base, regionPath(region), region.name)], ['Animal combination', e(creature.animalCombination)], ...guardian,
+          ...(creature.hatchGift ? [['Gift per hatch', e(creature.hatchGift)]] : [])])}
       </aside>
       <section class="wiki-section"><h2>Related pages</h2>${related([
         link(base, regionPath(region), region.name),
@@ -271,11 +273,20 @@ export async function wikiPages(page) {
 
   for (const guide of data.guides) {
     const sections = guide.sections.map((section, i) => [`section-${i + 1}`, section.title]);
+    let gifts = '';
+    if (guide.slug === 'eggs-and-hatching') {
+      sections.push(['hatch-gifts', 'Gifts by creature']);
+      const groups = [...collectionGroups].map(([id, creatures]) => {
+        const rows = creatures.filter(c => c.hatchGift).map(c => [link(base, creaturePath(c), c.name), e(c.hatchGift)]);
+        return rows.length ? `<details><summary>${e(regions.get(id).name)}</summary>${facts(rows)}</details>` : '';
+      });
+      gifts = `<section class="wiki-section" id="hatch-gifts"><h2>Gifts by creature</h2><p>Choose a biome to see the item each creature brings on its first and later hatches.</p>${groups.join('')}</section>`;
+    }
     const body = guide.sections.map((section, i) => `<section class="wiki-section" id="${sections[i][0]}">
       <h2>${e(section.title)}</h2>${section.paragraphs.map(p => `<p>${e(p)}</p>`).join('')}
       ${section.steps ? `<ol class="wiki-steps">${section.steps.map(s => `<li>${e(s)}</li>`).join('')}</ol>` : ''}
       ${section.media ? figure(base, section.media) : ''}
-    </section>`).join('') + (guide.slug === 'meteor-eggs' ? `<section class="wiki-section"><h2>Meteor creature profiles</h2>
+    </section>`).join('') + gifts + (guide.slug === 'meteor-eggs' ? `<section class="wiki-section"><h2>Meteor creature profiles</h2>
       ${related((collectionGroups.get('meteor') ?? []).map(creature => link(base, creaturePath(creature), creature.name)))}</section>` : '') +
       `<section class="wiki-section"><h2>Related guides</h2>${related(data.guides.filter(g =>
       g.slug !== guide.slug
