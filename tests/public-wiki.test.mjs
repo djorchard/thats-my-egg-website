@@ -38,11 +38,11 @@ test('hatch gift lookup, profiles and search show the same public gifts', async 
   const pages = await wikiPages((_title, _description, _path, body) => body);
   const byPath = new Map(pages.map(entry => [entry.path, entry.html]));
   const lookup = byPath.get('wiki/guides/eggs-and-hatching/index.html').split('id="hatch-gifts"')[1];
-  assert.match(lookup, /Badgermunk<\/a><\/dt><dd>Mushrooms/);
+  assert.match(lookup, /Badgermunk<\/a><\/dt><dd>Mushroom Spawn/);
   assert.match(lookup, /Kangamoo<\/a><\/dt><dd>Spring pad/);
   assert.match(lookup, /Twigfrill<\/a><\/dt><dd>Spike trap/);
   assert.doesNotMatch(lookup, /Batacuda|Cuttlecrest/);
-  assert.match(byPath.get('wiki/creatures/ladymole/index.html'), /Gift per hatch<\/dt><dd>Mushroom Spawn/);
+  assert.match(byPath.get('wiki/creatures/ladymole/index.html'), /Gift per hatch<\/dt><dd>Mushrooms/);
   assert.match(byPath.get('wiki/search/index.html'), /data-terms="[^"]*Mushroom Spawn"/);
 });
 

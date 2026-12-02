@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -9,7 +9,7 @@
       "animalCombination": "Bumblebee + Rabbit",
       "region": "backyard",
       "image": "bunblebee.png",
-      "hatchGift": "Sticky honey"
+      "hatchGift": "Honey Trap"
     },
     {
       "slug": "cockapoodle",
@@ -36,7 +36,7 @@
       "animalCombination": "Eastern Mole + Seven-spotted Lady Beetle",
       "region": "backyard",
       "image": "ladymole.png",
-      "hatchGift": "Mushroom Spawn"
+      "hatchGift": "Mushrooms"
     },
     {
       "slug": "squeakapede",
@@ -45,7 +45,7 @@
       "animalCombination": "Millipede + Mouse",
       "region": "backyard",
       "image": "squeakapede.png",
-      "hatchGift": "Berries"
+      "hatchGift": "Blueberries"
     },
     {
       "slug": "wriggsalotl",
@@ -135,7 +135,7 @@
       "animalCombination": "Canada Goose + Moose",
       "region": "lake",
       "image": "goosemoose.png",
-      "hatchGift": "Berry Bush Seedling"
+      "hatchGift": "Blueberry Bush Seedling"
     },
     {
       "slug": "hamsturtle",
@@ -207,7 +207,7 @@
       "animalCombination": "Kiwi + Ent",
       "region": "forest",
       "image": "treewi.png",
-      "hatchGift": "Berry Bush Seedling"
+      "hatchGift": "Blueberries"
     },
     {
       "slug": "badgermunk",
@@ -216,7 +216,7 @@
       "animalCombination": "American Badger + Eastern Chipmunk",
       "region": "forest",
       "image": "badgermunk.png",
-      "hatchGift": "Mushrooms"
+      "hatchGift": "Mushroom Spawn"
     },
     {
       "slug": "koalameleon",
@@ -297,7 +297,7 @@
       "animalCombination": "Tarantula + Llama",
       "region": "jungle",
       "image": "tarantulama.png",
-      "hatchGift": "Sticky honey"
+      "hatchGift": "Honey Trap"
     },
     {
       "slug": "dandylion",
@@ -315,7 +315,7 @@
       "animalCombination": "Tiger + Zebra",
       "region": "jungle",
       "image": "tigebra.png",
-      "hatchGift": "Chili Seeds"
+      "hatchGift": "Chili"
     },
     {
       "slug": "armadillope",
@@ -342,7 +342,7 @@
       "animalCombination": "Swan + Cobra",
       "region": "desert",
       "image": "swobra.png",
-      "hatchGift": "Cactus Seeds"
+      "hatchGift": "Prickly Pear"
     },
     {
       "slug": "vulturkey",
@@ -459,7 +459,7 @@
       "animalCombination": "Ring-tailed lemur + Emu",
       "region": "inferno",
       "image": "lemu.png",
-      "hatchGift": "Berries"
+      "hatchGift": "Blueberries"
     },
     {
       "slug": "scorpicorn",
@@ -708,7 +708,7 @@
       "animalCombination": "Unknown",
       "region": "meteor",
       "image": "noddlepod.png",
-      "hatchGift": "Berry Bush Seedling"
+      "hatchGift": "Blueberries"
     },
     {
       "slug": "orbwink",
@@ -1094,7 +1094,7 @@
           "paragraphs": [
             "Use Hatch when the egg is ready. The Birth Certificate shows the creature's details and its rewards. Every ordinary hatch gives one species gift, including repeat hatches. Tap the +1 item tile to collect it, or select OK to collect the remaining tiles together.",
             "The gift is credited at hatch, so closing the certificate keeps it safe. If a bag gift cannot fit, the egg stays ready while you make room. A hatch can still finish when you already hold 9,999 of its trap, with no extra trap tile.",
-            "Bunblebee gives Sticky honey and Kangamoo gives a Spring pad. Each unlocks purchases of its trap. Spiky creatures give a Spike trap. Hatch Porcupython to unlock it in the shop for 35,000 Cash. It deals 15 HP damage once on contact. You can use a gifted trap even if its shop purchase is still locked.",
+            "Bunblebee gives a Honey Trap and Kangamoo gives a Spring pad. Each unlocks purchases of its trap. Spiky creatures give a Spike trap. Hatch Porcupython to unlock it in the shop for 35,000 Cash. It deals 30 HP damage once on contact. You can use a gifted trap even if its shop purchase is still locked.",
             "If there is no suitable Garden space, the game may offer a choice or keep the new creature in Stored pets. Read the confirmation before selecting which pet to keep in the Garden.",
             "On your first hatch of a species, choose Pose together on its Birth Certificate for a Garden portrait with the hatchling. The caption shows its name, hatch date, birth weight and quality. Take photo opens Roblox's save prompt. Use Hide controls for a device screenshot, or Back to return to the same certificate. You can take the photo before choosing a placement if your Garden is full.",
             "Earn Clean Getaway by leaving Home, taking a wild egg and returning without using a weapon or dropping the egg. Delivery XP and hatch skill XP increase by 25%. A hatch that pays Cash also pays 25% more.",
@@ -1121,7 +1121,8 @@
           "paragraphs": [
             "Garden pets live on your purchased land. Stored pets remain in your collection without taking a Garden place. The species Collection records what you have discovered.",
             "Open a discovered creature's details to hear its signature if it has one. The sound plays once and stops when you leave the article.",
-            "Garden pets can wander, nap, and be petted. An owned pet keeps its own identity and individual details when you move it between available assignments."
+            "Garden pets can wander, nap, and be petted. An owned pet keeps its own identity and individual details when you move it between available assignments.",
+            "A starting Garden holds four pets. Buy each land expansion at its For sale sign to add one place. The first costs 50,000 Cash. Sixteen upgrades lead to twenty pet places."
           ],
           "media": {
             "file": "wiki-assets/illustrations/garden-pets-preview.webp",
@@ -1135,6 +1136,7 @@
           "title": "Choose a companion",
           "paragraphs": [
             "Use Follow on an eligible owned pet to take it with you. Following and riding share one active companion slot, so choosing another companion replaces the previous selection.",
+            "When you choose Follow me from Stored, confirm the offered Garden slot. A full Garden offers to store its lowest eligible earner. Species and pond limits still apply. Cancel leaves your placements and follower as they were. The pet keeps its Garden slot when it stops following.",
             "Some species can be ridden. Other following species have a particular buff. The current pet information explains which benefit applies."
           ]
         },
@@ -1172,16 +1174,18 @@
         {
           "title": "Grow and move crops",
           "paragraphs": [
-            "Equip a seed, seedling, spawn or sapling and select dry ground in your own Garden. Leave eight studs between plants. You can grow three plants of each kind. Growth continues while you are away. A full bag leaves the harvest on the plant.",
-            "Carrot Seeds grow one Carrot in five minutes. Plant another seed after pulling it. Mushroom Spawn costs 35,000 Cash and grows two Mushrooms every ten minutes. A Berry Bush Seedling produces three Berries every fifteen minutes.",
-            "Chili Seeds grow two Chilies every thirty minutes. Cactus Seeds grow two Prickly Pears every two hours. Corn Seeds grow one ear each hour and a Banana Seedling gives six Bananas every 48 hours. Hatch Rambutan for a Rambutan Sapling that grows four Rambutan Fruit every 24 hours.",
+            "Equip a seed, seedling, spawn or sapling and choose dry ground in your own Garden. Leave eight studs between crops. You can grow 20 crops overall and three of each kind. A red preview explains what is blocking placement. Hover over a crop to see its countdown or the Ripe label. A full bag leaves the harvest on the plant.",
+            "Carrot Seeds grow one Carrot in five minutes. Plant another seed after pulling it. Mushroom Spawn costs 35,000 Cash and grows two Mushrooms every ten minutes. A Blueberry Bush Seedling produces three Blueberries every fifteen minutes.",
+            "Chili Seeds grow two Chilies every thirty minutes. Cactus Seeds grow two Prickly Pears every two hours. Corn Seeds grow one ear each hour and a Banana Seedling gives six Bananas each hour. Hatch Rambutan for a Rambutan Sapling that grows four Rambutan Fruit every 24 hours.",
             "Equip the Shovel, select your crop, then select a clear patch of dry ground. Moving it costs nothing and keeps its growth time and any ripe produce. To permanently clear a plant, activate Relocate at Home, select the crop and confirm Remove crop. Uprooting returns neither the seed nor its produce."
           ]
         },
         {
           "title": "Choose food for yourself",
           "paragraphs": [
-            "Carrot and Dried Fish each restore 10% health. Berries restore 10% health and 10% stamina. Prickly Pear restores 25% health, and Rambutan Fruit restores 20%.",
+            "Click Eat or press Z to equip the displayed food, then click in the world to eat one serving. Each serving adds 20 fullness up to 120%. Health recovery uses 0.25 fullness per HP. Natural recovery uses fullness above 50%, and food healing uses fullness above 80% after the serving is added.",
+            "Below 50% fullness you move 20% slower. Below 20% you move 50% slower. At zero fullness, stamina drains twice as fast and stamina actions cost twice as much.",
+            "Carrot and Dried Fish each can restore up to 10% health. Blueberries can restore up to 10% health and 10% stamina. Prickly Pear can restore up to 25% health, and Rambutan Fruit restores 20%.",
             "Mushrooms restore 10% stamina and Trail Mix restores 20%. Powerthirst gives a full refill when your stamina is below half.",
             "Chili gives 10% faster running for one minute. Seaweed gives 5% faster swimming for two minutes. Each replaces your current timed food effect."
           ]
@@ -1199,7 +1203,8 @@
           "paragraphs": [
             "Taking a wild egg or attacking its guardian can provoke a chase. Through Ripplewater Lake, guardians leave empty-handed players alone unless provoked. From Acorn Woods onward, a guardian can also spot and chase an empty-handed player.",
             "Wild parents can react as soon as you start holding the pickup button on an egg from their species and region. Different groups can follow you if you disturb more than one species.",
-            "Check the Running or Swimming recommendation for the area. Players below that level can still be pursued after surviving a hit."
+            "Check the Running or Swimming recommendation for the area. Players below that level can still be pursued after surviving a hit.",
+            "A wild parent that sees you holding suitable food can follow you while you carry it in the same biome. This can stop a warning or chase triggered by your level. Egg theft and hits can still provoke retaliation. Use Feed nearby to give one serving and start a 20-second meal."
           ],
           "media": {
             "file": "assets/backyard-current-20261107.jpg",
