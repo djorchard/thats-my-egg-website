@@ -56,10 +56,23 @@ export function home(posts) {
   return `<section class="hero" aria-label="That's my Egg!">
     <img class="hero-scene" src="assets/world.jpg" width="1664" height="936" alt="Labraduck chasing a player carrying an egg, with other creatures in the world" fetchpriority="high">
     <div class="hero-inner"><h1><img src="assets/logo-hero.png" width="1020" height="496" alt="That's my Egg!"></h1></div>
-    <div class="hero-bottom"><div class="hero-summary"><p class="platform">A ROBLOX GAME</p><p>Steal eggs. Escape the guardians.<br>Hatch your own creature collection.</p></div><a class="button" href="${game}" target="_blank" rel="noopener">View on Roblox <span aria-hidden="true">↗</span></a></div>
+    <div class="hero-bottom"><div class="hero-summary"><p class="platform">A ROBLOX GAME</p><p>Steal eggs. Escape the guardians.<br>Hatch your own creature collection.</p></div><div class="hero-actions"><a class="text-link" href="#trailer">Watch trailer</a><a class="button" href="${game}" target="_blank" rel="noopener">View on Roblox <span aria-hidden="true">↗</span></a></div></div>
   </section>
   <aside class="development-bar"><div><strong>EARLY ACCESS</strong><p><time datetime="2027-01-01T09:00:00+10:00">Friday 1 January 2027 at 9 am AEST (Brisbane)</time></p><a href="${earlyAccessEvent}" target="_blank" rel="noopener">Get a Roblox reminder <span aria-hidden="true">↗</span></a></div></aside>
-  <div class="content-width main-content"><section class="news-section" id="news"><div class="section-title"><h2>Latest news</h2><a href="updates/index.html">All posts <span aria-hidden="true">→</span></a></div><div class="news-layout"><div class="news-list">${posts.slice(0,3).map(p=>postCard(p)).join('')}</div><aside class="game-status"><h3>Development updates</h3><p>Updates every four days about new creatures and work on the game.</p><dl><div><dt>Status</dt><dd>In development</dd></div><div><dt>Platform</dt><dd>Roblox</dd></div></dl><a class="text-link" href="feed.xml">Subscribe via RSS <span aria-hidden="true">→</span></a></aside></div></section>
+  <div class="content-width main-content">
+  <section id="trailer" class="trailer-section" aria-labelledby="trailer-title" tabindex="-1">
+    <div class="section-title"><h2 id="trailer-title">Gameplay trailer</h2><p>1 min</p></div>
+    <div class="trailer-player">
+      <video controls playsinline preload="none" width="1280" height="720" poster="assets/gameplay-trailer-poster.jpg" aria-labelledby="trailer-title" aria-describedby="trailer-description">
+        <source src="assets/gameplay-trailer-60s.mp4" type="video/mp4">
+        <track kind="captions" label="English" srclang="en" src="assets/gameplay-trailer-en.vtt">
+        <a href="assets/gameplay-trailer-60s.mp4">Download the gameplay trailer</a>
+      </video>
+      <p id="trailer-description" hidden>Players grab wild eggs, outrun guardians, and hatch creatures in their gardens. They explore new biomes, visit the shop, dodge a fake egg explosion, and race for eggs. Early access starts 1 January 2027.</p>
+      <a class="text-link trailer-reminder" href="${earlyAccessEvent}" target="_blank" rel="noopener">Get a Roblox reminder <span aria-hidden="true">↗</span></a>
+    </div>
+  </section>
+  <section class="news-section" id="news"><div class="section-title"><h2>Latest news</h2><a href="updates/index.html">All posts <span aria-hidden="true">→</span></a></div><div class="news-layout"><div class="news-list">${posts.slice(0,3).map(p=>postCard(p)).join('')}</div><aside class="game-status"><h3>Development updates</h3><p>Updates every four days about new creatures and work on the game.</p><dl><div><dt>Status</dt><dd>In development</dd></div><div><dt>Platform</dt><dd>Roblox</dd></div></dl><a class="text-link" href="feed.xml">Subscribe via RSS <span aria-hidden="true">→</span></a></aside></div></section>
   <section class="about-section" id="about"><div class="about-copy"><h2>About the game</h2><p>That's my Egg! is a creature-collecting game on Roblox. Head out from Home, take an egg, and get back before its guardian catches you.</p><p>Bring eggs home to hatch, build your collection, and explore further into the world. We're developing the creatures, regions, and game systems together.</p><p class="muted">Features, designs, and balance will change during development.</p></div><div class="guardian-feature"><div class="guardian-image"><img src="assets/labraduck.png" width="512" height="512" alt="Labraduck, a golden feathered guardian with hanging ears and an orange bill" loading="lazy"></div><div><p class="label">BACKYARD GUARDIAN</p><h3>Labraduck</h3><p>The first guardian you'll meet. Those eggs aren't going anywhere without a chase.</p><p class="combination">Animal combination: Labrador + Duck</p><span class="media-type">Creature concept art</span></div></div></section>
   </div>`;
 }

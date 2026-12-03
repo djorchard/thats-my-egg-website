@@ -12,7 +12,7 @@ async function walk(folder,generated=false){for(const e of await readdir(folder,
   if(extname(path)==='.html'&&generated){
     pages++;
     const ids = new Set([...text.matchAll(/\sid="([^"]+)"/g)].map(match => match[1]));
-    for(const [,raw] of text.matchAll(/\s(?:href|src|action)="([^"]+)"/g)){
+    for(const [,raw] of text.matchAll(/\s(?:href|src|action|poster)="([^"]+)"/g)){
       if(/^(?:https?:|mailto:|data:)/.test(raw))continue;
       if(raw.startsWith('#')){
         if(path.startsWith(resolve(dist,'wiki')) && !ids.has(raw.slice(1)))throw Error(`Missing wiki anchor ${raw} in ${path}`);

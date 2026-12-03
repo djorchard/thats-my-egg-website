@@ -25,3 +25,10 @@
 @media(max-width:1000px){.site-footer .footer-inner{gap:28px}.site-footer .footer-brand img{width:260px}}
 @media(max-width:650px){.site-footer .footer-brand img{width:280px}}
 .launch-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.hero-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.hero-actions .text-link{white-space:nowrap;text-shadow:0 1px 5px #0d1820}
+.trailer-section{margin-bottom:48px}
+.trailer-player{max-width:960px;margin-inline:auto}
+.trailer-player video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#101419;border:1px solid var(--line);border-radius:3px}
+.trailer-reminder{display:flex;align-items:center;justify-content:flex-end;min-height:44px;margin-top:4px}
+@media(max-width:650px){.hero-actions{gap:12px}.hero-actions .button{padding-inline:14px;gap:10px}.trailer-section{margin-bottom:32px}}
