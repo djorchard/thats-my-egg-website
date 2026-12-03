@@ -258,7 +258,7 @@ export async function wikiPages(page) {
           <img class="wiki-profile-creature" src="${base}wiki-assets/${creature.image}" width="512" height="512" alt="${e(creature.name)}"></div>
         <figcaption>Creature artwork</figcaption></figure>
         ${facts([['Region', link(base, regionPath(region), region.name)], ['Animal combination', e(creature.animalCombination)], ...guardian,
-          ...(creature.hatchGift ? [['Gift per hatch', e(creature.hatchGift)]] : [])])}
+          ...(creature.hatchGift ? [['First eligible hatch gifts', e(creature.hatchGift)]] : [])])}
       </aside>
       <section class="wiki-section"><h2>Related pages</h2>${related([
         link(base, regionPath(region), region.name),
@@ -280,7 +280,7 @@ export async function wikiPages(page) {
         const rows = creatures.filter(c => c.hatchGift).map(c => [link(base, creaturePath(c), c.name), e(c.hatchGift)]);
         return rows.length ? `<details><summary>${e(regions.get(id).name)}</summary>${facts(rows)}</details>` : '';
       });
-      gifts = `<section class="wiki-section" id="hatch-gifts"><h2>Gifts by creature</h2><p>Choose a biome to see the item each creature brings on its first and later hatches.</p>${groups.join('')}</section>`;
+      gifts = `<section class="wiki-section" id="hatch-gifts"><h2>Gifts by creature</h2><p>Choose a biome to see the gifts each creature brings on its first eligible hatch.</p>${groups.join('')}</section>`;
     }
     const body = guide.sections.map((section, i) => `<section class="wiki-section" id="${sections[i][0]}">
       <h2>${e(section.title)}</h2>${section.paragraphs.map(p => `<p>${e(p)}</p>`).join('')}

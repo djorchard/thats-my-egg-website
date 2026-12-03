@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -9,7 +9,7 @@
       "animalCombination": "Bumblebee + Rabbit",
       "region": "backyard",
       "image": "bunblebee.png",
-      "hatchGift": "Honey Trap"
+      "hatchGift": "Carrot Seeds and Honey Trap"
     },
     {
       "slug": "cockapoodle",
@@ -297,7 +297,7 @@
       "animalCombination": "Tarantula + Llama",
       "region": "jungle",
       "image": "tarantulama.png",
-      "hatchGift": "Honey Trap"
+      "hatchGift": "Lychee Sapling and Honey Trap"
     },
     {
       "slug": "dandylion",
@@ -504,7 +504,7 @@
       "animalCombination": "Wolverine + Tasmanian devil",
       "region": "inferno",
       "image": "wolverevil.png",
-      "hatchGift": "Powerthirst"
+      "hatchGift": "Quality Tonic"
     },
     {
       "slug": "froggle",
@@ -1092,9 +1092,9 @@
         {
           "title": "Hatching and discovery",
           "paragraphs": [
-            "Use Hatch when the egg is ready. The Birth Certificate shows the creature's details and its rewards. Every ordinary hatch gives one species gift, including repeat hatches. Tap the +1 item tile to collect it, or select OK to collect the remaining tiles together.",
-            "The gift is credited at hatch, so closing the certificate keeps it safe. If a bag gift cannot fit, the egg stays ready while you make room. A hatch can still finish when you already hold 9,999 of its trap, with no extra trap tile.",
-            "Bunblebee gives a Honey Trap and Kangamoo gives a Spring pad. Each unlocks purchases of its trap. Spiky creatures give a Spike trap. Hatch Porcupython to unlock it in the shop for 35,000 Cash. It deals 30 HP damage once on contact. You can use a gifted trap even if its shop purchase is still locked.",
+            "Use Hatch when the egg is ready. The Birth Certificate shows the creature and its rewards. The first eligible hatch of a species can award one or more items. Tap each item tile or select OK to collect anything left. If the certificate is skipped, eligible items arrive automatically. Reopening a certificate shows the recorded rewards.",
+            "Repeat hatches still award skill XP. If you discovered a species before claiming its planting reward, you can still receive that planting item once. If a bag gift cannot fit, the egg stays ready while you make room. A first-hatch trap waits for room when its stack is full.",
+            "Bunblebee gives Carrot Seeds and a Honey Trap. Tarantulama gives a Lychee Sapling and a Honey Trap. Kangamoo gives a Spring pad. Hatch Bunblebee or Kangamoo to unlock purchases of their respective traps. Spiky creatures give a Spike trap on their first hatch. Hatch Porcupython to unlock it in the shop for 35,000 Cash. It deals 30 HP damage once on contact. You can use a gifted trap while its shop purchase is locked.",
             "If there is no suitable Garden space, the game may offer a choice or keep the new creature in Stored pets. Read the confirmation before selecting which pet to keep in the Garden.",
             "On your first hatch of a species, choose Pose together on its Birth Certificate for a Garden portrait with the hatchling. The caption shows its name, hatch date, birth weight and quality. Take photo opens Roblox's save prompt. Use Hide controls for a device screenshot, or Back to return to the same certificate. You can take the photo before choosing a placement if your Garden is full.",
             "Earn Clean Getaway by leaving Home, taking a wild egg and returning without using a weapon or dropping the egg. Delivery XP and hatch skill XP increase by 25%. A hatch that pays Cash also pays 25% more.",
@@ -1143,9 +1143,10 @@
         {
           "title": "Feeding and petting",
           "paragraphs": [
-            "Offer Fish or Dried Fish to a meat eater. Plant eaters accept Corn, Banana, Carrot, Prickly Pear, Seaweed and Mushrooms. Pets with both diets can take any of those foods.",
-            "Hold suitable food near an owned garden pet and use Feed. Praise is available through its own prompt. Feeding can briefly increase the pet’s income.",
-            "Hungry garden pets can seek suitable dropped food. Plant eaters can also eat ripe corn in their own garden."
+            "Carnivores eat fresh or dried fish. Herbivores eat plant foods such as blueberries, carrots and corn. Omnivores eat both groups. All three diets accept Milk and Powerthirst. Tap the diet symbol beside Feed to see what your animal eats.",
+            "Hatchlings start with a half-full hunger bar and half their adult height, weight and ordinary hourly income. Hand-feed a compatible meal to make the baby an adult and add 50 percentage points of hunger, up to full. Its Birth Certificate keeps its birth weight. The tutorial reserves one compatible meal for your first hatchling.",
+            "Open your animal’s care card and choose Feed, or press E. If your hands are empty, Feed uses the Food slot. A full hunger bar lasts one hour in the Garden or as your active follower. Storage and time offline pause hunger. An animal at zero sleeps and earns one tenth of its usual rate until it eats. Praise doubles income for 30 seconds.",
+            "Store compatible food in your Home Food Box. Choose a food to move one serving or use the signed buttons. Below half hunger, adult garden pets and unmounted adult followers look for food. Pond pets use the same stock from the water. Babies wait for you to hand-feed them."
           ]
         },
         {
@@ -1246,7 +1247,7 @@
         {
           "title": "Find the fallen meteor",
           "paragraphs": [
-            "The server rolls once per eligible in-game day, with two winning outcomes out of 365 for each connected player at roll time. Meteore can land in Sunnyside Backyard, Clover Farm, Ripplewater Lake, Acorn Woods, or Jungle Wilds. Follow the Meteore arrow to the falling rock and then to its landing site."
+            "The server rolls once per eligible in-game day, with two winning outcomes out of 365 for each connected player at roll time. Meteore can land in Sunnyside Backyard, Clover Farm, Ripplewater Lake, Acorn Woods or Jungle Wilds. The rock appears 1.5 seconds after the eclipse starts and falls for 16 seconds. Follow the arrow during the descent, stay more than 48 studs from the impact, and check the landing notice for the biome."
           ],
           "media": {
             "file": "assets/eclipse-preview-20261116.png",
@@ -1259,8 +1260,9 @@
         {
           "title": "Break Meteore open",
           "paragraphs": [
-            "Work together or take it on yourself. Meteore has 180 health and takes 60 Club hits, 180 hand hits, or a mix. To hit it by hand, put away your equipped item and choose Hit by hand. Move closer as the rock shrinks.",
-            "The broken meteor drops one to three alien eggs. They are twice as heavy as their usual shell equivalents. Check the pickup card to see how much of the load you can handle. You can still recover an overloaded egg at half speed. Carry it into the Home Safe Zone before dusk and hatch it in your Home Garden."
+            "Mine nearby blocks with a Club or put away your equipped item and choose Hit by hand. Each block has 4 HP. A Club hit removes 3 HP and a hand hit removes 1 HP. You can mine alongside other players.",
+            "Meteore contains one to three alien eggs. Remove all blocks covering a shell to unlock its pickup prompt. The label above the rock counts eggs still buried. When the last egg is freed, the eclipse ends and the remaining rock stays mineable until dusk.",
+            "Meteore eggs weigh twice as much as their usual shells. The pickup card shows your carry load. You can still recover an overloaded egg at half speed. Hold to pick up a freed egg, carry it into the Home Safe Zone before dusk, and hatch it in your Home Garden."
           ]
         },
         {
