@@ -45,8 +45,8 @@ test('hatch gift lookup, profiles and search show the same public gifts', async 
   assert.match(lookup, /Kangamoo<\/a><\/dt><dd>Spring pad/);
   assert.match(lookup, /Twigfrill<\/a><\/dt><dd>Spike trap/);
   assert.doesNotMatch(lookup, /Batacuda|Cuttlecrest/);
-  assert.match(byPath.get('wiki/creatures/ladymole/index.html'), /First eligible hatch gifts<\/dt><dd>Mushrooms/);
-  assert.match(byPath.get('wiki/creatures/bunblebee/index.html'), /First eligible hatch gifts<\/dt><dd>Carrot Seeds and Honey Trap/);
+  assert.match(byPath.get('wiki/creatures/ladymole/index.html'), /First eligible hatch gifts<\/dt><dd>Shovel/);
+  assert.match(byPath.get('wiki/creatures/bunblebee/index.html'), /First eligible hatch gifts<\/dt><dd>Honeytrap/);
   assert.match(byPath.get('wiki/guides/pets-and-gardens/index.html'), /Babies wait for you to hand-feed them/);
   assert.match(byPath.get('wiki/search/index.html'), /data-terms="[^"]*Mushroom Spawn"/);
 });

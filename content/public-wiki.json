@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -9,7 +9,7 @@
       "animalCombination": "Bumblebee + Rabbit",
       "region": "backyard",
       "image": "bunblebee.png",
-      "hatchGift": "Carrot Seeds and Honey Trap"
+      "hatchGift": "Honeytrap"
     },
     {
       "slug": "cockapoodle",
@@ -36,7 +36,7 @@
       "animalCombination": "Eastern Mole + Seven-spotted Lady Beetle",
       "region": "backyard",
       "image": "ladymole.png",
-      "hatchGift": "Mushrooms"
+      "hatchGift": "Shovel"
     },
     {
       "slug": "squeakapede",
@@ -54,7 +54,7 @@
       "animalCombination": "Worm + Axolotl",
       "region": "backyard",
       "image": "wriggsalotl.png",
-      "hatchGift": "Water Lily"
+      "hatchGift": "Carrot Seeds"
     },
     {
       "slug": "humminglow",
@@ -63,7 +63,7 @@
       "animalCombination": "Ruby-throated Hummingbird + Big Dipper Firefly",
       "region": "backyard",
       "image": "humminglow.png",
-      "hatchGift": "Marigold"
+      "hatchGift": "Honeytrap"
     },
     {
       "slug": "alpanda",
@@ -117,7 +117,7 @@
       "animalCombination": "Flamingo + Goat",
       "region": "farmland",
       "image": "flamingoat.png",
-      "hatchGift": "Tulip"
+      "hatchGift": "Water bomb"
     },
     {
       "slug": "woolrus",
@@ -126,7 +126,7 @@
       "animalCombination": "Sheep + Walrus",
       "region": "farmland",
       "image": "woolrus.png",
-      "hatchGift": "Dried Fish"
+      "hatchGift": "Milk"
     },
     {
       "slug": "goosemoose",
@@ -135,7 +135,7 @@
       "animalCombination": "Canada Goose + Moose",
       "region": "lake",
       "image": "goosemoose.png",
-      "hatchGift": "Blueberry Bush Seedling"
+      "hatchGift": "Blueberry Bush"
     },
     {
       "slug": "hamsturtle",
@@ -153,7 +153,7 @@
       "animalCombination": "Platypus + Atlantic Puffin",
       "region": "lake",
       "image": "platypuffin.png",
-      "hatchGift": "Dried Fish"
+      "hatchGift": "Fish"
     },
     {
       "slug": "crocodoodle-doo",
@@ -225,7 +225,7 @@
       "animalCombination": "Koala + Chameleon",
       "region": "forest",
       "image": "koalameleon.png",
-      "hatchGift": "Zinnia"
+      "hatchGift": "Fake Egg"
     },
     {
       "slug": "porcupython",
@@ -243,7 +243,7 @@
       "animalCombination": "Quokka + Common Green Darner Dragonfly",
       "region": "forest",
       "image": "quokkaflash.png",
-      "hatchGift": "Bluebell"
+      "hatchGift": "Spring pad"
     },
     {
       "slug": "skunkle-ant",
@@ -270,7 +270,7 @@
       "animalCombination": "White-bellied Pangolin + Canada Lynx",
       "region": "jungle",
       "image": "pangolinx.png",
-      "hatchGift": "Trail Mix"
+      "hatchGift": "Uncommon Meat Treat"
     },
     {
       "slug": "peacobara",
@@ -297,7 +297,7 @@
       "animalCombination": "Tarantula + Llama",
       "region": "jungle",
       "image": "tarantulama.png",
-      "hatchGift": "Lychee Sapling and Honey Trap"
+      "hatchGift": "Lychee Sapling"
     },
     {
       "slug": "dandylion",
@@ -324,7 +324,7 @@
       "animalCombination": "Armadillo + Antelope",
       "region": "desert",
       "image": "armadillope.png",
-      "hatchGift": "Cactus Seeds"
+      "hatchGift": "Spring pad"
     },
     {
       "slug": "geckostrich",
@@ -333,7 +333,7 @@
       "animalCombination": "Leopard Gecko + Ostrich",
       "region": "desert",
       "image": "geckostrich.png",
-      "hatchGift": "Marigold"
+      "hatchGift": "Powerthirst"
     },
     {
       "slug": "swobra",
@@ -351,7 +351,7 @@
       "animalCombination": "Turkey Vulture + Wild Turkey",
       "region": "desert",
       "image": "vulturkey.png",
-      "hatchGift": "Dried Fish"
+      "hatchGift": "Pickled Fish"
     },
     {
       "slug": "camoucan",
@@ -369,7 +369,7 @@
       "animalCombination": "Euphrates Jerboa + Eurasian Wild Boar",
       "region": "desert",
       "image": "jerboar.png",
-      "hatchGift": "Prickly Pear"
+      "hatchGift": "Spring pad"
     },
     {
       "slug": "meerkabou",
@@ -378,7 +378,7 @@
       "animalCombination": "Meerkat + Caribou",
       "region": "desert",
       "image": "meerkabou.png",
-      "hatchGift": "Trail Mix"
+      "hatchGift": "Cactus Seeds"
     },
     {
       "slug": "harpyeena",
@@ -387,7 +387,7 @@
       "animalCombination": "Harpy Eagle + Spotted Hyena",
       "region": "volcano",
       "image": "harpyeena.png",
-      "hatchGift": "Dried Fish"
+      "hatchGift": "Fish"
     },
     {
       "slug": "sizzilizard",
@@ -423,7 +423,7 @@
       "animalCombination": "Dragon + Gorilla",
       "region": "volcano",
       "image": "dragorilla.png",
-      "hatchGift": "Spike trap"
+      "hatchGift": "Ultra Rare Meat Treat"
     },
     {
       "slug": "rhinomodo",
@@ -441,7 +441,7 @@
       "animalCombination": "Fire Salamander + Tuatara",
       "region": "volcano",
       "image": "tuamander.png",
-      "hatchGift": "Spike trap"
+      "hatchGift": "Chili"
     },
     {
       "slug": "aardbark",
@@ -459,7 +459,7 @@
       "animalCombination": "Ring-tailed lemur + Emu",
       "region": "inferno",
       "image": "lemu.png",
-      "hatchGift": "Blueberries"
+      "hatchGift": "Banana"
     },
     {
       "slug": "scorpicorn",
@@ -735,7 +735,7 @@
       "animalCombination": "Sea star + Sea anemone",
       "region": "meteor",
       "image": "starfrill.png",
-      "hatchGift": "Moonblossom"
+      "hatchGift": "Water bomb"
     },
     {
       "slug": "rambutan",
@@ -1026,7 +1026,9 @@
           "paragraphs": [
             "After the first-visit intro, a hint and arrow show your next step when your character and Home are ready. Start with a wild egg in Sunnyside Backyard.",
             "To redeem an announced Cash code, open Shop, choose Codes, enter the code and select Redeem. One submission can reward eligible players on the server. Each Roblox account can claim the same code once.",
-            "Early access begins on Friday 1 January 2027 at 9 am AEST (Brisbane). All player progress resets when early access opens. Access may be limited beforehand while Orchard Studios tests the game."
+            "Early access begins on Friday 1 January 2027 at 9 am AEST (Brisbane). All player progress resets when early access opens. Access may be limited beforehand while Orchard Studios tests the game.",
+            "Open Tutorials below Tech Tree to start or replay a lesson. Automatic tutorials can be switched off in Settings. Set the Tutorials button to Always to show the shortcut again. The first eligible completion of a lesson earns 10,000 Cash. The biome warning, skips and replays pay no extra Cash.",
+            "Running, Swimming, Strength and Stealth can reach level 999. Their gameplay benefits reach their maximum at level 100. Character Level continues past 100 and still earns two XP Points and one Tech Point per level. Treadmills and weights benches earn 0.5 base XP per second at equipment level 1 and 5 at equipment level 21."
           ],
           "media": {
             "file": "wiki-assets/illustrations/home-garden.webp",
@@ -1060,9 +1062,9 @@
             "Your first confirmed garden hatch completes the guide. If you leave partway through, the guide resumes from the egg’s saved progress."
           ],
           "steps": [
-            "Select the owned egg from your bag or slot 1.",
-            "Place it on your garden grass and check its incubation timer.",
-            "Return when the egg is ready and choose Hatch."
+            "Select the owned egg from your bag or the dedicated egg tile.",
+            "Place it on your garden grass. Your first guided placement grants one Instant Hatch. Follow the prompt to Hurry, then Hatch.",
+            "On a replay, return when the egg is ready and choose Hatch."
           ]
         }
       ],
@@ -1094,11 +1096,11 @@
           "paragraphs": [
             "Use Hatch when the egg is ready. The Birth Certificate shows the creature and its rewards. The first eligible hatch of a species can award one or more items. Tap each item tile or select OK to collect anything left. If the certificate is skipped, eligible items arrive automatically. Reopening a certificate shows the recorded rewards.",
             "Repeat hatches still award skill XP. If you discovered a species before claiming its planting reward, you can still receive that planting item once. If a bag gift cannot fit, the egg stays ready while you make room. A first-hatch trap waits for room when its stack is full.",
-            "Bunblebee gives Carrot Seeds and a Honey Trap. Tarantulama gives a Lychee Sapling and a Honey Trap. Kangamoo gives a Spring pad. Hatch Bunblebee or Kangamoo to unlock purchases of their respective traps. Spiky creatures give a Spike trap on their first hatch. Hatch Porcupython to unlock it in the shop for 35,000 Cash. It deals 30 HP damage once on contact. You can use a gifted trap while its shop purchase is locked.",
+            "Bunblebee gives a Honeytrap, Tarantulama gives a Lychee Sapling, and Kangamoo gives a Spring pad. Hatch Bunblebee or Kangamoo to unlock purchases of their respective traps. Hatch Porcupython to unlock Spike traps for 35,000 Cash. A Spike trap deals 30 HP damage once on contact. You can use a gifted trap while its shop purchase is locked.",
             "If there is no suitable Garden space, the game may offer a choice or keep the new creature in Stored pets. Read the confirmation before selecting which pet to keep in the Garden.",
             "On your first hatch of a species, choose Pose together on its Birth Certificate for a Garden portrait with the hatchling. The caption shows its name, hatch date, birth weight and quality. Take photo opens Roblox's save prompt. Use Hide controls for a device screenshot, or Back to return to the same certificate. You can take the photo before choosing a placement if your Garden is full.",
             "Earn Clean Getaway by leaving Home, taking a wild egg and returning without using a weapon or dropping the egg. Delivery XP and hatch skill XP increase by 25%. A hatch that pays Cash also pays 25% more.",
-            "Earn Stealth Capture by using Sneak outside Home and recovering the egg without being spotted. You can also earn it by spending at least 30 seconds total in Sneak while carrying the egg and reaching Home in Sneak. Continuous Sneak from pickup to Home earns 50 Stealth XP. Both stamps can appear on the same Birth Certificate. Dropping the egg ends its eligibility. Earned stamps stay with a gifted egg."
+            "Earn Stealth Capture by using Sneak outside Home and recovering the egg without being spotted. You can also earn it by spending at least 30 seconds total in Sneak while carrying the egg and reaching Home in Sneak. Continuous Sneak from pickup to Home earns 100 Stealth XP. Both stamps can appear on the same Birth Certificate. Dropping the egg ends its eligibility. Earned stamps stay with a gifted egg."
           ],
           "media": {
             "file": "wiki-assets/illustrations/birth-certificate-preview.webp",
@@ -1144,8 +1146,8 @@
           "title": "Feeding and petting",
           "paragraphs": [
             "Carnivores eat fresh or dried fish. Herbivores eat plant foods such as blueberries, carrots and corn. Omnivores eat both groups. All three diets accept Milk and Powerthirst. Tap the diet symbol beside Feed to see what your animal eats.",
-            "Hatchlings start with a half-full hunger bar and half their adult height, weight and ordinary hourly income. Hand-feed a compatible meal to make the baby an adult and add 50 percentage points of hunger, up to full. Its Birth Certificate keeps its birth weight. The tutorial reserves one compatible meal for your first hatchling.",
-            "Open your animal’s care card and choose Feed, or press E. If your hands are empty, Feed uses the Food slot. A full hunger bar lasts one hour in the Garden or as your active follower. Storage and time offline pause hunger. An animal at zero sleeps and earns one tenth of its usual rate until it eats. Praise doubles income for 30 seconds.",
+            "Hatchlings start with a half-full hunger bar and half their adult height, weight and ordinary hourly income. Choose Grow Up, select the required number of different compatible foods, and choose Feed & Grow. Growth consumes one serving of each selected food and awards Character XP by rarity. The tutorial reserves one compatible serving for your first hatchling.",
+            "Open your adult animal’s care card and choose Feed, or press E. If your hands are empty, Feed uses the Food slot. A full hunger bar lasts one hour in the Garden or as your active follower. Storage and time offline pause hunger. An animal at zero sleeps and earns one tenth of its usual rate until it eats. Praise doubles income for 30 seconds.",
             "Store compatible food in your Home Food Box. Choose a food to move one serving or use the signed buttons. Below half hunger, adult garden pets and unmounted adult followers look for food. Pond pets use the same stock from the water. Babies wait for you to hand-feed them."
           ]
         },
