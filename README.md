@@ -50,17 +50,24 @@ npx wrangler deploy --config leaderboards-worker/wrangler.jsonc
 Add a record to `content/posts.json`, using the existing post as the schema.
 Use a unique date-prefixed slug, a Brisbane calendar date, category, title,
 summary, image filename, imageAlt, and sections with headings and paragraphs.
-Aim for three relevant current images using the cover plus optional section
-image, imageAlt and imageCaption fields. Lead with why the player cares and
-use concise, dry humour grounded in the actual changes.
-Copy public-safe images into `public/assets/`. Do not backdate or invent work.
+From 6 December 2026, each new development post uses one photo and one real
+Studio Play video showing the verified new features. A labelled still from the
+same recording is acceptable; relevant existing Play footage can be reused.
+Do not substitute Edit captures, artwork or image slideshows. Leave existing
+posts and their media unchanged unless a correction is explicitly requested.
+Set the photo's image, imageAlt, imageCaption, imageWidth and imageHeight fields.
+Add a section video with file, poster, width, height, description and caption.
+Preserve aspect ratios and verify native-player playback on desktop and phone.
+Lead with why the player cares and use concise, dry humour grounded in the work.
+Copy public-safe media into `public/assets/`. Do not backdate or invent work.
 Distinguish work in progress from released features and verified gameplay.
 
 Run the build and check commands, review the generated post, then commit and
 push to main. GitHub Actions rebuilds and publishes the homepage, archive,
 individual articles, RSS feed, and sitemap. Daniel authorized the Codex
-publisher on 7 November 2026, then changed posts to every four days. The
-publication gate uses Brisbane calendar dates and a 9 pm run time. It follows the
+publisher on 7 November 2026, then changed posts to every four days at 9 pm
+Brisbane time. A new development post requires at least 72 elapsed hours since
+the last verified development publication. It follows the
 private project's DAILY_WEBSITE_UPDATES.md, using verified changes and retaining
 evidence outside this public repository.
 
