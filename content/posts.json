@@ -392,26 +392,31 @@
     "category": "Development update",
     "title": "Small pet. Ambitious grocery list.",
     "summary": "In our private development build, the right meal helps a hatchling grow, awards Character XP and doubles that pet's ordinary Cash rate. Friends can help with dinner too.",
-    "image": "labraduck-growth-preview-20261206.jpg",
-    "imageAlt": "Small and adult-sized Labraduck models standing together in Home",
-    "imageCaption": "A staged Studio Edit model comparison of one Labraduck's baby and adult sizes.",
+    "image": "labraduck-grow-up-video-poster-20261206.jpg",
+    "imageAlt": "An adult Labraduck beside the Food Box, with All grown up! and its Cash rate above it",
+    "imageCaption": "All grown up. Still expects dinner. A frame from the Studio Play preview below.",
     "sections": [
       {
         "heading": "A meal with a growth spurt",
         "paragraphs": [
           "New hatchlings start at half their individual adult height and ordinary Cash rate. Open their Grow Up menu, choose compatible food and confirm Feed & Grow to help them become adults.",
           "Growth awards Character XP and doubles that same pet's ordinary Cash rate. Its birth certificate keeps the original birth weight. The paperwork can stay small."
-        ]
+        ],
+        "video": {
+          "file": "labraduck-grow-up-dev-play-20261206.mp4",
+          "poster": "labraduck-grow-up-video-poster-20261206.jpg",
+          "width": 1600,
+          "height": 846,
+          "description": "A baby Labraduck glows green, grows into an adult and earns twice its previous ordinary Cash rate.",
+          "caption": "Labraduck grows from baby to adult, with its ordinary Cash rate doubling. The Cash values are for this test pet. Staged Studio Play development preview. This recording is silent."
+        }
       },
       {
         "heading": "The grocery list",
         "paragraphs": [
           "Common and Uncommon babies need one food type. Rarer babies need several different types, so the grocery list gets a little more ambitious as you climb the rarities.",
           "The picker shows suitable choices. Opening it uses no food. Confirmed growth takes one serving of each selected type."
-        ],
-        "image": "blueberries-food-20261206.png",
-        "imageAlt": "Blueberries item artwork, with a cluster of blue berries and green leaves",
-        "imageCaption": "Blueberries item artwork. Choose food that suits the animal."
+        ]
       },
       {
         "heading": "Bring a snack for a friend",
@@ -423,10 +428,12 @@
       {
         "heading": "A look at the build",
         "paragraphs": [
-          "We checked growth, food selection and visitor feeding in Studio using the private development build, including a two-player test and a fresh-server rejoin with isolated test profiles. Wider playtesting is still ahead. The model comparison is a staged preview, alongside existing food artwork.",
+          "We checked growth, food selection and visitor feeding in Studio using the private development build, including a two-player test and a fresh-server rejoin with isolated test profiles. Wider playtesting is still ahead. The photo and video come from a staged Studio Play demonstration in the private development build.",
           "Trying the early build? See whether you can work out what to do on your own. There's a tutorial if you get stuck. Tell us what you hatched, where you got stuck, what was fun, and when you got bored. We'd like to hear from you even if you stopped before your first hatch. The Early playtest page has current access details."
         ]
       }
-    ]
+    ],
+    "imageWidth": 1600,
+    "imageHeight": 846
   }
 ]

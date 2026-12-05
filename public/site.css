@@ -28,6 +28,7 @@
 .hero-actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .hero-actions .text-link{white-space:nowrap;text-shadow:0 1px 5px #0d1820}
 .trailer-section{margin-bottom:48px}
+.article-video video{display:block;width:100%;height:auto;background:#101419}
 .trailer-player{max-width:960px;margin-inline:auto}
 .trailer-player video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#101419;border:1px solid var(--line);border-radius:3px}
 .trailer-reminder{display:flex;align-items:center;justify-content:flex-end;min-height:44px;margin-top:4px}
