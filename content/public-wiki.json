@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -777,7 +777,7 @@
         {
           "file": "wiki-assets/illustrations/home-garden.webp",
           "alt": "A garden plot with a For Sale sign at Home",
-          "caption": "A garden plot at Home",
+          "caption": "Earlier development preview. The sign shows a former pet-slot increase.",
           "width": 1200,
           "height": 738
         }
@@ -1027,13 +1027,16 @@
             "After the first-visit intro, a hint and arrow show your next step when your character and Home are ready. Start with a wild egg in Sunnyside Backyard.",
             "To redeem an announced Cash code, open Shop, choose Codes, enter the code and select Redeem. One submission can reward eligible players on the server. Each Roblox account can claim the same code once.",
             "Early access begins on Friday 1 January 2027 at 9 am AEST (Brisbane). All player progress resets when early access opens. Access may be limited beforehand while Orchard Studios tests the game.",
-            "Open Tutorials below Tech Tree to start or replay a lesson. Automatic tutorials can be switched off in Settings. Set the Tutorials button to Always to show the shortcut again. The first eligible completion of a lesson earns 10,000 Cash. The biome warning, skips and replays pay no extra Cash.",
-            "Running, Swimming, Strength and Stealth can reach level 999. Their gameplay benefits reach their maximum at level 100. Character Level continues past 100 and still earns two XP Points and one Tech Point per level. Treadmills and weights benches earn 0.5 base XP per second at equipment level 1 and 5 at equipment level 21."
+            "In the development build, press F2 or choose More > Tutorials to start or replay a lesson. You can turn off automatic lessons in Settings and still use the list. Reset clears the lesson's status and preserves earned achievements.",
+            "Running, Swimming, Strength and Stealth can reach level 999. Their gameplay benefits reach their maximum at level 100. Character Level continues past 100 and still earns two XP Points and one Tech Point per level. Treadmills and weights benches earn 0.5 base XP per second at equipment level 1 and 5 at equipment level 21.",
+            "New and returning players have a Club in the first equipment shortcut. It stays with you and returns after respawn.",
+            "Press F3 or choose More > Achievements to see goals and earned check marks. Each eligible action can award up to 1,000 Cash once. Reading, skipping or replaying a lesson does not pay Cash by itself. Finishing every achievement earns one trophy you can display in your house.",
+            "In the development build, the free Public Gym is across from the public pool. The first bench is open to everyone. The other two require Strength 12 and 30. A personal treadmill costs 10,000 Cash before discounts and can be placed on the starter shelter floor with Relocate."
           ],
           "media": {
             "file": "wiki-assets/illustrations/home-garden.webp",
             "alt": "A garden plot with a For Sale sign at Home",
-            "caption": "A garden plot at Home",
+            "caption": "Earlier development preview. The sign shows a former pet-slot increase.",
             "width": 1200,
             "height": 738
           }
@@ -1063,8 +1066,8 @@
           ],
           "steps": [
             "Select the owned egg from your bag or the dedicated egg tile.",
-            "Place it on your garden grass. Your first guided placement grants one Instant Hatch. Follow the prompt to Hurry, then Hatch.",
-            "On a replay, return when the egg is ready and choose Hatch."
+            "Place it on your garden grass. When the first-egg guide offers Next, use it to finish the guided wait or let the timer run.",
+            "Choose Hatch when it is ready. Replays use the ordinary wait."
           ]
         }
       ],
@@ -1121,6 +1124,7 @@
         {
           "title": "Garden, Stored, and Collection",
           "paragraphs": [
+            "In the current development layout, the mailbox and garden face the Home courtyard. Use a side passage beside the garden to reach the house behind it.",
             "Garden pets live on your purchased land. Stored pets remain in your collection without taking a Garden place. The species Collection records what you have discovered.",
             "Open a discovered creature's details to hear its signature if it has one. The sound plays once and stops when you leave the article.",
             "Garden pets can wander, nap, and be petted. An owned pet keeps its own identity and individual details when you move it between available assignments.",
