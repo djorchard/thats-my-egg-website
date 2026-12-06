@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -1030,8 +1030,9 @@
             "In the development build, press F2 or choose More > Tutorials to start or replay a lesson. You can turn off automatic lessons in Settings and still use the list. Reset clears the lesson's status and preserves earned achievements.",
             "Running, Swimming, Strength and Stealth can reach level 999. Their gameplay benefits reach their maximum at level 100. Character Level continues past 100 and still earns two XP Points and one Tech Point per level. Treadmills and weights benches earn 0.5 base XP per second at equipment level 1 and 5 at equipment level 21.",
             "New and returning players have a Club in the first equipment shortcut. It stays with you and returns after respawn.",
-            "Press F3 or choose More > Achievements to see goals and earned check marks. Each eligible action can award up to 1,000 Cash once. Reading, skipping or replaying a lesson does not pay Cash by itself. Finishing every achievement earns one trophy you can display in your house.",
-            "In the development build, the free Public Gym is across from the public pool. The first bench is open to everyone. The other two require Strength 12 and 30. A personal treadmill costs 10,000 Cash before discounts and can be placed on the starter shelter floor with Relocate."
+            "Press F3 or choose More > Achievements to see goals and earned check marks. A newly earned achievement pays Cash once, subject to the wallet limit. Easy pays 500, Medium 1,000, Hard 10,000, Expert 20,000 and Master 50,000 Cash. Reading, skipping or replaying a lesson does not pay Cash by itself. Finishing every achievement earns one trophy you can display in your house.",
+            "In the development build, the free Public Gym is across from the public pool. The first bench is open to everyone. The other two require Strength 12 and 30. A personal treadmill costs 10,000 Cash before discounts and can be placed on the starter shelter floor with Relocate.",
+            "In the development build, try all seven traps at Trap Practice in the Home plaza between the Public Gym and Shopopotamus. Walk in with automatic tutorials on or use the Trap Practice prompt. Practice charges are unlimited and the drills do not take health from players. Finish the course to choose three different traps, one charge of each. Return to the entrance to claim the reward later if you leave the picker."
           ],
           "media": {
             "file": "wiki-assets/illustrations/home-garden.webp",
@@ -1190,11 +1191,14 @@
         {
           "title": "Choose food for yourself",
           "paragraphs": [
-            "Click Eat or press Z to equip the displayed food, then click in the world to eat one serving. Each serving adds 20 fullness up to 120%. Health recovery uses 0.25 fullness per HP. Natural recovery uses fullness above 50%, and food healing uses fullness above 80% after the serving is added.",
-            "Below 50% fullness you move 20% slower. Below 20% you move 50% slower. At zero fullness, stamina drains twice as fast and stamina actions cost twice as much.",
-            "Carrot and Dried Fish each can restore up to 10% health. Blueberries can restore up to 10% health and 10% stamina. Prickly Pear can restore up to 25% health, and Rambutan Fruit restores 20%.",
-            "Mushrooms restore 10% stamina and Trail Mix restores 20%. Powerthirst gives a full refill when your stamina is below half.",
-            "Chili gives 10% faster running for one minute. Seaweed gives 5% faster swimming for two minutes. Each replaces your current timed food effect."
+            "Click Eat or press Z to equip the displayed food, then click in the world to eat one serving. Player hunger and its movement and stamina penalties were retired. Eat for healing, stamina, temporary effects or a banana peel. Natural health recovery uses its own timer. Pet hunger and feeding still apply.",
+            "Carrot and blueberries can each restore up to 10% health. Blueberries also restore 10% stamina. Prickly pear can restore up to 50% health, and Rambutan Fruit can restore full health.",
+            "Mushrooms restore up to 2 HP. Milk restores 10% stamina. Powerthirst refills stamina when it is below half. Pickled Fish feeds meat-eating pets.",
+            "Chili gives 10% faster running for one minute. Seaweed gives 5% faster swimming for two minutes. Each replaces your current timed food effect.",
+            "In the development build you can pick wild food for free. Look near trees in Sunnyside Backyard, Acorn Woods and Ripplewater Lake for mushrooms. Each spot gives one Mushroom and regrows in 10 minutes. Five Seaweed spots on the floor of Ripplewater Lake each give one Seaweed and regrow in 10 minutes.",
+            "From the entrance to Sunnyside Backyard, Ripplewater Lake or Jungle Wilds, look to the right of the main route for a lychee tree. Use Pick lychees to collect four fruit from a ripe tree. Each tree regrows independently in five minutes.",
+            "Pick one carrot from a ripe plant in the inner west bed at Clover Farm. Its eight carrots ripen at nightfall and stay ripe until picked. Ripplewater Lake has three wild blueberry bushes that give two to four berries and regrow in 7 minutes 30 seconds. Two chili plants in Ember Mountain give one to three chilies every 15 minutes after picking. Two prickly pear cacti in Golden Dunes give one to three pears and take an hour to regrow.",
+            "Harvest a ripe Jungle Wilds banana plant to collect four to ten bananas at once. A successful harvest removes the whole plant. It can return at nightfall once its 10-minute cooldown has elapsed, with a one-in-three chance per eligible night. A batch stays available if it cannot fit in your Bag."
           ]
         }
       ],
