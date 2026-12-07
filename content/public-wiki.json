@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -1031,8 +1031,10 @@
             "Running, Swimming, Strength and Stealth can reach level 999. Their gameplay benefits reach their maximum at level 100. Character Level continues past 100 and still earns two XP Points and one Tech Point per level. Treadmills and weights benches earn 0.5 base XP per second at equipment level 1 and 5 at equipment level 21.",
             "New and returning players have a Club in the first equipment shortcut. It stays with you and returns after respawn.",
             "Press F3 or choose More > Achievements to see goals and earned check marks. A newly earned achievement pays Cash once, subject to the wallet limit. Easy pays 500, Medium 1,000, Hard 10,000, Expert 20,000 and Master 50,000 Cash. Reading, skipping or replaying a lesson does not pay Cash by itself. Finishing every achievement earns one trophy you can display in your house.",
-            "In the development build, the free Public Gym is across from the public pool. The first bench is open to everyone. The other two require Strength 12 and 30. A personal treadmill costs 10,000 Cash before discounts and can be placed on the starter shelter floor with Relocate.",
-            "In the development build, try all seven traps at Trap Practice in the Home plaza between the Public Gym and Shopopotamus. Walk in with automatic tutorials on or use the Trap Practice prompt. Practice charges are unlimited and the drills do not take health from players. Finish the course to choose three different traps, one charge of each. Return to the entrance to claim the reward later if you leave the picker."
+            "In the development build, the free Public Gym is across from the public pool. The first bench is open to everyone. The other two require Strength 12 and 30. A personal treadmill costs 10,000 Cash before discounts and can be placed on the starter floor with Relocate.",
+            "In the development build, try all seven traps at Trap Practice in the Home plaza between the Public Gym and Shopopotamus. Walk in with automatic tutorials on or use the Trap Practice prompt. Practice charges are unlimited and the drills do not take health from players. Finish the course to choose three different traps, one charge of each. Return to the entrance to claim the reward later if you leave the picker.",
+            "In the development build, your starting Home is Tent Sweet Tent. You can sleep inside and paint its canvas.",
+            "In the development build, only held Sprint spends stamina. Ordinary running keeps its pace while the reserve refills. Sneak, jumping, swimming, Club swings, traps and workouts leave Sprint stamina available to recover. Unlock Sprint in the Tech Tree and hold Shift, controller L3 or Sprint on touch while running on foot. At empty stamina, release the control before Sprinting again."
           ],
           "media": {
             "file": "wiki-assets/illustrations/home-garden.webp",
@@ -1129,7 +1131,8 @@
             "Garden pets live on your purchased land. Stored pets remain in your collection without taking a Garden place. The species Collection records what you have discovered.",
             "Open a discovered creature's details to hear its signature if it has one. The sound plays once and stops when you leave the article.",
             "Garden pets can wander, nap, and be petted. An owned pet keeps its own identity and individual details when you move it between available assignments.",
-            "A starting Garden holds four pets. Buy each land expansion at its For sale sign to add one place. The first costs 50,000 Cash. Sixteen upgrades lead to twenty pet places."
+            "A starting Garden holds four pets. Buy each land expansion at its For sale sign to add one place. The first costs 50,000 Cash. Sixteen upgrades lead to twenty pet places.",
+            "In the development build, buy the Paintbrush for 1,000 Cash in Shopopotamus Household. Equip it and choose Select Color, or click the world with an empty brush. Load a flower for five paint charges. Another flower of the same colour adds five charges. Changing colour replaces the current load. Aim at your own fence side to preview the colour, then click or tap to paint that entire side with one charge. Reapplying the same colour costs no charge."
           ],
           "media": {
             "file": "wiki-assets/illustrations/garden-pets-preview.webp",
@@ -1230,7 +1233,8 @@
           "paragraphs": [
             "While you carry its stolen egg, the original guardian can follow you across region boundaries. Cross into Home to reach safety and secure the egg.",
             "Dropping the egg ends the chase across region boundaries. The guardian can still cross into a neighbouring region to carry its own dropped egg back to its nest.",
-            "A fence can slow your escape, and guardians can cross fences. If a guardian catches you, it knocks the egg loose before dealing damage. A guardian’s warned rush commits to a direction, so a side dodge can help."
+            "A fence can slow your escape, and guardians can cross fences. If a guardian catches you, it knocks the egg loose before dealing damage. A guardian’s warned rush commits to a direction, so a side dodge can help.",
+            "In the development build, dawn returns players from outside Home to their own bed or starter tent. Deliver a wild egg by entering Home before dawn. Move or jump to wake up."
           ],
           "media": {
             "file": "assets/forest-current-20261107.jpg",
@@ -1243,7 +1247,7 @@
         {
           "title": "Approach quietly",
           "paragraphs": [
-            "Use Sneak on grass or in cover when you have enough stamina. Moving while sneaking is slower. Standing still makes you harder to detect."
+            "Use Sneak on grass or in cover. Moving while sneaking is slower and leaves your Sprint reserve free to recover. Standing still makes you harder to detect."
           ]
         }
       ],
