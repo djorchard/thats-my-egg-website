@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -1032,9 +1032,12 @@
             "New and returning players have a Club in the first equipment shortcut. It stays with you and returns after respawn.",
             "Press F3 or choose More > Achievements to see goals and earned check marks. A newly earned achievement pays Cash once, subject to the wallet limit. Easy pays 500, Medium 1,000, Hard 10,000, Expert 20,000 and Master 50,000 Cash. Reading, skipping or replaying a lesson does not pay Cash by itself. Finishing every achievement earns one trophy you can display in your house.",
             "In the development build, the free Public Gym is across from the public pool. The first bench is open to everyone. The other two require Strength 12 and 30. A personal treadmill costs 10,000 Cash before discounts and can be placed on the starter floor with Relocate.",
-            "In the development build, try all seven traps at Trap Practice in the Home plaza between the Public Gym and Shopopotamus. Walk in with automatic tutorials on or use the Trap Practice prompt. Practice charges are unlimited and the drills do not take health from players. Finish the course to choose three different traps, one charge of each. Return to the entrance to claim the reward later if you leave the picker.",
+            "In the development build, try all seven traps at Trap Practice in the Home plaza between the Public Gym and Shopopotamus. To start the course, use the stand's Start Tutorial prompt or choose Trap Practice in Tutorials while nearby. Practice charges are unlimited and the drills do not take health from players. Finish the course to choose three different traps, one charge of each. Return to the entrance to claim the reward later if you leave the picker.",
             "In the development build, your starting Home is Tent Sweet Tent. You can sleep inside and paint its canvas.",
-            "In the development build, only held Sprint spends stamina. Ordinary running keeps its pace while the reserve refills. Sneak, jumping, swimming, Club swings, traps and workouts leave Sprint stamina available to recover. Unlock Sprint in the Tech Tree and hold Shift, controller L3 or Sprint on touch while running on foot. At empty stamina, release the control before Sprinting again."
+            "In the development build, only held Sprint spends stamina. Ordinary running keeps its pace while the reserve refills. Sneak, jumping, swimming, Club swings, traps and workouts leave Sprint stamina available to recover. Unlock Sprint in the Tech Tree and hold Shift, controller L3 or Sprint on touch while running on foot. At empty stamina, release the control before Sprinting again.",
+            "In the development build, play Hurdle Hop for free on a treadmill. Use W or the Jump button to jump, and hold S or Duck to duck under Pelicanary. Play or E switches views without restarting the course. A successful obstacle clear earns five seconds of normal treadmill Running XP.",
+            "In the development build, open Settings > UI to turn off Show other players' nameplates. This hides their overhead names, Character Levels and health on your screen. Show my nameplate controls your own display separately.",
+            "In the development build, the first-hatch tutorial leads from raising the pet to buying a treadmill, then to Discover. The lesson covers a Cash shortfall once. If you already own a treadmill, it takes you directly to Discover."
           ],
           "media": {
             "file": "wiki-assets/illustrations/home-garden.webp",
@@ -1131,7 +1134,7 @@
             "Garden pets live on your purchased land. Stored pets remain in your collection without taking a Garden place. The species Collection records what you have discovered.",
             "Open a discovered creature's details to hear its signature if it has one. The sound plays once and stops when you leave the article.",
             "Garden pets can wander, nap, and be petted. An owned pet keeps its own identity and individual details when you move it between available assignments.",
-            "A starting Garden holds four pets. Buy each land expansion at its For sale sign to add one place. The first costs 50,000 Cash. Sixteen upgrades lead to twenty pet places.",
+            "In the development build, a starting Garden holds four pets. Buy each land expansion at its For sale sign to add one place. The first expansion costs 50,000 Cash. Fourteen expansions lead to eighteen pet places. The final expansion costs 892,500,000 Cash. Pets above the new placement limit stay owned and move to Stored.",
             "In the development build, buy the Paintbrush for 1,000 Cash in Shopopotamus Household. Equip it and choose Select Color, or click the world with an empty brush. Load a flower for five paint charges. Another flower of the same colour adds five charges. Changing colour replaces the current load. Aim at your own fence side to preview the colour, then click or tap to paint that entire side with one charge. Reapplying the same colour costs no charge."
           ],
           "media": {
@@ -1201,7 +1204,9 @@
             "In the development build you can pick wild food for free. Look near trees in Sunnyside Backyard, Acorn Woods and Ripplewater Lake for mushrooms. Each spot gives one Mushroom and regrows in 10 minutes. Five Seaweed spots on the floor of Ripplewater Lake each give one Seaweed and regrow in 10 minutes.",
             "From the entrance to Sunnyside Backyard, Ripplewater Lake or Jungle Wilds, look to the right of the main route for a lychee tree. Use Pick lychees to collect four fruit from a ripe tree. Each tree regrows independently in five minutes.",
             "Pick one carrot from a ripe plant in the inner west bed at Clover Farm. Its eight carrots ripen at nightfall and stay ripe until picked. Ripplewater Lake has three wild blueberry bushes that give two to four berries and regrow in 7 minutes 30 seconds. Two chili plants in Ember Mountain give one to three chilies every 15 minutes after picking. Two prickly pear cacti in Golden Dunes give one to three pears and take an hour to regrow.",
-            "Harvest a ripe Jungle Wilds banana plant to collect four to ten bananas at once. A successful harvest removes the whole plant. It can return at nightfall once its 10-minute cooldown has elapsed, with a one-in-three chance per eligible night. A batch stays available if it cannot fit in your Bag."
+            "Harvest a ripe Jungle Wilds banana plant to collect four to ten bananas at once. A successful harvest removes the whole plant. It can return at nightfall once its 10-minute cooldown has elapsed, with a one-in-three chance per eligible night. A batch stays available if it cannot fit in your Bag.",
+            "In the development build, choose Food from More or press Z to equip it. Click in the world while holding the food to eat one serving.",
+            "Meat Treats increase maximum health for 60 minutes and replace the current food buff. Before discounts, Shopopotamus sells Common for 6,000 Cash (+25 HP), Uncommon for 9,000 (+50 HP), Rare for 18,000 (+75 HP), Ultra Rare for 35,000 (+100 HP) and Legendary for 65,000 (+125 HP). Trade a Stored pet at your Treat Table for other tiers. Mythic Meat adds 200 maximum HP."
           ]
         }
       ],
@@ -1234,7 +1239,8 @@
             "While you carry its stolen egg, the original guardian can follow you across region boundaries. Cross into Home to reach safety and secure the egg.",
             "Dropping the egg ends the chase across region boundaries. The guardian can still cross into a neighbouring region to carry its own dropped egg back to its nest.",
             "A fence can slow your escape, and guardians can cross fences. If a guardian catches you, it knocks the egg loose before dealing damage. A guardian’s warned rush commits to a direction, so a side dodge can help.",
-            "In the development build, dawn returns players from outside Home to their own bed or starter tent. Deliver a wild egg by entering Home before dawn. Move or jump to wake up."
+            "In the development build, dawn returns players from outside Home to their own bed or starter tent. Deliver a wild egg by entering Home before dawn. Move or jump to wake up.",
+            "In the development build, the Home crossing stays open in both directions throughout the night. Anyone can walk through the fog. Equip the Night Torch to protect yourself from Darkness exposure outside Home."
           ],
           "media": {
             "file": "assets/forest-current-20261107.jpg",
