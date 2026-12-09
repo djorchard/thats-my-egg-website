@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -1032,7 +1032,8 @@
             "New and returning players have a Club in the first equipment shortcut. It stays with you and returns after respawn.",
             "Press F3 or choose More > Achievements to see goals and earned check marks. A newly earned achievement pays Cash once, subject to the wallet limit. Easy pays 500, Medium 1,000, Hard 10,000, Expert 20,000 and Master 50,000 Cash. Reading, skipping or replaying a lesson does not pay Cash by itself. Finishing every achievement earns one trophy you can display in your house.",
             "In the development build, the free Public Gym is across from the public pool. The first bench is open to everyone. The other two require Strength 12 and 30. A personal treadmill costs 10,000 Cash before discounts and can be placed on the starter floor with Relocate.",
-            "In the development build, try all seven traps at Trap Practice in the Home plaza between the Public Gym and Shopopotamus. To start the course, use the stand's Start Tutorial prompt or choose Trap Practice in Tutorials while nearby. Practice charges are unlimited and the drills do not take health from players. Finish the course to choose three different traps, one charge of each. Return to the entrance to claim the reward later if you leave the picker.",
+            "In the development build, try seven loaner traps at Trap Practice between the Public Gym and Shopopotamus. Use the stand's Start Tutorial prompt or select Trap Practice from Tutorials while nearby. Finish to choose up to three eligible permanent unlocks. Return to the entrance to finish a deferred claim.",
+            "First eligible hatches permanently unlock the corresponding trap. Hatch Civillain for the Scarecrow Trap, which repels wild parents and guardians, and Orbwink for the Confusion Potion. Its eight-second cloud reverses movement inside it and for four seconds after leaving, including for the thrower.",
             "In the development build, your starting Home is Tent Sweet Tent. You can sleep inside and paint its canvas.",
             "In the development build, only held Sprint spends stamina. Ordinary running keeps its pace while the reserve refills. Sneak, jumping, swimming, Club swings, traps and workouts leave Sprint stamina available to recover. Unlock Sprint in the Tech Tree and hold Shift, controller L3 or Sprint on touch while running on foot. At empty stamina, release the control before Sprinting again.",
             "In the development build, play Hurdle Hop for free on a treadmill. Use W or the Jump button to jump, and hold S or Duck to duck under Pelicanary. Play or E switches views without restarting the course. A successful obstacle clear earns five seconds of normal treadmill Running XP.",
@@ -1109,7 +1110,8 @@
             "If there is no suitable Garden space, the game may offer a choice or keep the new creature in Stored pets. Read the confirmation before selecting which pet to keep in the Garden.",
             "On your first hatch of a species, choose Pose together on its Birth Certificate for a Garden portrait with the hatchling. The caption shows its name, hatch date, birth weight and quality. Take photo opens Roblox's save prompt. Use Hide controls for a device screenshot, or Back to return to the same certificate. You can take the photo before choosing a placement if your Garden is full.",
             "Earn Clean Getaway by leaving Home, taking a wild egg and returning without using a weapon or dropping the egg. Delivery XP and hatch skill XP increase by 25%. A hatch that pays Cash also pays 25% more.",
-            "Earn Stealth Capture by using Sneak outside Home and recovering the egg without being spotted. You can also earn it by spending at least 30 seconds total in Sneak while carrying the egg and reaching Home in Sneak. Continuous Sneak from pickup to Home earns 100 Stealth XP. Both stamps can appear on the same Birth Certificate. Dropping the egg ends its eligibility. Earned stamps stay with a gifted egg."
+            "Earn Stealth Capture by using Sneak outside Home and recovering the egg without being spotted. You can also earn it by spending at least 30 seconds total in Sneak while carrying the egg and reaching Home in Sneak. Continuous Sneak from pickup to Home earns 100 Stealth XP. Both stamps can appear on the same Birth Certificate. Dropping the egg ends its eligibility. Earned stamps stay with a gifted egg.",
+            "In the development build, the floating incubation countdown shrinks at a distance. A garden hatch gives you a first-person view of the opening shell, and Skip moves past the reveal. Legendary hatches release gold sparkles. Visible Legendary pets also sparkle in the garden or while following."
           ],
           "media": {
             "file": "wiki-assets/illustrations/birth-certificate-preview.webp",
@@ -1135,7 +1137,8 @@
             "Open a discovered creature's details to hear its signature if it has one. The sound plays once and stops when you leave the article.",
             "Garden pets can wander, nap, and be petted. An owned pet keeps its own identity and individual details when you move it between available assignments.",
             "In the development build, a starting Garden holds four pets. Buy each land expansion at its For sale sign to add one place. The first expansion costs 50,000 Cash. Fourteen expansions lead to eighteen pet places. The final expansion costs 892,500,000 Cash. Pets above the new placement limit stay owned and move to Stored.",
-            "In the development build, buy the Paintbrush for 1,000 Cash in Shopopotamus Household. Equip it and choose Select Color, or click the world with an empty brush. Load a flower for five paint charges. Another flower of the same colour adds five charges. Changing colour replaces the current load. Aim at your own fence side to preview the colour, then click or tap to paint that entire side with one charge. Reapplying the same colour costs no charge."
+            "In the development build, buy the Paintbrush for 1,000 Cash in Shopopotamus Household. Equip it and choose Select Color, or click the world with an empty brush. Load a flower for five paint charges. Another flower of the same colour adds five charges. Changing colour replaces the current load. Aim at your own fence side to preview the colour, then click or tap to paint that entire side with one charge. Reapplying the same colour costs no charge.",
+            "In the development build, merge matching pets in Stored to reach the next quality. Use three Standard pets for one Fine, four Fine for one Superior, five Superior for one Epic, or six Epic for one Legendary."
           ],
           "media": {
             "file": "wiki-assets/illustrations/garden-pets-preview.webp",
