@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -1090,7 +1090,8 @@
           "paragraphs": [
             "Eggs have a species, quality, size, and weight. Quality and species are separate traits. An egg's weight affects how difficult it is to carry.",
             "For ordinary wild eggs, the origin adds a Strength requirement from Ripplewater Lake onward. Taking a different route or dropping and picking the egg back up does not change that origin. You can still carry an egg above your capacity. The warning means you will move at half speed and use more running stamina.",
-            "Standard, Fine, Superior, Epic, and Legendary are quality levels. They are separate from the creature's conservation status and the region where it lives."
+            "Standard, Fine, Superior, Epic, and Legendary are quality levels. They are separate from the creature's conservation status and the region where it lives.",
+            "In the development build, Superior, Epic and Legendary wild eggs and Golden Eggs can trigger a notice at the top of the screen. A coloured line shows how long the notice has left. Tap or click a notice to dismiss it. Rare Egg notices last eight seconds and Golden Egg notices last 30 seconds."
           ]
         },
         {
