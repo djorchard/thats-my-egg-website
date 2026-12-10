@@ -435,5 +435,40 @@
     ],
     "imageWidth": 1600,
     "imageHeight": 846
+  },
+  {
+    "slug": "2026-12-10-your-treadmill-has-a-bird-problem",
+    "date": "2026-12-10",
+    "category": "Development update",
+    "title": "Your treadmill has a bird problem",
+    "summary": "Jump hurdles, duck a Pelicanary and train Running in Hurdle Hop, the arcade game on your home treadmill. Here's a look at it in Studio Play.",
+    "image": "hurdle-hop-dev-play-20261210.jpg",
+    "imageWidth": 1206,
+    "imageHeight": 678,
+    "imageAlt": "A pixel runner approaches a flying Pelicanary on a neon track beneath snowy mountains.",
+    "imageCaption": "A Pelicanary has joined your workout. A frame from the Studio Play preview below.",
+    "sections": [
+      {
+        "heading": "A game on the treadmill",
+        "paragraphs": [
+          "In our development build, you can open Hurdle Hop on your home treadmill. Jump the hurdles and duck when a Pelicanary flies low. The route gets quicker as you build up pace, and you're training your Running skill while you play.",
+          "The arcade screen has a mountain backdrop, a neon track and a Running XP counter. You can back out to the treadmill view without restarting the course."
+        ],
+        "video": {
+          "file": "hurdle-hop-dev-play-20261210.mp4",
+          "poster": "hurdle-hop-dev-play-20261210.jpg",
+          "width": 1206,
+          "height": 678,
+          "description": "The runner passes hurdles on a neon track as a Pelicanary flies toward them and the Running XP counter goes up.",
+          "caption": "Hurdle Hop on a home treadmill in a staged Studio Play demo. The recording is silent."
+        }
+      },
+      {
+        "heading": "Still in development",
+        "paragraphs": [
+          "We recorded this run in our private development build. We're still testing how the course feels as it speeds up and how the controls work across devices."
+        ]
+      }
+    ]
   }
 ]
