@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "notice": "That's my Egg! is in development. The guides describe the development build. Features, artwork, and availability may change before early access.",
   "creatures": [
     {
@@ -1091,7 +1091,7 @@
             "Eggs have a species, quality, size, and weight. Quality and species are separate traits. An egg's weight affects how difficult it is to carry.",
             "For ordinary wild eggs, the origin adds a Strength requirement from Ripplewater Lake onward. Taking a different route or dropping and picking the egg back up does not change that origin. You can still carry an egg above your capacity. The warning means you will move at half speed and use more running stamina.",
             "Standard, Fine, Superior, Epic, and Legendary are quality levels. They are separate from the creature's conservation status and the region where it lives.",
-            "In the development build, Superior, Epic and Legendary wild eggs and Golden Eggs can trigger a notice at the top of the screen. A coloured line shows how long the notice has left. Tap or click a notice to dismiss it. Rare Egg notices last eight seconds and Golden Egg notices last 30 seconds."
+            "In the development build, Superior, Epic and Legendary wild eggs and Golden Eggs can trigger a notice at the top of the screen. A coloured line shows how long the notice has left. Tap or click a notice to dismiss it. Rare Egg notices last eight seconds. Natural Golden Egg notices last 30 seconds, and administrator-spawned Golden Egg notices last 10 seconds."
           ]
         },
         {
@@ -1243,8 +1243,8 @@
             "While you carry its stolen egg, the original guardian can follow you across region boundaries. Cross into Home to reach safety and secure the egg.",
             "Dropping the egg ends the chase across region boundaries. The guardian can still cross into a neighbouring region to carry its own dropped egg back to its nest.",
             "A fence can slow your escape, and guardians can cross fences. If a guardian catches you, it knocks the egg loose before dealing damage. A guardian’s warned rush commits to a direction, so a side dodge can help.",
-            "In the development build, dawn returns players from outside Home to their own bed or starter tent. Deliver a wild egg by entering Home before dawn. Move or jump to wake up.",
-            "In the development build, the Home crossing stays open in both directions throughout the night. Anyone can walk through the fog. Equip the Night Torch to protect yourself from Darkness exposure outside Home."
+            "In the development build, you stay where you are at dawn. If you are already carrying a Darkness egg, you get three extra seconds after dawn to cross the SAFE ZONE line and deliver it. The egg expires when the window closes. Watch Get Home! for the return deadline.",
+            "In the development build, the Home crossing stays open in both directions throughout the night. Anyone can walk through the fog. Equip the Night Torch to halve Fear gain outside Home."
           ],
           "media": {
             "file": "assets/forest-current-20261107.jpg",
